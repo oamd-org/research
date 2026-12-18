@@ -1,7 +1,45 @@
-# OAMD Research
+# OAMD Mathematics
 
-Public record under preparation. No published discoveries. The repository
-will hold permanent, revisioned research packages from OAMD Institute and
-community contributors. Reproductions and unverified drafts stay separate.
-Independent verification, provenance, prior-work comparison and disclosure
-are required for inclusion. Community review is not yet open.
+An open collection of mathematical results, human-readable derivations
+and reusable Lean proofs. **No public results yet.** The collection is in
+preparation. The [catalogue](catalogue.json) is intentionally empty.
+
+## How to read a result
+
+Each result will have a stable folder on the records branch. Start with
+the mathematical statement and assumptions. Follow the proof in Markdown,
+inspect the corresponding Lean declarations or use a pinned project to
+recheck them. The PDF is a portable reading copy.
+
+```text
+research/OAMD-YYYY-NNNN/
+  README.md                  Question, statement, assumptions and example
+  derivations/README.md      Complete proof, including boundary cases
+  lean/                      Main.lean, Audit.lean, toolchain and dependency lock
+  theorem_mapping.md         Human statements matched to Lean declarations
+  verification/              Build, replay and axiom evidence
+  tests/                     Exact checks and counterexamples
+  novelty_assessment.md      Earlier results, differences and uncertainty
+  paper/                     HTML, PDF, LaTeX and references
+  metadata.json              Identity, version, subject and provenance
+  AI_DISCLOSURE.md           Roles and review status
+  CITATION.cff               Version-specific citation
+  LICENSE                    Reuse terms
+```
+
+Use one folder per contribution. Index overlapping subjects by topic
+labels and theorems by fully qualified Lean name. Revisions keep the
+identifier. A Git tag of the form `OAMD-YYYY-NNNN-v1` fixes one revision.
+Corrections and retractions must remain visible.
+
+## Reuse and contribute
+
+[Contribution guide](CONTRIBUTING.md) · [Research harness](https://github.com/oamd-org/oamd)
+· [Formal library](https://github.com/oamd-org/library)
+
+The intended terms for original contributions are CC BY 4.0 for the
+exposition and Apache-2.0 for Lean and other code. Check each result's
+licence before reuse. Third-party material retains its own terms.
+AI review, human review, peer review and formal proof checking are
+separate. Lean verifies specific statements under their formal assumptions.
+It cannot determine priority or scientific importance.
