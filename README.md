@@ -34,7 +34,8 @@ Corrections and retractions must remain visible.
 
 ## Reuse and contribute
 
-[Contribution guide](CONTRIBUTING.md) · [Research harness](https://github.com/oamd-org/oamd)
+[Recheck a proof](RECHECK.md) · [Contribution guide](CONTRIBUTING.md)
+· [Research harness](https://github.com/oamd-org/oamd)
 · [Formal library](https://github.com/oamd-org/library)
 
 The intended terms for original contributions are CC BY 4.0 for the
