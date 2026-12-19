@@ -28,3 +28,32 @@ describes a workflow that contributors can run with their own AI.
 For a correction, identify the result and version, specify the affected
 statement, and supply a counterexample, reference or reproducible failure.
 Preserve earlier versions and credit the correction.
+
+## Examples of useful contributions
+
+These examples use a known scalar identity for illustration. They do
+not describe a released discovery or an outstanding error.
+
+**Report a problem.** Identify the record, revision and exact line.
+For example, if a note claimed that the energy strictly decreases for
+every nonzero state when $|a|\leq 1$, take $a=-1$ and $x=2$. The next
+state is $-2$ and both energies are 4. Explain that the strict conclusion
+needs $|a|<1$ or that the original range permits only a weak inequality.
+One counterexample is enough to open a discussion. No Lean project is
+needed to flag an error.
+
+**Point out prior work.** Give a stable source link, page or theorem
+number and explain the correspondence. If the earlier work writes
+$x'=bx$ with $b=a^2$, check how that substitution changes the allowed
+parameters and conclusion before asserting equivalence.
+
+**Offer a proof.** A reproduction could begin with “For real $a,x$,
+$x^2-(ax)^2=(1-a^2)x^2$. Expand the right side and commute the factors.”
+Label the identity a reproduction. The strict decrease is a separate
+claim requiring additional hypotheses and a separate check if included.
+See the [worked example](https://github.com/oamd-org/oamd/blob/main/docs/first-result.md).
+For a proposed advance explain precisely what earlier work leaves open
+and include the evidence listed above.
+
+For a problem with the tools, use the
+[framework guide](https://github.com/oamd-org/oamd/blob/main/CONTRIBUTING.md).
