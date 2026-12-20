@@ -1,12 +1,21 @@
 # OAMD Mathematics
 
-An open collection of mathematical results, human-readable derivations
-and reusable Lean proofs. **No public results yet.** The collection is in
-preparation. The [catalogue](catalogue.json) is intentionally empty.
+Find mathematical results, human-readable derivations and reusable
+Lean proofs in the [research catalogue](https://oamd-org.github.io/research.html).
+The [machine-readable catalogue](https://oamd-org.github.io/catalogue.json)
+tracks public records, revisions and withdrawals. An empty catalogue
+means no public results have been released.
+
+This branch contains the reader and contribution guides. The empty
+`catalogue.json` here is a setup fixture. The publisher creates the
+`records` branch with the first release. Its root
+`catalogue.json` lists the records in that snapshot. For a particular
+revision use the tag linked from its research page. Check the current
+catalogue for corrections before relying on an older snapshot.
 
 ## How to read a result
 
-Each result will have a stable folder on the records branch. Start with
+Each result has a stable folder on the records branch. Start with
 the mathematical statement and assumptions. Follow the proof in Markdown,
 inspect the corresponding Lean declarations or use a pinned project to
 recheck them. The PDF is a portable reading copy.
@@ -38,7 +47,7 @@ Corrections and retractions must remain visible.
 
 [Recheck a proof](RECHECK.md) · [Contribution guide](CONTRIBUTING.md)
 · [Research harness](https://github.com/oamd-org/oamd)
-· [Formal library](https://github.com/oamd-org/library)
+· [Formal library](https://oamd-org.github.io/library.html)
 
 The intended terms for original contributions are CC BY 4.0 for the
 exposition and Apache-2.0 for Lean and other code. Check each result's

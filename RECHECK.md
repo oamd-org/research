@@ -1,15 +1,19 @@
 # Check a mathematical result without an AI account
 
-The collection is in preparation. This guide covers the single-module
-`oamd-edition-v1` layout. To practise before the first release, try
+This guide covers the single-module `oamd-edition-v1` layout.
+To practise with a familiar result, try
 the [known scalar identity](https://github.com/oamd-org/oamd/blob/main/docs/first-result.md)
 in a local framework checkout. Neither exercise needs an AI account
 or publication credentials.
 
 ## Decide what the result means
 
-Choose a result and a fixed revision. Check for later corrections
-or retractions before citing it. Write down the assumptions, quantified
+Choose a result in the [catalogue](https://oamd-org.github.io/research.html)
+and follow its GitHub source link to a fixed revision. The `main`
+branch contains these guides. The publisher keeps the latest result
+folders on `records` and each revision under its own Git tag.
+Check for later corrections or retractions before citing it.
+Write down the assumptions, quantified
 variables, conclusion and any equality cases. Try a boundary case.
 Compare the derivation and theorem map with the definitions in
 `lean/Main.lean`, the primary checks in `lean/Audit.lean` and the
