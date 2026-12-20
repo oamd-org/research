@@ -15,7 +15,7 @@ recheck them. The PDF is a portable reading copy.
 research/OAMD-YYYY-NNNN/
   README.md                  Question, statement, assumptions and example
   derivations/README.md      Complete proof, including boundary cases
-  lean/                      Main.lean, Audit.lean, toolchain and dependency lock
+  lean/                      Main.lean, Audit.lean, Expanded.lean and pins
   theorem_mapping.md         Human statements matched to Lean declarations
   verification/              Build, replay and axiom evidence
   tests/                     Exact checks and counterexamples
@@ -25,6 +25,8 @@ research/OAMD-YYYY-NNNN/
   AI_DISCLOSURE.md           Roles and review status
   CITATION.cff               Version-specific citation
   LICENSE                    Reuse terms
+  NOTICE                     Sources and third-party credits
+  SHA256SUMS                 Checksums of this revision's files
 ```
 
 Use one folder per contribution. Index overlapping subjects by topic
