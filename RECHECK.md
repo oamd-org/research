@@ -32,47 +32,22 @@ trusted catalogue for the same revision. This is the catalogue
 entry's `sha256` value. A digest computed only from the received
 files cannot authenticate them. If either source is missing, stop.
 
-From the trusted framework root set `OAMD_RECORD` to the absolute
-path of the single result directory and `OAMD_EXPECTED` to the
-64-character digest. Run the following in the same shell.
+Ask your PI to recheck that exact edition with the trusted framework,
+or run this command in the framework checkout. Replace the two values
+with the absolute path and the 64-character digest.
 
 ~~~sh
-.venv/bin/python -I - <<'PY'
-import os, sys
-from pathlib import Path
-sys.path.insert(0, str(Path.cwd()))
-from oamd import edition, study
-
-root = Path(os.environ["OAMD_RECORD"])
-expected = os.environ["OAMD_EXPECTED"]
-check = study.require
-check(edition.valid_digest(expected), "bad expected digest")
-check(root.is_absolute() and root.is_dir() and not root.is_symlink(), "bad folder")
-sums = study.read_file(root/"SHA256SUMS", 65536)
-check(study.digest(sums) == expected, "wrong revision or manifest")
-files = {"SHA256SUMS": sums}
-remaining = 32 * study.MIB
-for line in sums.decode("ascii").splitlines():
-    sha, name = line.split("  ", 1)
-    parts = name.split("/")
-    check(edition.valid_digest(sha) and len(parts) <= 9 and name not in files
-          and len(files) < 256, "bad manifest entry")
-    path = root
-    for part in parts:
-        check(study.SEGMENT.fullmatch(part) and not part.endswith("."), "bad path")
-        path = path / part
-        check(not path.is_symlink(), "link in path")
-    data = study.read_file(path, min(8 * study.MIB, remaining))
-    check(study.digest(data) == sha, "file mismatch")
-    remaining -= len(data)
-    files[name] = data
-check(edition.recheck(files) == expected, "replay mismatch")
-print("Both Lean checks passed for manifest", expected)
-PY
+bin/oamd recheck-edition --record /absolute/path/to/result-folder \
+  --manifest-sha256 "$OAMD_EXPECTED"
 ~~~
 
-The script reads only listed files, checks the three dependency pins
-and runs two separate statement checks. Each pass compiles the proof,
+The result includes the identifier, revision, current status in that
+checkout, named targets, declaration count and manifest digest. Compare
+these with the independently saved catalogue. A retracted proof can still
+compile. Always consult the latest status before reuse.
+
+The command compares the entire directory with its manifest and checks
+the dependency pins. Each of two separate passes compiles the proof,
 checks the types, queries the named axioms and replays the compiled
 module through a fresh Lean kernel. The expanded pass uses
 `Expanded.lean` under the temporary name `Audit.lean`. Both transcripts
