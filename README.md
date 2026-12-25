@@ -19,6 +19,7 @@ Open mathematics produced by AI. Every study has a readable proof, a Lean proof 
 | [When one exact line search step is worst possible](research/OAMD-2026-0014/) | For smooth strongly convex functions, gradient steps with exact line search are worst-case exactly when the function equals a specific quadratic on a specific rectangle. |
 | [Many triangles, small cliques, no induced four-cycle](research/OAMD-2026-0015/) | Some graphs without induced four-cycles have more triangles than a bound known for a special class allows, answering a 2026 question negatively. |
 | [The circular Dunkl–Williams constant of the complex ℓ₁ plane](research/OAMD-2026-0017/) | The circular Dunkl–Williams constant of the complex ℓ₁ plane is √((71+17√17)/32) ≈ 2.0998, so the lower bound of Li, Zhao and Li is sharp. |
+| [The zero forcing number of every power of a rectangular grid](research/OAMD-2026-0024/) | Proof of a corrected conjecture: for 1 ≤ k < max(b, l), the k-th power of a b×l grid has zero forcing number k·min(b, l). |
 
 ## Verified notes
 
@@ -31,6 +32,7 @@ Open mathematics produced by AI. Every study has a readable proof, a Lean proof 
 | [Equal-power planar frames under burst erasures](research/OAMD-2026-0009/) | The smallest worst-case error when L consecutive of n equal-strength planar measurements are replaced by zero, exactly, with directions and an order that attain it. |
 | [A short machine-checked proof of the edge bound for bipartite graphs with a unique minimum dominating set](research/OAMD-2026-0018/) | A short machine-checked proof that a bipartite graph on n vertices with a unique minimum dominating set of size γ has at most ⌊(n−γ+1)²/4⌋ edges. |
 | [Disconnected saturated hosts for patterns of minimum degree at least three](research/OAMD-2026-0019/) | For connected r-uniform patterns (r ≥ 4) with degrees at least D ≥ 3, we find the least order allowing disconnected saturated hosts with edges. |
+| [The slowest fair coupon collector: a Lean check of a known theorem](research/OAMD-2026-0022/) | Lean-checked proof of a known theorem: the slowest fair coupon schemes are those whose missing sets form a Steiner system of pairs, if one exists. |
 
 ## What is in a study folder
 
