@@ -1,15 +1,26 @@
 # Change log
 
-First public release: 25 December 2026. There are 83 studies. 73 of them have been corrected since, in 117 new versions. A corrected
+First public release: 25 December 2026. There are 83 studies. 73 of them have been corrected since, in 122 new versions. A corrected
 study keeps its number and address. The files of each earlier version stay under their tag. The [corrections page](https://oamd-org.github.io/corrections.html) shows the same list.
 
 ## Known problems, not corrected yet
 
 We found these after publication. No theorem or proof is affected.
 
+- **[OAMD-2026-0001](research/OAMD-2026-0001/), version 1.** The short summary leaves out two conditions: the energies are quadratic, and repeating a map must also halve the energy. Without them the stated rate is not the right one. The theorems state both conditions.
+- **[OAMD-2026-0017](research/OAMD-2026-0017/), version 5.** Section 7 suggests that Lean states the bound 4 for the quotients. The Lean statement only says that they are bounded; the number 4 is in its proof.
+- **[OAMD-2026-0021](research/OAMD-2026-0021/), version 4.** The PDF does not say that no human has reviewed the study. This page does, and it holds for the PDF too.
+- **[OAMD-2026-0021](research/OAMD-2026-0021/), version 4.** Section 9 says that we do not know the answer to a question that OAMD-2026-0061 settles in part. Section 3 says "roughly 150 steps"; the number is 174.
+- **[OAMD-2026-0025](research/OAMD-2026-0025/), version 3.** The PDF does not say that no human has reviewed the study. This page does, and it holds for the PDF too.
+- **[OAMD-2026-0030](research/OAMD-2026-0030/), version 2.** Section 4 says that inequality (1) lists the next M letters of the word. It lists them in reverse order: the last letter is used first. For M ≤ 1 there is no difference, and no proof uses the remark.
+- **[OAMD-2026-0037](research/OAMD-2026-0037/), version 4.** The PDF does not say that no human has reviewed the study. This page does, and it holds for the PDF too.
+- **[OAMD-2026-0039](research/OAMD-2026-0039/), version 3.** The PDF does not say that no human has reviewed the study. This page does, and it holds for the PDF too.
 - **[OAMD-2026-0055](research/OAMD-2026-0055/), version 2.** The study quotes the lower bound 24/23 from a paper of Fang, Fang, Liu and Li. The journal published a correction to that paper in April 2026 (doi:10.1007/s10458-026-09746-8). We could not open it, so the number may have changed. The theorems of the study do not use it. For the same model, our later study OAMD-2026-0099 proves the larger lower bound 10/9.
-- **[OAMD-2026-0067](research/OAMD-2026-0067/), version 2.** The title says “icosahedral in space” without a number. That holds for six vectors only. For five vectors the study finds another shape, and from seven on the question is open.
+- **[OAMD-2026-0065](research/OAMD-2026-0065/), version 2.** The PDF does not say that no human has reviewed the study. This page does, and it holds for the PDF too.
+- **[OAMD-2026-0077](research/OAMD-2026-0077/), version 2.** The PDF does not say that no human has reviewed the study. This page does, and it holds for the PDF too.
 - **[OAMD-2026-0080](research/OAMD-2026-0080/), version 3.** The summary says that the study proves the missing direction. For some generating functions that direction already followed from known results. The study says so in its text, but not in the summary.
+- **[OAMD-2026-0082](research/OAMD-2026-0082/), version 2.** The first sentence of the study's short summary leaves out the normalisation f(0) = 0, f′(0) = 1. Without it the sentence is false: f(z) = 2z is a counterexample. The theorem itself states the condition.
+- **[OAMD-2026-0091](research/OAMD-2026-0091/), version 2.** The summary says that the formula is true exactly when the two standard deviations differ enough. This is meant for a correlation other than 0. For correlation 0 the formula is always true, as Theorem 1 says.
 
 ## Corrected without a new version
 
@@ -386,6 +397,11 @@ We found these after publication. No theorem or proof is affected.
 
 ### [OAMD-2026-0031](research/OAMD-2026-0031/): An exact gain curve for a switched linear system, and a gain jump in the plane
 
+**Version 4, 2026-12-25** ([files of version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0031-v3/research/OAMD-2026-0031))
+
+- One printed decimal in the proof for Example 5 was wrong. The slope is -0.2833..., not -0.2834.... The proof only needs that it is not zero.
+- No theorem, proof or Lean file changed.
+
 **Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0031-v2/research/OAMD-2026-0031))
 
 - One sentence was wrong and one was misleading. The worked example said that 0.7241 is the square of 0.8509. The last digit of the rounded numbers does not agree. The text now says that the ratio is one over the square of the hyperbolic sine of 1, which is the square of the gain.
@@ -399,6 +415,11 @@ We found these after publication. No theorem or proof is affected.
 - No theorem, proof or Lean file changed.
 
 ### [OAMD-2026-0032](research/OAMD-2026-0032/): For universally free numerical semigroups the Graver basis is the universal Markov basis
+
+**Version 4, 2026-12-25** ([files of version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0032-v3/research/OAMD-2026-0032))
+
+- The last remark of Section 4.7 gave a wrong reason why the four-generator argument fails for five generators. The chain comes from the condition on the Betti degrees, not from the two equal smallest entries.
+- No theorem, proof or Lean file changed.
 
 **Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0032-v2/research/OAMD-2026-0032))
 
@@ -532,6 +553,12 @@ We found these after publication. No theorem or proof is affected.
 
 ### [OAMD-2026-0050](research/OAMD-2026-0050/): The best constant in an integral stability test with several delays
 
+**Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0050-v2/research/OAMD-2026-0050))
+
+- The definition of the decay in Section 1 now says that solutions start at a time zero or later. The conditions of Theorem 1 only speak about these times, and without these words the first part of the theorem would not be true.
+- Section 5 now says what happens at the times at which all coefficients are zero.
+- The argument of the proof is the same, and no Lean file changed.
+
 **Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0050-v1/research/OAMD-2026-0050))
 
 - A remark in Section 8 said that the coefficients jump in the example on the border. For an equation with one term it is the delay that jumps. The remark now covers both cases.
@@ -664,7 +691,13 @@ We found these after publication. No theorem or proof is affected.
 - The study is now called a note and no longer a candidate discovery.
 - No theorem, proof or Lean file changed.
 
-### [OAMD-2026-0067](research/OAMD-2026-0067/): The most stable frames for phase retrieval: tight in the plane, icosahedral in space
+### [OAMD-2026-0067](research/OAMD-2026-0067/): The most stable frames for phase retrieval: tight in the plane, icosahedral for six vectors in space
+
+**Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0067-v2/research/OAMD-2026-0067))
+
+- The title now says that the icosahedral answer in space is for six vectors. The theorem always said so.
+- The text on polygons left out eight vectors in the plane without saying so. It now says that this case is known, according to the source.
+- No theorem, proof or Lean file changed.
 
 **Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0067-v1/research/OAMD-2026-0067))
 
@@ -690,6 +723,12 @@ We found these after publication. No theorem or proof is affected.
 - No theorem, proof or Lean file changed.
 
 ### [OAMD-2026-0071](research/OAMD-2026-0071/): The set-tuple inequality of O'Neill and Verstraëte is not tight beyond t = 2
+
+**Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0071-v2/research/OAMD-2026-0071))
+
+- Theorem B says which examples reach the value 1/2. Its statement did not repeat the condition t ≥ 3. Without that condition it is false: for t = 2 other examples also reach 1/2. The condition is now in the theorem and wherever it is repeated. The proof always used it, and the Lean statement always had it.
+- Section 3 now says that the sequences in its last examples have t distinct indices.
+- No proof, number or Lean file changed.
 
 **Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0071-v1/research/OAMD-2026-0071))
 
