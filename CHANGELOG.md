@@ -1,13 +1,16 @@
 # Change log
 
-First public release: 25 December 2026. There are 82 studies. 55 of them have been corrected since, in 84 new versions. A corrected
+First public release: 25 December 2026. There are 83 studies. 72 of them have been corrected since, in 115 new versions. A corrected
 study keeps its number and address. The files of each earlier version stay under their tag. The [corrections page](https://oamd-org.github.io/corrections.html) shows the same list.
 
 ## Known problems, not corrected yet
 
 We found these after publication. No theorem or proof is affected.
 
-- **[OAMD-2026-0055](research/OAMD-2026-0055/), version 2.** The study quotes the lower bound 24/23 from a paper of Fang, Fang, Liu and Li. The journal published a correction to that paper in April 2026 (doi:10.1007/s10458-026-09746-8). We could not open it, so the number may have changed. The theorems of the study do not use it.
+- **[OAMD-2026-0011](research/OAMD-2026-0011/), version 3.** Section 1 says that the example of the source is not stationary. Its two terms are equal. What is not stationary is the terms together with the information about them, because nothing is known at the start. The paragraph “The past matters” uses this example without saying that it is from the source.
+- **[OAMD-2026-0055](research/OAMD-2026-0055/), version 2.** The study quotes the lower bound 24/23 from a paper of Fang, Fang, Liu and Li. The journal published a correction to that paper in April 2026 (doi:10.1007/s10458-026-09746-8). We could not open it, so the number may have changed. The theorems of the study do not use it. For the same model, our later study OAMD-2026-0099 proves the larger lower bound 10/9.
+- **[OAMD-2026-0067](research/OAMD-2026-0067/), version 2.** The title says “icosahedral in space” without a number. That holds for six vectors only. For five vectors the study finds another shape, and from seven on the question is open.
+- **[OAMD-2026-0080](research/OAMD-2026-0080/), version 3.** The summary says that the study proves the missing direction. For some generating functions that direction already followed from known results. The study says so in its text, but not in the summary.
 
 ## Corrected without a new version
 
@@ -18,6 +21,13 @@ We found these after publication. No theorem or proof is affected.
 ## New versions
 
 ### [OAMD-2026-0002](research/OAMD-2026-0002/): The sharp second Hankel bound for nonpositive alpha
+
+**Version 4, 2026-12-25** ([files of version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0002-v3/research/OAMD-2026-0002))
+
+- The study is now a note, not a candidate discovery. For alpha < -2 the proof combines known results: a theorem of Marx and Strohhäcker shows that every input occurs, and a theorem of Choi, Kim and Sugawa gives the maximum for a fixed first coefficient. What remains is a maximum over one real variable. We found nobody who had put these together.
+- The page on earlier work said that we could not open the 1973 paper of Miller, Mocanu and Reade. We have now read it, and it does not contain these results.
+- The page on earlier work now credits Dziok (2013), who took for granted that two special inputs occur.
+- No theorem, proof or Lean file changed.
 
 **Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0002-v2/research/OAMD-2026-0002))
 
@@ -68,12 +78,24 @@ We found these after publication. No theorem or proof is affected.
 
 ### [OAMD-2026-0009](research/OAMD-2026-0009/): Equal-power planar frames under burst erasures
 
+**Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0009-v2/research/OAMD-2026-0009))
+
+- The summary, the one-line text and the introduction did not say that the receiver gives all readings the same weight. With fixed but different weights, five readings can do better than the stated optimum. The condition was always part of the theorem, and these texts now say it too.
+- Two sentences spoke of the best mean value. This is right for the root mean square of the sums, not for their ordinary mean. The text now says so.
+- No theorem, proof or Lean file changed.
+
 **Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0009-v1/research/OAMD-2026-0009))
 
 - The formula at the top of the page left out the range of r, which is 1 ≤ r ≤ n/2. Without it the congruence has further solutions, and some of them give a wrong value. The theorem always had the range.
 - No theorem, proof or Lean file changed.
 
 ### [OAMD-2026-0010](research/OAMD-2026-0010/): A counterexample to a conjecture on tight saturated hypergraphs
+
+**Version 5, 2026-12-25** ([files of version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0010-v4/research/OAMD-2026-0010))
+
+- Section 11 said that we did not study how few vertices a counterexample can have. An AI session that reviewed the study had found counterexamples with fewer edges, and for k at least 2 also with fewer vertices. The text did not say so. It now describes them.
+- The page on earlier work said that a correct characterisation has to look at which splits occur among the bridges. Version 3 had removed nearly the same sentence from the summary, because it says too much. It is now removed there too.
+- No theorem, proof or Lean file changed.
 
 **Version 4, 2026-12-25** ([files of version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0010-v3/research/OAMD-2026-0010))
 
@@ -143,6 +165,11 @@ We found these after publication. No theorem or proof is affected.
 
 ### [OAMD-2026-0015](research/OAMD-2026-0015/): Many triangles, small cliques, no induced four-cycle
 
+**Version 4, 2026-12-25** ([files of version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0015-v3/research/OAMD-2026-0015))
+
+- The negative answer already follows from a single theorem of 2006, Theorem H of Januszkiewicz and Świątkowski, in a paper that this study cites. Earlier versions missed this theorem and credited only a longer way through buildings. The text now puts it first and gives the short argument.
+- No theorem, proof or Lean file changed.
+
 **Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0015-v2/research/OAMD-2026-0015))
 
 - Finite quotients of a group from a published paper also give graphs that answer the question. They exclude every exponent above 4/5, as Corollary 3 does. Section 7 now says this and gives the proofs. Section 10 and the page on earlier work no longer list the exponent as something that only this family gives.
@@ -186,6 +213,11 @@ We found these after publication. No theorem or proof is affected.
 
 ### [OAMD-2026-0018](research/OAMD-2026-0018/): A short machine-checked proof of the edge bound for bipartite graphs with a unique minimum dominating set
 
+**Version 4, 2026-12-25** ([files of version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0018-v3/research/OAMD-2026-0018))
+
+- The page on earlier work said that the bound is attained exactly when n is at least 5γ−4. This rests on a formula by others whose proof we did not check. The paper said so, and this page now says it too.
+- No theorem, proof or Lean file changed.
+
 **Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0018-v2/research/OAMD-2026-0018))
 
 - The page on Lean said that we compared the formal statements with the text or the source "by hand". A reader could think that a person did this. AI systems did it by reading both, and the page now says so.
@@ -198,12 +230,23 @@ We found these after publication. No theorem or proof is affected.
 
 ### [OAMD-2026-0019](research/OAMD-2026-0019/): Disconnected saturated hosts for patterns of minimum degree at least three
 
+**Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0019-v2/research/OAMD-2026-0019))
+
+- The conditions on the degrees that imply our lower bound were credited to Guo, Wang, Cai and Li. That paper quotes them from an earlier one by Liu, Meng and Tian. The text now names Liu, Meng and Tian first. We did not open their paper.
+- No theorem, proof or Lean file changed.
+
 **Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0019-v1/research/OAMD-2026-0019))
 
 - The page on the use of AI said that all reviews ran on Claude Opus 5.6. The session that proved the claims again without seeing our proof ran on Claude Opus 5.5. The page now says so.
 - No theorem, proof or Lean file changed.
 
 ### [OAMD-2026-0021](research/OAMD-2026-0021/): Polyak's heavy ball fails from rest in one dimension from 9 + 4√5 on
+
+**Version 4, 2026-12-25** ([files of version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0021-v3/research/OAMD-2026-0021))
+
+- The study said that only the approach from rest is new. A later check showed that failure from rest follows from the three-point cycles that were already known, by a short argument that we found nowhere in print. The text now gives this argument and claims as new only the explicit formula, with the approach to a three-point cycle at the end point too. Section 9 said that we do not know whether runs from rest reach attracting three-point cycles. The new argument shows that they can, and Section 9 now says so. The study is therefore a note now, not a candidate discovery.
+- The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.
+- No theorem, proof or Lean file changed.
 
 **Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0021-v2/research/OAMD-2026-0021))
 
@@ -217,12 +260,24 @@ We found these after publication. No theorem or proof is affected.
 
 ### [OAMD-2026-0022](research/OAMD-2026-0022/): The slowest fair coupon collector: a Lean check of a known theorem
 
+**Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0022-v2/research/OAMD-2026-0022))
+
+- The text said that the question stays open where no Steiner system exists. For the exact maximum this is right, but Theorem 4.1 of the paper [6] already gives the largest expected value approximately in many of these cases, when the number of coupons is large. The text now says so.
+- The list of what [6] proves beyond our theorem now also names its results on the fastest schemes and one more small case.
+- No theorem, proof or Lean file changed.
+
 **Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0022-v1/research/OAMD-2026-0022))
 
 - The page on Lean said that we compared the formal statements with the text or the source "by hand". A reader could think that a person did this. AI systems did it by reading both, and the page now says so.
 - No theorem, proof or Lean file changed.
 
 ### [OAMD-2026-0023](research/OAMD-2026-0023/): A conjectured Schwarzian norm fails: by known theorems for n ≤ 3, and by a Lean-checked proof for n ≥ 4
+
+**Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0023-v2/research/OAMD-2026-0023))
+
+- Section 9 and the page on earlier work said that the functions of Section 4 with α = 1 are the maps onto parallel strips, and the only convex functions with the value 2 at a point of the disc. Both statements are true only up to rotation. The text now says so.
+- The inequality for the coefficients of convex functions that the upper bound uses is now credited to Hummel, with a shorter proof by Trimble, as in the paper of Chuaqui, Duren and Osgood.
+- No theorem, proof or Lean file changed.
 
 **Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0023-v1/research/OAMD-2026-0023))
 
@@ -254,6 +309,12 @@ We found these after publication. No theorem or proof is affected.
 - No theorem, proof or Lean file changed.
 
 ### [OAMD-2026-0025](research/OAMD-2026-0025/): Which eigenvalues can fill the eccentricity spectrum of a graph?
+
+**Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0025-v2/research/OAMD-2026-0025))
+
+- The text said that the study of large multiplicities for this matrix begins, as far as we know, with a paper of 2024. An earlier paper by J. Wang, X. Lei, M. Lu, S. Sorgun and H. Küçük, on arXiv since 2021, already has such a result. The text now names it.
+- That paper also gives the multiplicity of the eigenvalue 0 for paths, which Section 5 uses as an example. The credit was missing.
+- No theorem, proof or Lean file changed.
 
 **Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0025-v1/research/OAMD-2026-0025))
 
@@ -474,6 +535,12 @@ We found these after publication. No theorem or proof is affected.
 
 ### [OAMD-2026-0052](research/OAMD-2026-0052/): The zero forcing number of every power of a cylinder
 
+**Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0052-v2/research/OAMD-2026-0052))
+
+- The study credited the value for powers of cycles to a paper of 2026. G. J. Chang and J. C.-H. Lin had proved it earlier, in a paper dated 2014, together with the largest kernel dimension of real symmetric matrices. The text, the page on earlier work and the references now say so.
+- The counting bound in Section 8 is a known bound, by way of the pathwidth of a graph. The text now names the sources.
+- No theorem, proof or Lean file changed.
+
 **Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0052-v1/research/OAMD-2026-0052))
 
 - The summary said that Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker started the subject. Zero forcing is older. Their paper began the systematic study for powers of graphs, as Section 8 always said.
@@ -489,6 +556,13 @@ We found these after publication. No theorem or proof is affected.
 - No theorem, proof or Lean file changed.
 
 ### [OAMD-2026-0054](research/OAMD-2026-0054/): Power metrics keep the Cauchy–Schwarz quadruple inequality
+
+**Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0054-v2/research/OAMD-2026-0054))
+
+- The study said that for four points without Ptolemy's inequality Theorem 1 does not follow from the paper of Schötz of September 2026. For exponents a up to about 0.8548 it does, by a short argument that is now given. The new part for powers is the range from there to 1.
+- The case of CAT(0) spaces is now also credited to classical theorems of Gromov and Schoenberg.
+- The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only, and it says which sessions found the new argument.
+- No theorem, proof or Lean file changed.
 
 **Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0054-v1/research/OAMD-2026-0054))
 
@@ -511,6 +585,14 @@ We found these after publication. No theorem or proof is affected.
 - The section on limits said that we do not study how the constants change when the sizes are prescribed. The examples of the study already show that they do not change, apart from the case in which the product is a number. The section now says this, with the reason.
 - The short texts left out the condition that the two isometries have orthogonal ranges. It is in Theorem 1, and the short texts now have it too.
 - The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only, and it says that a review session supplied the remark on sizes.
+- No theorem, proof or Lean file changed.
+
+### [OAMD-2026-0058](research/OAMD-2026-0058/): Further cases of the Hao–Wang–Zhang conjecture, from n = 60 on: a Davenport bound for Erdős–Burgess constants
+
+**Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0058-v1/research/OAMD-2026-0058))
+
+- The lower bound was credited only to the papers on the integers modulo n and on general rings. For quotient rings of polynomial rings H. Wang, J. Hao and L. Zhang proved it in a paper of 2019, where they also stated the analogous conjecture. The text, the page on earlier work and the references now say so.
+- The page on earlier work said that no other paper has a case of the conjecture with three distinct primes. That was wrong: the case of squarefree n was known, for example n = 105. It also named the wrong authors for one paper. Both are corrected.
 - No theorem, proof or Lean file changed.
 
 ### [OAMD-2026-0061](research/OAMD-2026-0061/): Polyak's heavy ball in one dimension can fail from every distant start at rest
@@ -562,6 +644,14 @@ We found these after publication. No theorem or proof is affected.
 
 ### [OAMD-2026-0066](research/OAMD-2026-0066/): The lower circular von Neumann–Jordan constant of complex ℓ₁ⁿ
 
+**Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0066-v2/research/OAMD-2026-0066))
+
+- The study listed the pairs that attain the constant as its own addition. A large part of that description, the angles and the equal weights, already follows from the conditions for equality in a theorem that S. Borodachov and five co-authors published in 2024. The text and the page on earlier work now say so.
+- The text now says that the same theorem settles Linhart's conjecture in every dimension, not only in the plane, and names our later study OAMD-2026-0084.
+- The page on earlier work said that our study OAMD-2026-0034 names the case of three or more coordinates as unknown. Its present version refers to this study instead.
+- The pair of vectors that attains the constant is already in a proof of the paper by Li, Zhao and Li, for every number of coordinates and the maximum norm. The credit was missing for more than two coordinates.
+- No theorem, proof or Lean file changed.
+
 **Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0066-v1/research/OAMD-2026-0066))
 
 - Version 1 claimed too much. It said that this study adds the polygon statement of Section 4 for segments of different lengths. That statement already follows from a theorem of S. Borodachov, P. Boyvalenkov, P. Dragnev, D. Hardin, E. Saff and M. Stoyanova (arXiv:2412.07442, Theorem 7.1 and Corollary 7.5). We had missed their paper.
@@ -601,6 +691,54 @@ We found these after publication. No theorem or proof is affected.
 - The subtitle and the one-line description said that six permutations reach the bound 1/2, without saying for which t. This holds for t = 3 only. For larger t the sum is at most 4/11. Both now say so.
 - No theorem, proof or Lean file changed.
 
+### [OAMD-2026-0072](research/OAMD-2026-0072/): Circular means of any exponent in the complex ℓₚ plane
+
+**Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0072-v1/research/OAMD-2026-0072))
+
+- The PDF of version 1 called itself version 2 in the footer. The number is now right.
+- The remark on more coordinates called all other cases open. For even p with q at most p and enough coordinates, the proof in this note already gives the value. The text now says so.
+- The credit to Pavlović (1988) now names the remark that extends the theorem to exponents up to 2.
+- No theorem, proof or Lean file changed.
+
+### [OAMD-2026-0074](research/OAMD-2026-0074/): No tree is worse than the star in the random tree search game
+
+**Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0074-v1/research/OAMD-2026-0074))
+
+- The text said that an inequality in Stone's note would give the odd case, and that the note does not prove it. By an identity in the same note the inequality is equivalent to Theorem 1, so Theorem 1 proves it. The text now says so.
+- No theorem, proof or Lean file changed.
+
+### [OAMD-2026-0075](research/OAMD-2026-0075/): How far a growing circle can reach in the ℓ₁-sum of two Hilbert spaces
+
+**Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0075-v1/research/OAMD-2026-0075))
+
+- For two copies of the complex numbers, one inequality in the proof also follows from a theorem of Davie, Haagerup and Tonge on 2×2 matrices, as version 5 of the companion study OAMD-2026-0017 says. The text now says so.
+- The footer of the PDF of version 1 named another study by mistake. It now has the right number.
+- The page on Lean said that "we" compared the formal definitions with the source. AI systems did this, and no human. The page now says so.
+- No theorem, proof or Lean file changed.
+
+### [OAMD-2026-0076](research/OAMD-2026-0076/): The zero forcing number of powers of a graph times a long path
+
+**Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0076-v1/research/OAMD-2026-0076))
+
+- The value for k = 1 was credited to a paper of 2017. That paper credits it to the AIM group (2008), and the text now says so.
+- The existence of real symmetric matrices with prescribed eigenvalues and a given graph is now also credited to Monfared and Shader. The text said that the preprint of Abiad and others began the study of these numbers. It now says the systematic study.
+- No theorem, proof or Lean file changed.
+
+### [OAMD-2026-0077](research/OAMD-2026-0077/): Voting rules that see only who wins each duel
+
+**Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0077-v1/research/OAMD-2026-0077))
+
+- The introduction said that Kizilkaya, Kalayci, Kempe and Micha studied the median mainly for rules that see all rankings. They also have rules and bounds for rules that see only the duels. The text now says so.
+- Three credits were added: a rule of the same authors with the guarantee 4 minus 1/m, and in the paper on the total distance, earlier claims by Anshelevich and others and by Kempe and a bound of 4.
+- No theorem, proof or Lean file changed.
+
+### [OAMD-2026-0078](research/OAMD-2026-0078/): An old answer to a question about bisectors in normed planes
+
+**Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0078-v1/research/OAMD-2026-0078))
+
+- Two credits were missing. The example that shows that the constant 1/2 is sharp goes back to James (1945), as a later paper reports. The vectors that give equality in Theorem 1 for small r are in the proof of Example 4.1 of reference [1].
+- No theorem, proof or Lean file changed.
+
 ### [OAMD-2026-0079](research/OAMD-2026-0079/): The exact worst-case regret of follow the leader
 
 **Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0079-v1/research/OAMD-2026-0079))
@@ -624,12 +762,45 @@ We found these after publication. No theorem or proof is affected.
 - Two sentences are now clearer: what the source asks in its Remark 3.7, and for which means the equivalence is routine.
 - No theorem, proof or Lean file changed.
 
+### [OAMD-2026-0081](research/OAMD-2026-0081/): Five quantum states whose overlaps no pure states have
+
+**Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0081-v1/research/OAMD-2026-0081))
+
+- The text gave the case of graphs without a K4 minor, and the failure of Conjectures 7.22 and 7.23, to our study OAMD-2026-0038 alone. That study says that both follow in a few lines from earlier work of others. The text now names this work.
+- No theorem, proof or Lean file changed.
+
+### [OAMD-2026-0082](research/OAMD-2026-0082/): Hermitian Toeplitz determinants of convex functions, for matrices of every size
+
+**Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0082-v1/research/OAMD-2026-0082))
+
+- The summary said that earlier papers had settled the orders up to 4 one at a time. One paper treats two orders together. The words are gone.
+- No theorem, proof or Lean file changed.
+
 ### [OAMD-2026-0083](research/OAMD-2026-0083/): When can the entropy of a sum exceed the entropy of a difference?
+
+**Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0083-v2/research/OAMD-2026-0083))
+
+- Our direct proof for groups with three elements was called different and shorter. It is a special case of a theorem of Harremoës and Topsøe (2001) on the largest entropy for a given sum of squares. The text now credits them.
+- No theorem, proof or Lean file changed.
 
 **Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0083-v1/research/OAMD-2026-0083))
 
 - The text did not say that the third example of the source has only six values. It does now. The number eight holds for whole numbers.
 - One remark could be read as if the case of more than three values were settled. It concerns only some sets of four integers, and the text now says so.
+- No theorem, proof or Lean file changed.
+
+### [OAMD-2026-0084](research/OAMD-2026-0084/): Linhart's conjecture on the variance of the width of zonotopes
+
+**Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0084-v1/research/OAMD-2026-0084))
+
+- For equal lengths, the proof in Linhart’s paper of 1988 already gives bound (a), except for the values of two constants that depend only on d, and shows that only regular zonotopes reach it. The text now credits this.
+- No theorem, proof or Lean file changed.
+
+### [OAMD-2026-0085](research/OAMD-2026-0085/): When more than n sets of odd size k force five odd intersections
+
+**Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0085-v1/research/OAMD-2026-0085))
+
+- Steps 1 to 3 of the first proof are a special case of a known theorem, the classification by E. H. Brown (1972) of quadratic forms with values modulo 4. An expert gets Theorem A and the condition on n in Theorem C from it in about ten lines each. The text had only called the tools standard. It now names the theorem. The families of Theorem B do not follow from it.
 - No theorem, proof or Lean file changed.
 
 ### [OAMD-2026-0086](research/OAMD-2026-0086/): One distance behind several convergence theorems for rational recurrences
@@ -641,9 +812,52 @@ We found these after publication. No theorem or proof is affected.
 - For part of the parameters in three more conjectures we still found no earlier proof.
 - No theorem, proof or Lean file changed.
 
+### [OAMD-2026-0089](research/OAMD-2026-0089/): Numbers whose multiples have the same digit sums
+
+**Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0089-v1/research/OAMD-2026-0089))
+
+- For 9n and 18n with two repeated digit sums, the study gave a first difference at n = 1111111074074 and called the least such n unknown. The least n is 16111111111. The text now says so and gives the short argument, and the test program checks both values there.
+- No theorem, proof or Lean file changed.
+
 ### [OAMD-2026-0090](research/OAMD-2026-0090/): The Kreiss constant of a 2×2 matrix and its largest transient growth
 
 **Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0090-v1/research/OAMD-2026-0090))
 
 - Version 1 did not say that two short arguments in Section 7 came from the AI session that reviewed the literature: the bound that follows from the theorem on powers, and the equality for one Möbius map. The page on AI systems now says so.
+- No theorem, proof or Lean file changed.
+
+### [OAMD-2026-0091](research/OAMD-2026-0091/): The earth mover's correlation of a bivariate normal pair
+
+**Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0091-v1/research/OAMD-2026-0091))
+
+- The summary said that the measure is how much mass must move. It is the work of moving the mass, that is, mass times distance. The other pages had this right.
+- No theorem, proof or Lean file changed.
+
+### [OAMD-2026-0092](research/OAMD-2026-0092/): Irreducible counterexamples to a conjecture on doubly stochastic matrices
+
+**Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0092-v1/research/OAMD-2026-0092))
+
+- For t between 0 and 1/n, the matrix in Theorem 1(a) lies on the segment from the starting matrix to the matrix of He, and the same argument works for it. The text had listed this case next to the even orders without saying so. The credit is now given.
+- No theorem, proof or Lean file changed.
+
+### [OAMD-2026-0097](research/OAMD-2026-0097/): One trust-region step and one line search on a polytope: explicit two-sided bounds for the worst case
+
+**Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0097-v1/research/OAMD-2026-0097))
+
+- The text said that the exact guarantee is not known for any number of inequalities. For two inequalities it is known, and it is 1. The sentence now starts at three.
+- No theorem, proof or Lean file changed.
+
+### [OAMD-2026-0099](research/OAMD-2026-0099/): One of two facilities: every strategyproof random rule sometimes loses at least a tenth
+
+**Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0099-v1/research/OAMD-2026-0099))
+
+- The earlier lower bound 24/23 was dated 2025. It already stands in the abstract of a conference paper by Fang and Liu of 2024, which the study did not name. The year is corrected and the paper is credited.
+- No theorem, proof or Lean file changed.
+
+### [OAMD-2026-0100](research/OAMD-2026-0100/): When does adding universal vertices repair a triangle-density bound?
+
+**Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0100-v1/research/OAMD-2026-0100))
+
+- The section on earlier work said that study OAMD-2026-0004 had settled the equality case only for one kind of graph. Part 1 of its Theorem 2 also settles the graphs that satisfy the bound themselves. The text now says so.
+- The footer of the PDF now has the number of the study.
 - No theorem, proof or Lean file changed.

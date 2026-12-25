@@ -23,7 +23,7 @@ We are not taking in new studies yet. If you have a shorter proof or a stronger 
 
 ## Send a change
 
-- **Study folders** (`research/OAMD-…`) are not edited after they are published. Each one has a tag, and its checksums are part of the record.
+- **Study folders** (`research/OAMD-…`) are not edited after they are published, with one exception that the [change log](CHANGELOG.md) names. Each version has a tag, and its checksums are part of the record.
   If something in one is wrong, open an issue. A correction becomes a new version.
 - **`README.md` and `catalogue.json`** are written by a program. Describe the change in an issue instead of editing them.
 - **Everything else**, such as the guides and the scripts, can be changed with a pull request. Run `python3 scripts/check.py` first.
