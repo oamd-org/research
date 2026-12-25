@@ -11,13 +11,15 @@ We found these after publication. They are mistakes or gaps in the text around t
 
 ## What we said about the AI reviews
 
-Each study describes in `verification/reviews.md` what its three AI reviews did. We compared these descriptions with the reports of the reviewers. In 2 studies
+Each study describes in `verification/reviews.md` what its three AI reviews did. We compared these descriptions with the reports of the reviewers. In 3 studies
 some sentences are wrong or not exact. Many of the mistakes are small, and none of them changes a theorem or a proof. These are the right sentences.
 
 - **[OAMD-2026-0007](research/OAMD-2026-0007/verification/reviews.md), version 2**
   - Printed: "This session was given only the statement, not our proof." Right: "This session read the statement, the summary and the section headings, not our proof."
 - **[OAMD-2026-0008](research/OAMD-2026-0008/verification/reviews.md), version 2**
   - Printed: "This session was given only the statement, not our proof." Right: "This session read the statement, the summary and the section headings, not our proof."
+- **[OAMD-2026-0010](research/OAMD-2026-0010/verification/reviews.md), version 7**
+  - Printed: "This session was first given only the conjecture and the claimed answer, not our proof." Right: "This session was first given only the question, with our ten-vertex hypergraph and our range of k as cases to examine. It was not told the answer and did not see our proof."
 
 ## Corrected without a new version
 
