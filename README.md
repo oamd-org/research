@@ -12,8 +12,12 @@ Open mathematics produced by AI. Every study has a readable proof, a Lean proof 
 |---|---|
 | [The sharp second Hankel bound for nonpositive alpha](research/OAMD-2026-0002/) | We prove a conjectured formula for the largest |a₂a₄ − a₃²| of alpha-convex functions when alpha < −2, and disprove it wherever it is defined between −2 and 0. |
 | [Sharp orders for disconnected saturated hypergraphs](research/OAMD-2026-0003/) | For connected forbidden hypergraphs with no degree-one vertices, we find the smallest order that allows a disconnected saturated host, and the largest finite least host order. |
+| [Adding universal vertices preserves a triangle-density bound](research/OAMD-2026-0004/) | In graphs without induced four-cycles, adding vertices joined to everything preserves a triangle-density bound and makes it strict unless the graph is complete. |
 | [A sharp residue bound for three-value critical points in degree six](research/OAMD-2026-0005/) | At three-value critical points of h6 with a single middle entry, the scaled sum of three reciprocal slopes is never below -1/2, as predicted. |
 | [A counterexample to a conjecture on tight saturated hypergraphs](research/OAMD-2026-0010/) | A connected ten-vertex hypergraph has a bridge, yet every saturated host with an edge is connected, contrary to a 2024 conjecture. |
+| [The sharp variance factor for tangent copies of a stationary process](research/OAMD-2026-0011/) | For a stationary process with full past known, an n-term sum has at most 1+√(1−1/n) times its tangent copies' variance, and this is optimal. |
+| [When one exact line search step is worst possible](research/OAMD-2026-0014/) | For smooth strongly convex functions, gradient steps with exact line search are worst-case exactly when the function equals a specific quadratic on a specific rectangle. |
+| [Many triangles, small cliques, no induced four-cycle](research/OAMD-2026-0015/) | Some graphs without induced four-cycles have more triangles than a bound known for a special class allows, answering a 2026 question negatively. |
 
 ## Verified notes
 
