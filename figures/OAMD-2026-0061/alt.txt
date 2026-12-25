@@ -1,0 +1,1 @@
+A valley-shaped graph with three balls joined by arrows that hop from x = 16 to -5 to 0 and back, and below it a line of starting points on which only the part from about -80.6 to 15.2 leads to the lowest point.
