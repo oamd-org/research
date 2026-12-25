@@ -1,14 +1,12 @@
 # Change log
 
-First public release: 25 December 2026. There are 81 studies. 53 of them have been corrected since, in 75 new versions. A corrected
+First public release: 25 December 2026. There are 82 studies. 55 of them have been corrected since, in 84 new versions. A corrected
 study keeps its number and address. The files of each earlier version stay under their tag. The [corrections page](https://oamd-org.github.io/corrections.html) shows the same list.
 
 ## Known problems, not corrected yet
 
 We found these after publication. No theorem or proof is affected.
 
-- **[OAMD-2026-0002](research/OAMD-2026-0002/), version 2.** One of the listed contributions is not new. For alpha below −2, that every admissible input comes from an alpha-convex function follows in a few lines from published theorems. The next version says so.
-- **[OAMD-2026-0011](research/OAMD-2026-0011/), version 2.** The formula for finite memory follows from a formula of Bénéteau, Manolaki and Seco (2021), which the study does not cite. The study will become a note.
 - **[OAMD-2026-0055](research/OAMD-2026-0055/), version 2.** The study quotes the lower bound 24/23 from a paper of Fang, Fang, Liu and Li. The journal published a correction to that paper in April 2026 (doi:10.1007/s10458-026-09746-8). We could not open it, so the number may have changed. The theorems of the study do not use it.
 
 ## Corrected without a new version
@@ -20,6 +18,13 @@ We found these after publication. No theorem or proof is affected.
 ## New versions
 
 ### [OAMD-2026-0002](research/OAMD-2026-0002/): The sharp second Hankel bound for nonpositive alpha
+
+**Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0002-v2/research/OAMD-2026-0002))
+
+- The study presented as its own finding that for alpha < -2 every input with positive real part comes from an alpha-convex function. This follows in a few lines from classical theorems: one of Marx (1932) and Strohhäcker (1933), or one of Miller and Mocanu. We found the consequence nowhere in print. The text now says so and gives the arguments.
+- One more step of the proof below -2, the maximum at a fixed radius, is a known theorem of Choi, Kim and Sugawa (2007). The text now says so.
+- The page on earlier work now names two papers on negative alpha that we could not open.
+- No theorem, proof or Lean file changed.
 
 **Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0002-v1/research/OAMD-2026-0002))
 
@@ -34,7 +39,20 @@ We found these after publication. No theorem or proof is affected.
 - The one-line description left out two conditions of the theorem: all edges have the same size, which is at least four, and the host has at least one edge.
 - No theorem, proof or Lean file changed.
 
+### [OAMD-2026-0004](research/OAMD-2026-0004/): Adding universal vertices preserves a triangle-density bound
+
+**Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0004-v1/research/OAMD-2026-0004))
+
+- Several sentences about the paper of Fløystad and Holmsen left out a condition. Their Theorem 2 and Proposition 19 are for graphs without an induced four-cycle. The text now says so.
+- No theorem, proof or Lean file changed.
+
 ### [OAMD-2026-0005](research/OAMD-2026-0005/): A sharp residue bound for three-value critical points in degree six
+
+**Version 4, 2026-12-25** ([files of version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0005-v3/research/OAMD-2026-0005))
+
+- Part 1 of the theorem, that L is positive and the signs of the three slopes, is already in Eriksson's Theorem 1.4. On the unit sphere, that L is positive is Hunter's theorem. The text now says so.
+- The text spoke of every even degree where the cited theorems need degree four or more. It now says that even degrees are at least four.
+- No theorem, proof or Lean file changed.
 
 **Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0005-v2/research/OAMD-2026-0005))
 
@@ -78,6 +96,11 @@ We found these after publication. No theorem or proof is affected.
 - No theorem, proof or Lean file changed.
 
 ### [OAMD-2026-0011](research/OAMD-2026-0011/): The sharp variance factor for tangent copies of a stationary process
+
+**Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0011-v2/research/OAMD-2026-0011))
+
+- The study called its results a candidate discovery. The constant for the full past follows from classical prediction theory. The constant for finite memory follows from a formula of Bénéteau, Manolaki and Seco (2021) on polynomial approximation, which we had missed. The text now says so, and the study is now called a note.
+- No theorem, proof or Lean file changed.
 
 **Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0011-v1/research/OAMD-2026-0011))
 
@@ -136,6 +159,11 @@ We found these after publication. No theorem or proof is affected.
 - No theorem, proof or Lean file changed.
 
 ### [OAMD-2026-0017](research/OAMD-2026-0017/): The circular Dunkl–Williams constant of the complex ℓ₁ plane
+
+**Version 5, 2026-12-25** ([files of version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0017-v4/research/OAMD-2026-0017))
+
+- One step of the proof is also a short consequence of a known theorem. Davie, Haagerup and Tonge showed that the complex Grothendieck constant for 2×2 matrices is 1. The text now says so.
+- No theorem, proof or Lean file changed.
 
 **Version 4, 2026-12-25** ([files of version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0017-v3/research/OAMD-2026-0017))
 
@@ -241,6 +269,12 @@ We found these after publication. No theorem or proof is affected.
 
 ### [OAMD-2026-0027](research/OAMD-2026-0027/): The first free coefficient of alpha-convex functions for nonpositive alpha
 
+**Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0027-v2/research/OAMD-2026-0027))
+
+- This note uses a statement of OAMD-2026-0002 on which expressions occur for alpha < -2. The text credited it to that study alone. It is a short consequence of a classical theorem of Marx and Strohhäcker, and the text now says so.
+- The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.
+- No theorem, proof or Lean file changed.
+
 **Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0027-v1/research/OAMD-2026-0027))
 
 - Two sentences used "he" for the author of a cited paper, whose pronouns we do not know. They now use the name or speak of the paper.
@@ -261,6 +295,12 @@ We found these after publication. No theorem or proof is affected.
 - No theorem, proof or Lean file changed.
 
 ### [OAMD-2026-0029](research/OAMD-2026-0029/): When are the bounds for alpha-convex functions of negative order sharp?
+
+**Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0029-v2/research/OAMD-2026-0029))
+
+- The study presented the end point alpha = -2 of Theorem 1 and the case beta < 0 of Theorem 5 as new. A later check showed that both follow quickly from classical theorems, one of Marx and Strohhäcker and one of Suffridge. We found neither result in print, but the main step for beta < 0 is a lemma of Ruscheweyh (1977) in another form. The text now says so and gives the arguments. It also no longer calls new the maximum of |γ₂| in Theorem 3 and the existence of extremal functions in part (a) of Theorem 4, because both follow quickly from Theorem 1 and classical facts.
+- The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.
+- No theorem, proof or Lean file changed.
 
 **Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0029-v1/research/OAMD-2026-0029))
 
@@ -554,6 +594,13 @@ We found these after publication. No theorem or proof is affected.
 - The record of the search now names the later searches.
 - No theorem, proof or Lean file changed.
 
+### [OAMD-2026-0071](research/OAMD-2026-0071/): The set-tuple inequality of O'Neill and Verstraëte is not tight beyond t = 2
+
+**Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0071-v1/research/OAMD-2026-0071))
+
+- The subtitle and the one-line description said that six permutations reach the bound 1/2, without saying for which t. This holds for t = 3 only. For larger t the sum is at most 4/11. Both now say so.
+- No theorem, proof or Lean file changed.
+
 ### [OAMD-2026-0079](research/OAMD-2026-0079/): The exact worst-case regret of follow the leader
 
 **Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0079-v1/research/OAMD-2026-0079))
@@ -563,6 +610,11 @@ We found these after publication. No theorem or proof is affected.
 - No theorem, proof or Lean file changed.
 
 ### [OAMD-2026-0080](research/OAMD-2026-0080/): Weak Hardy quasi-arithmetic means are Hardy means near zero
+
+**Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0080-v2/research/OAMD-2026-0080))
+
+- Two parts of the result were implied by known work that the text did not name. The inequality at the end of Step 3 follows in a few lines from a paper of Páles and Pasteczka (2019). For increasing concave functions with a finite limit at 0 the conjecture follows from results on Cesàro–Orlicz spaces, mainly by Kiwerski and Kolwicz (2018). Both are now credited. We found nothing that implies the conjecture as a whole.
+- No theorem, proof or Lean file changed.
 
 **Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0080-v1/research/OAMD-2026-0080))
 

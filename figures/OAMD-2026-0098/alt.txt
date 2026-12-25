@@ -1,0 +1,1 @@
+Four strips for p = 1 to 4 over an axis for alpha. In each strip a blue block, where every expression occurs, reaches from the left as far as alpha = -2/p, so it grows with p, and an orange triangle between -2/p and 0 marks first coefficients that are impossible.
