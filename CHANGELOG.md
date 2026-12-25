@@ -1,23 +1,168 @@
 # Change log
 
-First public release: 25 December 2026. There are 83 studies. 82 of them have been corrected since, in 201 new versions. A corrected
+First public release: 25 December 2026. There are 83 studies. 82 of them have been corrected since, in 217 new versions. A corrected
 study keeps its number and address. The files of each earlier version stay under their tag. The [corrections page](https://oamd-org.github.io/corrections.html) shows the same list.
 
 ## Known problems, not corrected yet
 
 We found these after publication. They are mistakes or gaps in the text around the theorems, not in the Lean proofs.
 
-- **[OAMD-2026-0038](research/OAMD-2026-0038/), version 2.** The page with the AI reviews says that the label "candidate discovery" stays. That is out of date. The study has been a verified note since version 2, because its main theorem follows in a few lines from published results.
-- **[OAMD-2026-0063](research/OAMD-2026-0063/), version 3.** Section 6 has a strict inequality in the comparison for all clique sizes, with the constant 2.82. For a graph without edges both sides are 0, so the sign must be "at most" there. No proof uses it.
-- **[OAMD-2026-0063](research/OAMD-2026-0063/), version 3.** A comment in the file Main.lean, above the theorem clique_ge, leaves out the condition that the graph has no induced four-cycle. The theorem itself has this condition.
-- **[OAMD-2026-0064](research/OAMD-2026-0064/), version 3.** Two sentences on finite chains, in Step 1 of the proof and in the second remark of Section 6, leave out a condition. They hold for chains in which every state has positive mass; otherwise they hold only at the states of positive mass. The theorem and the bound are not affected.
-- **[OAMD-2026-0072](research/OAMD-2026-0072/), version 3.** A comment in the file Audit.lean says that its statements use only notions of the library Mathlib. This is not true of audit_hilbert, which uses the two formulas of this study.
-- **[OAMD-2026-0072](research/OAMD-2026-0072/), version 3.** The list of what Lean does not check, on the page on the Lean proof, leaves out the remark in Section 8 on the classical theorem on rearrangements. That remark has a written argument only, as Section 7 of the text says.
-- **[OAMD-2026-0084](research/OAMD-2026-0084/), version 3.** The summary at the top of the paper compares zonotopes with the same number of segments and the same mean width. They must also lie in a space of the same dimension, as the conjecture in Section 1 says.
-- **[OAMD-2026-0084](research/OAMD-2026-0084/), version 3.** A comment in the file Audit.lean says that only notions of the library Mathlib appear in its statements. This is not true of the last two, audit_cube and audit_hexagon. They use the definition of a regular system from this study.
-- **[OAMD-2026-0086](research/OAMD-2026-0086/), version 3.** A comment at the top of the file Main.lean says that equation 11 is treated for all parameters. That is wrong. The theorem there needs A to be smaller than α, as the text and the Lean statement say.
-- **[OAMD-2026-0092](research/OAMD-2026-0092/), version 3.** The page on the AI systems and the list of changes say that one session wrote the first version. The session that searched the literature had also written the sentences on the paper of Reams, in Sections 5 and 7 and on the novelty page.
-- **[OAMD-2026-0097](research/OAMD-2026-0097/), version 3.** Section 8 and the page on the Lean proof list what Lean does not check. The lists leave out two statements of Section 1: that the centre is unique, and that the matrix H is positive definite. Both have a short written argument only. The Lean statements do not need them.
+- **6 studies, the file `AI_DISCLOSURE.md`.** The last paragraph says that the sessions that checked the study had no part in the research. That is not exact. As the same page says further up, one or more of them supplied something that is now in the study. [OAMD-2026-0024](research/OAMD-2026-0024/AI_DISCLOSURE.md), [OAMD-2026-0048](research/OAMD-2026-0048/AI_DISCLOSURE.md), [OAMD-2026-0062](research/OAMD-2026-0062/AI_DISCLOSURE.md), [OAMD-2026-0076](research/OAMD-2026-0076/AI_DISCLOSURE.md), [OAMD-2026-0090](research/OAMD-2026-0090/AI_DISCLOSURE.md), [OAMD-2026-0098](research/OAMD-2026-0098/AI_DISCLOSURE.md)
+- **13 studies, the file `AI_DISCLOSURE.md`.** The last paragraph calls the reviewing models, Claude Opus 5.6 and Claude Opus 5.5, closely related to the one that prepared the study. That says too little. Claude Opus 5.6 prepared these studies, so some of the reviews ran on the same model. [OAMD-2026-0047](research/OAMD-2026-0047/AI_DISCLOSURE.md), [OAMD-2026-0058](research/OAMD-2026-0058/AI_DISCLOSURE.md), [OAMD-2026-0065](research/OAMD-2026-0065/AI_DISCLOSURE.md), [OAMD-2026-0066](research/OAMD-2026-0066/AI_DISCLOSURE.md), [OAMD-2026-0067](research/OAMD-2026-0067/AI_DISCLOSURE.md), [OAMD-2026-0068](research/OAMD-2026-0068/AI_DISCLOSURE.md), [OAMD-2026-0071](research/OAMD-2026-0071/AI_DISCLOSURE.md), [OAMD-2026-0074](research/OAMD-2026-0074/AI_DISCLOSURE.md), [OAMD-2026-0082](research/OAMD-2026-0082/AI_DISCLOSURE.md), [OAMD-2026-0083](research/OAMD-2026-0083/AI_DISCLOSURE.md), [OAMD-2026-0085](research/OAMD-2026-0085/AI_DISCLOSURE.md), [OAMD-2026-0090](research/OAMD-2026-0090/AI_DISCLOSURE.md), [OAMD-2026-0091](research/OAMD-2026-0091/AI_DISCLOSURE.md)
+- **6 studies, the file `AI_DISCLOSURE.md`.** The last paragraph says that the reviews ran on Claude Opus 5.6 and Claude Opus 5.5. Our records show only Claude Opus 5.6 for these studies, the model that also prepared them. [OAMD-2026-0076](research/OAMD-2026-0076/AI_DISCLOSURE.md), [OAMD-2026-0095](research/OAMD-2026-0095/AI_DISCLOSURE.md), [OAMD-2026-0096](research/OAMD-2026-0096/AI_DISCLOSURE.md), [OAMD-2026-0098](research/OAMD-2026-0098/AI_DISCLOSURE.md), [OAMD-2026-0099](research/OAMD-2026-0099/AI_DISCLOSURE.md), [OAMD-2026-0100](research/OAMD-2026-0100/AI_DISCLOSURE.md)
+
+## What we said about the AI reviews
+
+Each study describes in `verification/reviews.md` what its three AI reviews did. We compared these descriptions with the reports of the reviewers. In 46 studies
+some sentences are wrong or not exact. Many of the mistakes are small, and none of them changes a theorem or a proof. These are the right sentences.
+
+- **[OAMD-2026-0001](research/OAMD-2026-0001/verification/reviews.md), version 2**
+  - Printed: "This session searched for earlier versions of the bound. It found the ingredients in the literature but no earlier statement of the general bound." Right: "This session searched the literature and opened the cited sources. In the end it found the credits right and the statement on novelty cautious."
+  - Printed: "It could not open Welch's 1974 paper or that of Gurvits and Samorodnitsky." Right: "It has not read Welch's 1974 paper or that of Gurvits and Samorodnitsky."
+- **[OAMD-2026-0002](research/OAMD-2026-0002/verification/reviews.md), version 4**
+  - Printed: "then tried four false variants, which Lean rejected." Right: "then tried four altered forms, which Lean rejected."
+  - Printed: "It asked for eight changes, mostly to wording and credit." Right: "It asked for changes, mostly to wording and credit."
+  - Printed: "It could not open five of the older papers cited." Right: "It could not open four of the papers cited."
+- **[OAMD-2026-0003](research/OAMD-2026-0003/verification/reviews.md), version 3**
+  - Printed: "a clearer one-sentence summary, and two missing remarks in the lower bound." Right: "a correct one-line summary, and two missing remarks in the lower bound."
+  - Printed: "a new session compared every changed sentence with the theorem and the Lean statement and passed the corrected text." Right: "a new session checked every changed sentence and passed the corrected text."
+  - Printed: "already gives disconnected saturated hosts for all larger orders." Right: "already gives disconnected saturated hosts from order r(r+1) on."
+  - Printed: "and checked the threshold by exact search for edge sizes 4 to 16." Right: "and a program using part of them agreed for edge sizes 4 to 16."
+- **[OAMD-2026-0004](research/OAMD-2026-0004/verification/reviews.md), version 3**
+  - Printed: "checked the statements on all graphs" Right: "tested most statements on all graphs"
+  - Printed: "It checked every statement about the source paper and noticed that one inequality printed there fails for a path on three vertices, which does not affect this study. It asked for corrections to the summary and to the credit for one bound, and they were made." Right: "It confirmed that one inequality printed in the source paper fails for a path on three vertices, which does not affect this study. It passed four sentences on the source that left out a condition. Version 2 repairs them, two at its request."
+  - Printed: "It proved that the inequality survives when universal vertices are added, that it becomes strict unless the graph is complete, and the bound on missing edges, all with its own arguments. It also showed that enough universal vertices always repair the inequality, with an explicit number." Right: "For graphs without induced four-cycles it proved in its own way that the inequality survives when universal vertices are added, that it becomes strict unless the graph is complete, and the bound on missing edges. It also gave a number of universal vertices that repairs the inequality."
+- **[OAMD-2026-0005](research/OAMD-2026-0005/verification/reviews.md), version 5**
+  - Printed: "It found that another author, Zixuan He, announced the wider conjecture for all even degrees on 13 December 2026, in a preprint whose full text we could not obtain." Right: "Another author, Zixuan He, had announced the wider conjecture for all even degrees on 13 December 2026, in a preprint whose full text we could not obtain."
+  - Printed: "Version 2: a new session checked the changed statements about earlier work, as far as it could open the sources, and passed them." Right: "Version 2: a new session found that no statement about earlier work had changed, and passed the text."
+  - Printed: "It confirmed the bound, the equality case and the determinant factor with its own proof, which is shorter than ours and is now used in the text with an explanation of how it relates to the Lean proof." Right: "It confirmed the bound and the equality case with its own proof. Its argument for the sign is shorter than ours and is now used in the text, with an explanation of how it relates to the Lean proof."
+- **[OAMD-2026-0006](research/OAMD-2026-0006/verification/reviews.md), version 2**
+  - Printed: "and others, and corrected two citations." Right: "and others."
+  - Printed: "Two of the manuscripts cited could not be verified in full." Right: "Four related papers were not read in full."
+  - Printed: "It proved all three bounds independently, showed that the first one holds for every n with a little room to spare, and confirmed that the leading constant cannot be improved." Right: "It proved bounds (1) to (3), but was not given (4) and (5), the bounds with leaves. It showed that (3) holds for every n and that the leading constant cannot be improved."
+- **[OAMD-2026-0009](research/OAMD-2026-0009/verification/reviews.md), version 4**
+  - Printed: "mainly from Singh's dissertation of 2012 and a theorem on planar spin systems." Right: "mainly from Singh's dissertation of 2012 and a theorem on spin systems."
+  - Printed: "It asked for a journal reference and for credit to the authors who introduced the worst-case measure, and both were added." Right: "It asked for a journal reference and for credit to earlier authors for the worst-case measure, and both were added."
+  - Printed: "Version 2: a new session checked the changed statements about earlier work, as far as it could open the sources, and passed them." Right: "Version 2: a new session compared the changes. No statement about earlier work had changed."
+  - Printed: "This session was given only the statement, not our proof." Right: "This session read only the statement, not our proof."
+- **[OAMD-2026-0010](research/OAMD-2026-0010/verification/reviews.md), version 6**
+  - Printed: "It wrote a repaired version, under which the counterexample still works, and tried to break the new statement." Right: "It wrote a repaired version and checked that the counterexample still refutes it and a single edge does not."
+  - Printed: "a new session compared every changed sentence with the theorem and the Lean statement and passed the corrected text." Right: "a new session checked every changed sentence and passed the corrected text."
+  - Printed: "This session looked for an earlier disproof of the conjecture and for papers citing it, and found none." Right: "This session found no earlier disproof of the conjecture, also not in the citing papers that it opened."
+  - Printed: "that our argument for edge size 3 repeats the authors' own construction," Right: "that our argument for edge size 3 resembles the authors' construction,"
+  - Printed: "and found smaller counterexamples of its own." Right: "and found counterexamples with fewer edges."
+- **[OAMD-2026-0011](research/OAMD-2026-0011/verification/reviews.md), version 5**
+  - Printed: "Version 2: a new session compared every changed sentence with the theorem and the Lean statement and passed the corrected text. No theorem, proof or Lean file changed." Right: "Versions 2 to 5: a new session checked the changes and passed the text. One Lean file got a new comment and two examples; no theorem or proof changed."
+  - Printed: "This session found no earlier statement of the constant for stationary processes, but it found that the constant 2 and its sharpness were published and that the exact constants follow in a few lines from classical prediction theory. The study says so in its summary." Right: "This session found no earlier statement of the constant for stationary processes. It confirmed that the constant 2 is published and sharp and, as our notes said, that the exact constants follow in a few lines from classical prediction theory. The study says so."
+- **[OAMD-2026-0013](research/OAMD-2026-0013/verification/reviews.md), version 5**
+  - Printed: "One inequality in that argument was checked by computer in exact rational arithmetic." Right: "Three inequalities in it were checked by computer in exact rational arithmetic."
+- **[OAMD-2026-0014](research/OAMD-2026-0014/verification/reviews.md), version 4**
+  - Printed: "Version 2: a new session compared every changed sentence with the theorem and the Lean statement and passed the corrected text. No theorem, proof or Lean file changed." Right: "Version 2: a new session compared the corrected credit with the literature report. Version 4 adds two conditions that it had missed. No proof or Lean file changed."
+  - Printed: "it found that the statement about quadratic functions follows from a paper of Pronzato, Wynn and Zhigljavsky (2006), and that the rectangle can be computed from a formula in Taylor's thesis. The study now credits both and claims only the result for general functions." Right: "it found that for quadratic functions the statement on later steps follows from a paper of Pronzato, Wynn and Zhigljavsky (2006), and that the rectangle can be computed from a theorem in Taylor's thesis. The study credits both."
+- **[OAMD-2026-0017](research/OAMD-2026-0017/verification/reviews.md), version 6**
+  - Printed: "Version 2: a new session compared every changed sentence with the theorem and the Lean statement and passed the corrected text." Right: "Versions 2 to 6: later reviews checked all changes, without running Lean, and passed the corrected text."
+  - Printed: "Four older papers could not be read." Right: "Several older papers were not read."
+  - Printed: "This session was given only the statements and the definitions, not our proof." Right: "This session saw the statements and our example in three dimensions, no proof."
+- **[OAMD-2026-0018](research/OAMD-2026-0018/verification/reviews.md), version 5**
+  - Printed: "Version 2: a new session compared every changed sentence with the theorem and the Lean statement and passed the corrected text." Right: "Version 2 only removed a dead link, which a new session checked."
+  - Printed: "Version 4 changes one sentence on the page about earlier work, which it checked." Right: "Version 5 adds a condition. The new session had passed version 4 without it."
+  - Printed: "and that the bound itself goes back to a paper of 2002." Right: "and that our main step goes back to a paper of 2002."
+  - Printed: "It pointed out that the printed formula also has a sign that disagrees with the source's own construction." Right: "It pointed out that the printed formula differs from the source's own construction in two signs."
+- **[OAMD-2026-0024](research/OAMD-2026-0024/verification/reviews.md), version 5**
+  - Printed: "It asked for no changes." Right: "It required no changes."
+  - Printed: "Version 2: a new session compared every changed sentence with the theorem and the Lean statement and passed the corrected text." Right: "Version 2: a new session checked the changed sentences against the theorems and the source and passed the corrected text."
+- **[OAMD-2026-0028](research/OAMD-2026-0028/verification/reviews.md), version 4**
+  - Printed: "This session re-derived both theorems and the proposition for arbitrary finite groups and found no gaps." Right: "This session re-derived both theorems and the proposition and found no gaps."
+  - Printed: "The first confirmed an earlier version with larger examples. The second was given the final statements and confirmed them with its own proofs for all finite groups, and checked the example by computer for 14 groups, nonabelian ones included." Right: "The first confirmed Theorem 2 and an earlier Theorem 1 with larger examples. The second proved the final Theorem 1 and Proposition 3 again for all finite groups and checked the example by computer for 14 groups, nonabelian ones included."
+- **[OAMD-2026-0029](research/OAMD-2026-0029/verification/reviews.md), version 4**
+  - Printed: "This session re-derived the theorems on negative parameters, the example with a complex parameter and the exact range in which the estimate is sharp, and compared the Lean statements with the text." Right: "This session re-derived the theorems on negative parameters, the two worked examples and the exact range in which the estimate is sharp, and compared the Lean statements with the text."
+  - Printed: "This session read Dziok's papers of 2013 and 2014, which already state one of the estimates and wrongly claim that it is always sharp." Right: "This session read Dziok's papers of 2013 and 2014, which already state two of the bounds and wrongly claim that they are always sharp."
+  - Printed: "Two older papers could not be read." Right: "Four older papers were not read."
+- **[OAMD-2026-0032](research/OAMD-2026-0032/verification/reviews.md), version 5**
+  - Printed: "The summary now says that two equalities, not one, give the conjecture." Right: "The paper now says that two equalities, not one, give the conjecture."
+  - Printed: "It confirmed that two results used in the proofs were proved first in a public GitHub issue of 19 December 2026, as the text says." Right: "It found that two results used in the proofs were proved first in a public GitHub issue of 19 December 2026. The text now says so."
+  - Printed: "It asked for seven corrections of credits, titles and places in the source." Right: "It asked for seven corrections, among them a title and a missing citation."
+- **[OAMD-2026-0034](research/OAMD-2026-0034/verification/reviews.md), version 4**
+  - Printed: "The formal theorem covers the whole result. It asked for no changes." Right: "Lean covers the whole result. It asked for two changes in version 3."
+  - Printed: "The study was cut down to the one theorem for which it found no earlier proof." Right: "One theorem was left. This session missed that it follows from a known one."
+- **[OAMD-2026-0039](research/OAMD-2026-0039/verification/reviews.md), version 4**
+  - Printed: "After one change in the credits it read the changed parts again." Right: "It also checked Part 4 and a new credit, both added later."
+  - Printed: "This session found that Frank and Lederer had already defined the rule behind the proof and had computed the answer for at most nine candidates." Right: "This session found that Frank and Lederer had the rule behind the proof and a computer result that implies the answer for odd numbers up to 9."
+- **[OAMD-2026-0045](research/OAMD-2026-0045/verification/reviews.md), version 3**
+  - Printed: "This session found that a preprint by Wang had already given the exact value for two constraints." Right: "This session confirmed that a preprint by Wang already has the exact value for two constraints."
+- **[OAMD-2026-0047](research/OAMD-2026-0047/verification/reviews.md), version 3**
+  - Printed: "This session re-derived every step, tested the theorems on all connected graphs" Right: "This session re-derived the theorems, tested them on all connected graphs"
+  - Printed: "It also found that two steps of our proofs were known. The study credits all of this." Right: "It found two known steps in our proofs and missed a third, found by another session."
+- **[OAMD-2026-0048](research/OAMD-2026-0048/verification/reviews.md), version 4**
+  - Printed: "None of them wrote it." Right: "None of them wrote it, with two exceptions: the session that proved the claims without seeing our proof found the stronger loss term in Section 10, and the session that reviewed earlier work pointed out the route through entropy inequalities at the end of Section 5."
+- **[OAMD-2026-0049](research/OAMD-2026-0049/verification/reviews.md), version 2**
+  - Printed: "recomputed the counterexample exactly and compared the Lean statements with the source. It found no error and asked for no required change." Right: "recomputed the counterexample and compared Lean with the text. It required no change, but missed a false sentence on Lean, now corrected."
+  - Printed: "This session found no earlier answer to the conjecture." Right: "This session found no earlier answer on either pattern."
+  - Printed: "It asked for one more credit: Brazitikos and Pandis proved the bound on the number of different values before the paper we had named. The study now says so." Right: "Its main correction of the credits: Brazitikos and Pandis proved the bound on the number of different values before the paper we named. The study says so."
+  - Printed: "It confirmed the counterexample to the second observation with rigorous numerical bounds." Right: "It confirmed the counterexample to pattern (i) with rigorous numerical bounds."
+- **[OAMD-2026-0052](research/OAMD-2026-0052/verification/reviews.md), version 4**
+  - Printed: "The study says so and leaves the real case open." Right: "The study says so. The real case is mostly open."
+- **[OAMD-2026-0053](research/OAMD-2026-0053/verification/reviews.md), version 3**
+  - Printed: "This session found that a theorem of Drury and a public note of December 2026 already give smaller factors than the source, and that a record by Z. He, now removed, had announced one too." Right: "This session confirmed that a theorem of Drury and a public note of December 2026 give smaller factors than the source, and that a record by Z. He, now removed, had announced one too."
+- **[OAMD-2026-0054](research/OAMD-2026-0054/verification/reviews.md), version 4**
+  - Printed: "The main one: the text had said too much about what does not follow from a paper of September 2026. The theorems and the proofs did not change." Right: "The main one concerned what does not follow from a paper of September 2026. The sentence it proposed was wrong too, and version 3 corrects it."
+  - Printed: "For general metric spaces it found no earlier answer, so the label "candidate discovery" stays." Right: "For exponents above 0.855 it found no earlier answer, so the label "candidate discovery" stays."
+- **[OAMD-2026-0056](research/OAMD-2026-0056/verification/reviews.md), version 3**
+  - Printed: "This session re-derived every step, checked the identities by computer algebra and restated the main results in Lean." Right: "This session re-derived every step, checked the identities by computer algebra and restated some results in Lean."
+  - Printed: "It asked for small corrections of the text, mainly to list more completely what Lean does not check." Right: "It asked for five small corrections, among them a fuller list of what Lean does not check."
+  - Printed: "This session was given only the claims and proved all three again in its own way, with different extremal examples." Right: "This session was given only the claims and proved all three again in its own way, in part with other examples."
+- **[OAMD-2026-0059](research/OAMD-2026-0059/verification/reviews.md), version 2**
+  - Printed: "In the first version one Lean file did not compile and one sentence claimed too much for Lean." Right: "In the first draft one Lean file did not compile and one sentence claimed too much for Lean."
+- **[OAMD-2026-0062](research/OAMD-2026-0062/verification/reviews.md), version 3**
+  - Printed: "with one exception: the session that proved the claims without seeing our proof supplied the two examples in Section 2 and the second argument in Section 8." Right: "with two exceptions: the session that proved the claims without seeing our proof supplied the two examples in Section 2, and the session that reviewed earlier work supplied the second argument in Section 8."
+  - Printed: "The study now gives this argument, says so in its summary and calls its result small." Right: "The study gives this argument and a shorter one found later, and is now a note."
+  - Printed: "For version 3 it corrected a sentence on two proofs in the paper of Gottlieb and coauthors that it had suggested itself." Right: "Version 3 corrects a wrong sentence, suggested by this session, on the paper of Gottlieb and coauthors."
+- **[OAMD-2026-0065](research/OAMD-2026-0065/verification/reviews.md), version 3**
+  - Printed: "This session compared the study with its sources and repeated the searches that had failed before." Right: "This session compared the study with its sources and repeated failed searches. One failed again."
+  - Printed: "It advised against a conjecture for all even numbers, and the study makes none." Right: "For even numbers from ten on it proved only the two bounds."
+- **[OAMD-2026-0066](research/OAMD-2026-0066/verification/reviews.md), version 4**
+  - Printed: "It found no error in the mathematics." Right: "It found one gap in (b), now closed."
+  - Printed: "For version 3 it confirmed the sentence on the equality conditions and the remark that the theorem of 2024 holds in every dimension." Right: "For version 3 it confirmed the sentences on the equality conditions and on Linhart's conjecture in every dimension."
+  - Printed: "This session found that J. Linhart proved the polygon statement behind the result for equal segments in 1988." Right: "This session found that J. Linhart proved the polygon step for two or three equal segments in 1988."
+  - Printed: "After version 1 was public it found that a 2024 theorem of S. Borodachov and five co-authors also covers unequal segments." Right: "Later another reviewer found that a 2024 theorem of S. Borodachov and five co-authors also covers unequal segments."
+- **[OAMD-2026-0067](research/OAMD-2026-0067/verification/reviews.md), version 4**
+  - Printed: "and tested the bounds with its own programs." Right: "and recomputed the best values by program."
+  - Printed: "Both passages were rewritten as it asked." Right: "Both passages were then rewritten."
+- **[OAMD-2026-0068](research/OAMD-2026-0068/verification/reviews.md), version 3**
+  - Printed: "and found no smaller factor for this game, for this mechanism or any other." Right: "and found no smaller factor for this game in the literature."
+- **[OAMD-2026-0069](research/OAMD-2026-0069/verification/reviews.md), version 3**
+  - Printed: "It asked us to say more exactly what Lean covers: Lean proves Theorems 1 and 2, and nothing about rows of a general form. Theorem 3 has a written proof only." Right: "It asked us to say more exactly what Lean covers: for example, Theorem 2 only for vectors with two coordinates. Theorem 3 has a written proof only."
+- **[OAMD-2026-0071](research/OAMD-2026-0071/verification/reviews.md), version 4**
+  - Printed: "For version 3 it checked the condition t ≥ 3, which another AI session had found missing in the statement of Theorem B." Right: "It had missed that Theorem B needs the condition t ≥ 3. Another AI session found this, and version 4 has it throughout."
+  - Printed: "For version 3 it checked the corrected sentences." Right: "In version 4 it checked all sentences about 1/2."
+  - Printed: "the bound for every t from three on, its decay when the number of indices grows, and that the six permutations are the only case with the value one half." Right: "the bound for every t from three on, that the six permutations reach the value one half, and that this is the only case."
+  - Printed: "It also found a false sentence in our text about the case where the number of indices equals t. That sentence is corrected." Right: "Its value for the case where the number of indices equals t showed that a sentence in our text was false. It is corrected."
+- **[OAMD-2026-0075](research/OAMD-2026-0075/verification/reviews.md), version 3**
+  - Printed: "It compared every statement about other papers with those papers and asked for no change in version 1." Right: "It compared all but one statement about other papers with them and asked for no change in version 1."
+- **[OAMD-2026-0076](research/OAMD-2026-0076/verification/reviews.md), version 3**
+  - Printed: "None of them wrote it." Right: "None of them wrote it, with one exception: the session that reviewed earlier work supplied the argument in Section 10 for k ≤ ℓ−n+1 and for boxes, and the boxes named in Section 2."
+  - Printed: "It found no exception and no error." Right: "It found no exception and no gap."
+  - Printed: "A later search found a manuscript by Budnitz of December 2026 that settles paths of two and three points; it is now credited too." Right: "Another session later found a manuscript by Budnitz of December 2026 on paths of two and three points; it is now credited too."
+- **[OAMD-2026-0081](research/OAMD-2026-0081/verification/reviews.md), version 3**
+  - Printed: "This session re-derived every step, including the topological argument in Lemma 4, compared the quotations and definitions with the thesis, and restated the Lean theorems in basic terms." Right: "This session re-derived every step, including the topological argument in Lemma 4, compared the quotations and definitions with the thesis, and restated Theorem 1 in Lean in basic terms."
+- **[OAMD-2026-0083](research/OAMD-2026-0083/verification/reviews.md), version 4**
+  - Printed: "This session checked every step and constant again with exact arithmetic, also in the long proof that three whole numbers are not enough." Right: "This session checked every step and recomputed every constant, also in the long proof that three whole numbers are not enough."
+- **[OAMD-2026-0085](research/OAMD-2026-0085/verification/reviews.md), version 3**
+  - Printed: "It noted that some steps are standard and that a few older papers could not be opened." Right: "It noted that some steps are standard. It did not read a few older papers."
+- **[OAMD-2026-0089](research/OAMD-2026-0089/verification/reviews.md), version 3**
+  - Printed: "It asked for one clearer explanation in the worked example, which was changed." Right: "It found a wrong remark on the proof in the worked example, now corrected."
+- **[OAMD-2026-0090](research/OAMD-2026-0090/verification/reviews.md), version 3**
+  - Printed: "This session was given only the claims and proved them again in its own way, including the closed formula and the two statements that Lean does not check." Right: "This session was given only the claims and proved them again in its own way, including three that Lean does not check, one of them the closed formula."
+  - Printed: "It compared them with several hundred random matrices by computer." Right: "It tested three of them on 400 to 60,000 random matrices each."
+- **[OAMD-2026-0091](research/OAMD-2026-0091/verification/reviews.md), version 3**
+  - Printed: "a 2021 survey already names the value for equal variances, and the criterion behind the short argument for the exact range was used before for another distance." Right: "a 2021 survey names the value for equal variances (probably a slip), and the criterion behind the short proof of the range was used before for another distance."
+- **[OAMD-2026-0095](research/OAMD-2026-0095/verification/reviews.md), version 2**
+  - Printed: "It contributed Theorem 3 (a) itself, and corrected six sentences, among them the one-line summary." Right: "It contributed Theorem 3 (a). The one-line summary it wrote lacked a condition and is corrected."
+- **[OAMD-2026-0098](research/OAMD-2026-0098/verification/reviews.md), version 3**
+  - Printed: "None of them wrote it." Right: "None of them wrote it, with two exceptions: the session that reviewed earlier work supplied the description for α = −1, and the session that reviewed the mathematics supplied the example with |F′(0)| ≈ 0.541 and the statement on symmetric functions."
+  - Printed: "The remark on a second problem in the same paper was not in its list." Right: "Four smaller parts of the text were not in its list."
+- **[OAMD-2026-0100](research/OAMD-2026-0100/verification/reviews.md), version 3**
+  - Printed: "of the theorem on gaps, of the boundary case with b > 0, or of the two examples." Right: "of the theorem on gaps, the full answer in the boundary case or the examples."
 
 ## Corrected without a new version
 
@@ -370,6 +515,11 @@ We found these after publication. They are mistakes or gaps in the text around t
 
 ### [OAMD-2026-0019](research/OAMD-2026-0019/): Disconnected saturated hosts for patterns of minimum degree at least three
 
+**Version 5, 2026-12-25** ([files of version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0019-v4/research/OAMD-2026-0019))
+
+- The page on the use of AI said that the session that led the study wrote the text. That session wrote only the first version, and some passages on earlier work in it were worded by the session that checked the literature. Other AI sessions wrote the corrections in versions 2 to 4. The page now says so.
+- No theorem, proof or Lean statement changed.
+
 **Version 4, 2026-12-25** ([files of version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0019-v3/research/OAMD-2026-0019))
 
 - Three sentences left out a condition and were false as worded. The summary of the paper did not say that a host must have at least one edge. Without an edge, two or more vertices that are too few for an edge would already be a host in separate pieces. In the list of what Lean checks, one item now says that the least order concerns disconnected hosts, and another that the pattern must be connected. The theorem, its lemmas and the Lean statements always had these conditions.
@@ -607,6 +757,12 @@ We found these after publication. They are mistakes or gaps in the text around t
 
 ### [OAMD-2026-0031](research/OAMD-2026-0031/): An exact gain curve for a switched linear system, and a gain jump in the plane
 
+**Version 5, 2026-12-25** ([files of version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0031-v4/research/OAMD-2026-0031))
+
+- The page on the use of AI said that the session that found the proofs also wrote this text. It wrote the first version. Other AI sessions corrected some sentences before the first publication, and they wrote the corrections in versions 2 to 4. The page now says so.
+- The same page said that the sessions that checked the study had no part in the research. There is one exception: the session that proved the claims again without seeing our proof suggested Example 5. The page now names it there too.
+- No theorem, proof or Lean statement changed.
+
 **Version 4, 2026-12-25** ([files of version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0031-v3/research/OAMD-2026-0031))
 
 - One printed decimal in the proof for Example 5 was wrong. The slope is -0.2833..., not -0.2834.... The proof only needs that it is not zero.
@@ -680,6 +836,14 @@ We found these after publication. They are mistakes or gaps in the text around t
 
 ### [OAMD-2026-0035](research/OAMD-2026-0035/): Edge-count counterexamples to an Ore-type conjecture on Berge cycles stop at nine vertices
 
+**Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0035-v2/research/OAMD-2026-0035))
+
+- The page on the use of AI listed only the work on the first version. It did not say that another AI session wrote the corrections in version 2. It now says so.
+- The same page said that separate Claude Opus 5.6 sessions check every edition of OAMD. That was false. Some checks of other studies ran as Claude Opus 5.5. The page now names the model for the checks of this study only.
+- The lists of what Lean does not check now name the remark in Section 2 that the bound on the size of the edges is needed.
+- The proof of Theorem 2 now says at its start that every edge of the hypergraph has at most three vertices. The proof always used this.
+- No theorem, no step of a proof and no Lean file changed.
+
 **Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0035-v1/research/OAMD-2026-0035))
 
 - The headline formula left out that every edge has at most three vertices. Without this condition it was false for every n ≥ 10: the hypergraph whose only edge contains all n vertices satisfies the degree condition. The formula now names the condition. Theorems 1 and 2 always had it.
@@ -688,6 +852,14 @@ We found these after publication. They are mistakes or gaps in the text around t
 - No theorem, proof or Lean file changed.
 
 ### [OAMD-2026-0037](research/OAMD-2026-0037/): When are the largest p-singular families of GL(n,q) Sylow translates?
+
+**Version 6, 2026-12-25** ([files of version 5](https://github.com/oamd-org/research/tree/OAMD-2026-0037-v5/research/OAMD-2026-0037))
+
+- The page on the use of AI listed only the work on the first version. It did not say that other AI sessions wrote the corrections in versions 2 to 5. It now says so. It also says that the session that reviews the mathematics proposed the wording of some passages of the first version.
+- In the table of what Lean checks, the row for Step 1 spoke of a central element of any finite group. As worded this was false. The Lean theorem needs a central element that is not 1 and whose order is not divisible by p, in a group whose order is divisible by p. The table now says so. The paper uses this step only for scalar matrices other than 1 with n at least 2. They always meet these conditions, so Theorem 1 is not affected.
+- The list of what Lean does not check now names the same condition on the order of the central element.
+- Five places in the comments of the file Main.lean left out a condition and were false as worded. The comment above the theorem for Step 1 left out that p must divide the order of the group. Another one called 1 the only scalar over the field with two elements. It is the only one that is not zero. The comment above the theorem on all other cases and one heading left out that n must be at least 2. The introduction of the file left out that p is 2 in the line on symmetric groups.
+- No theorem, proof or Lean statement changed.
 
 **Version 5, 2026-12-25** ([files of version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0037-v4/research/OAMD-2026-0037))
 
@@ -713,6 +885,13 @@ We found these after publication. They are mistakes or gaps in the text around t
 - No theorem, proof or Lean file changed.
 
 ### [OAMD-2026-0038](research/OAMD-2026-0038/): Convex sets of state overlaps and graphs without a K4 minor
+
+**Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0038-v2/research/OAMD-2026-0038))
+
+- The page on the use of AI did not say that other AI sessions wrote the corrections in version 2, or that reviewers proposed the wording of some passages of version 1. It now says so. It also said that no reviewing session had a part in the research, and the page with the AI reviews said that none of them wrote the study. There is one exception: the last step in the derivation of Theorem 2 from published results, the one for density matrices, came from the session that reviews the mathematics. Both pages now name it.
+- The page with the AI reviews said that the label "candidate discovery" stays. That was out of date. The study has been a verified note since version 2, because its main theorem follows in a few lines from published results. The page now says so, and it says that the review of earlier work and the review of the mathematics had both missed this at first.
+- The page with the AI reviews also said that two papers state the opposite of Theorem 1. That was worded too strongly. The page now says that they describe the possible values differently, and the text explains the difference.
+- No theorem, proof or Lean statement changed.
 
 **Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0038-v1/research/OAMD-2026-0038))
 
@@ -808,6 +987,18 @@ We found these after publication. They are mistakes or gaps in the text around t
 - No theorem and no Lean file changed. The argument of the proof is the same.
 
 ### [OAMD-2026-0046](research/OAMD-2026-0046/): Conserved quantities of a fourth-order max recurrence
+
+**Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0046-v2/research/OAMD-2026-0046))
+
+- Some comments in the Lean files said too much. Such comments are notes for human readers, and Lean does not check them. One said that no relation between the three quantities holds on a certain set. That was false: V₁ is smaller than V₂ there, so max(0, V₁ − V₂) = 0 is a relation that holds. The comment now says what is true: a relation that holds on this set must be zero at all values in a nonempty open set.
+- A heading and two comments said that there is no fourth quantity. That was false too, because the sum V₁ + V₂ is another one. The word independent was missing, and all three now have it.
+- A comment said, without naming the region, that wherever x − w is at most z every continuous conserved quantity is a function of the three. Outside the region this can be false, for example near the start (10, 9, 8, 7). The comment now names the region. Two comments spoke of open sets where nonempty open sets are meant, and they now say so.
+- The page on Lean warned the reader about most of these comments. The warning is no longer needed and was taken out.
+- In Section 9, a sentence on the source spoke of the density of these values. After the example before it, this could be read as the values of z and w. The second entries are meant, and the text now says so.
+- The note on version 2 said that the abstract of Zixuan He gives the value of the third quantity only inside the key region. More exactly, the abstract defines this quantity for every start, as minus the lower limit of the sequence, and gives a formula without a limit only inside the region. For starts that are not periodic it also describes a computation in finitely many steps, as Section 2 says, and this includes starts with z = 0 or x = w.
+- The page on the AI systems now says that the session named there wrote the first version of the text. The word independent was missing there too.
+- The same page said that separate Claude Opus 5.6 sessions check every edition of OAMD, and that they had no part in the research. Neither was exact. Some checks of other studies ran as Claude Opus 5.5. The page now names the model for the checks of this study only. In this study the session that proved the claims again supplied a start, the precise form of one statement and a remark, the session that checked the literature supplied a start in Section 3, and the session that checked the proofs supplied one explaining sentence in Section 7. The page now names all three sessions.
+- No theorem, proof or Lean statement changed.
 
 **Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0046-v1/research/OAMD-2026-0046))
 
@@ -1068,6 +1259,17 @@ We found these after publication. They are mistakes or gaps in the text around t
 
 ### [OAMD-2026-0063](research/OAMD-2026-0063/): Small cliques, no induced four-cycle: a better bound for triangles
 
+**Version 4, 2026-12-25** ([files of version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0063-v3/research/OAMD-2026-0063))
+
+- Section 6 derives Theorem 1 from a theorem of Gyárfás, Hubenko and Solymosi. The last inequality there, with the constant 2.82, was printed with the sign for smaller than. For a graph without edges this was false, because both sides are 0. The sign now means at most.
+- A comment in the Lean file Main.lean, above the theorem clique\_ge, gave Corollary 3 without the condition that the graph has no induced four-cycle. Without this condition the statement is false. The theorem itself always had the condition, and the comment now has it too. The introduction of the file now says that the comments on the lemmas and theorems are about such graphs.
+- A comment in the Lean file Audit.lean said that the size of a clique is bounded below by the average number of triangles on an edge. That was false: the large graph in Section 3 has clique number 3 and eleven triangles on every edge. The comment now gives the bound of Corollary 3 with its condition.
+- Version 3 put a new paragraph into Section 6, and after it two sentences could be misread. The paragraph on bounded clique number spoke of their hypotheses and their theorem without naming Fox and coauthors. It now names them. The sentence on who found the exponent 3/4 could be taken as credit for the new derivation from the theorem of Gyárfás, Hubenko and Solymosi, which came from another AI session. It now speaks only of who first noticed the exponent.
+- Two more sentences are clearer. Section 3 said that each of these pairs has few common neighbours. This could be read as a statement about all pairs in the list, and then it is false. It now names the pairs that are meant, those of two different vertices that are not joined. Section 5 said that the graphs of OAMD-2026-0015 come from their vertices. It now says how many vertices they have and that all have the same degree.
+- The page on the AI systems now lists the corrections made before and after the first publication in two separate lines.
+- The page on the AI systems called the reviewing models closely related to the one that wrote the first version. One of them, Claude Opus 5.6, is the same model. The page now says so.
+- Theorem 1, Corollaries 2 and 3, their proofs and the Lean statements did not change.
+
 **Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0063-v2/research/OAMD-2026-0063))
 
 - Corollary 3 was false as printed. It left out the condition that the graph has no induced four-cycle. The text now states it. The proof and the Lean theorem always had it. The headline formula and the page on Lean left out the same condition, and they now state it too.
@@ -1083,6 +1285,14 @@ We found these after publication. They are mistakes or gaps in the text around t
 - No theorem, proof or Lean file changed.
 
 ### [OAMD-2026-0064](research/OAMD-2026-0064/): The exact variance factor for tangent copies of a reversible Markov chain
+
+**Version 4, 2026-12-25** ([files of version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0064-v3/research/OAMD-2026-0064))
+
+- Two sentences on finite chains left out a condition: every state must have positive mass in the stationary law. One stands in Step 1 of the proof, the other in the remark on the sign of the eigenvalues in Section 6. Both write a function as a sum of eigenvectors of the chain. If some state has mass zero, this can be false at that state. Both sentences now have the condition.
+- The theorem does not depend on these two sentences. The proof uses the spectral measure, which exists for every stationary reversible chain. The two sentences only explain it for finite chains.
+- Step 6 of the proof said that the variance of the sum of the copies is positive exactly when the function g is not zero. This is false if g differs from zero only on a set of states with mass zero, because the variance is then zero. The text now says: exactly when ⟨g, g⟩, the mean of g squared, is positive. The two lists of what Lean does not check now say the same. The theorem does not use this sentence.
+- The page on the AI systems called the reviewing models closely related to the one that prepared this edition. One of them, Claude Opus 5.6, is the same model. The page now says so.
+- Apart from the added condition in Step 1 and the corrected sentence in Step 6, no proof changed. No theorem and no Lean file changed.
 
 **Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0064-v2/research/OAMD-2026-0064))
 
@@ -1223,6 +1433,17 @@ We found these after publication. They are mistakes or gaps in the text around t
 
 ### [OAMD-2026-0072](research/OAMD-2026-0072/): Circular means of any exponent in the complex ℓₚ plane
 
+**Version 4, 2026-12-25** ([files of version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0072-v3/research/OAMD-2026-0072))
+
+- The first comment in the Lean file Audit.lean said that all statements in this file use only notions of the library Mathlib. That was false: the check audit\_hilbert uses the two formulas H and K of this study. The comment now names this exception.
+- The introduction of the Lean file Main.lean called two theorems max\_k and min\_k. Their names are max\_K and min\_K, and the introduction now says so.
+- The list of what Lean does not check left out the remark in Section 8 that a classical theorem on rearrangements gives the two cases with the value H(p, q). This remark has a written argument only, as Section 7 says, and the list now names it.
+- Section 8 and the page on earlier work now name a place where this classical theorem can be read, Theorem 3.1 of Puccetti and Wang (2015). Before, the reader had to look it up in our earlier study. They also say that we know the paper of Lorentz only through Puccetti and Wang.
+- The page on earlier work left out two limits on p. The theorem gives the largest value for 2 ≤ p < ∞ and the smallest for 1 ≤ p ≤ 2, and the page now says so.
+- The page on the AI systems now lists the corrections made before and after the first publication in two separate lines.
+- The page on the AI systems called the reviewing models closely related to the ones that wrote and corrected this text. One of them, Claude Opus 5.6, is the same model. The page now says so.
+- No theorem, proof or Lean statement changed.
+
 **Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0072-v2/research/OAMD-2026-0072))
 
 - Section 8 now gives a missing credit: the two cases with the value H(p, q) are a short consequence of a classical theorem on rearrangements that goes back to Lorentz (1953). The summary on the web page and the page on earlier work say so too.
@@ -1311,6 +1532,13 @@ We found these after publication. They are mistakes or gaps in the text around t
 
 ### [OAMD-2026-0078](research/OAMD-2026-0078/): An old answer to a question about bisectors in normed planes
 
+**Version 4, 2026-12-25** ([files of version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0078-v3/research/OAMD-2026-0078))
+
+- The page on the AI systems said that one session wrote this text. That was not exact. Two of the reviewing sessions had written a few passages of the first version, and other sessions made the corrections of versions 2 and 3. The page now says so.
+- The entry for version 3 left something out. Three places had also said that Corollary 3 is stronger than the Dunkl–Williams inequality. This is true for its second bound only: the first bound is weaker when the length of u - v is less than 0.343 times the length of u + v. Version 3 corrected these places too.
+- Two comments in the Lean file called a simpler, linear bound the same bound as the one with the function φ. This was false: for some lengths the linear bound is weaker. The comments now say for which.
+- No theorem, proof or Lean statement changed.
+
 **Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0078-v2/research/OAMD-2026-0078))
 
 - One sentence said that Corollary 3 is best possible. This is true for its second bound only. For the first bound it is false when the length of u - v is less than 0.585 times the length of u + v. The sentence, the page on the Lean files, the page on earlier work and the test program now name the second bound.
@@ -1323,6 +1551,13 @@ We found these after publication. They are mistakes or gaps in the text around t
 - No theorem, proof or Lean file changed.
 
 ### [OAMD-2026-0079](research/OAMD-2026-0079/): The exact worst-case regret of follow the leader
+
+**Version 4, 2026-12-25** ([files of version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0079-v3/research/OAMD-2026-0079))
+
+- The page on the AI systems said that one session prepared this edition and that, as far as its records show, no other AI system contributed to the proof. That was not exact. Other sessions had written some sentences of the first version, two of them in the proof, and later sessions made the corrections of versions 2 and 3. The page now says so. It also says that the blind check was not given the argument on games in fewer than n dimensions.
+- The page on the Lean files said that the test program compares its decimals and the simplex game with the number printed by PEPit. It compares one value only: the formula for two rounds with M = 1 and D = 1/2. The page now says so.
+- The page on earlier work and the entry for version 3 said that none of the 79 papers that cite the PEPit paper is about follow the leader. This was concluded from the titles alone: no title names the rule. The page now says this, and that most of these papers were not opened.
+- No theorem, proof or Lean statement changed.
 
 **Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0079-v2/research/OAMD-2026-0079))
 
@@ -1340,6 +1575,12 @@ We found these after publication. They are mistakes or gaps in the text around t
 - No theorem, proof or Lean file changed.
 
 ### [OAMD-2026-0080](research/OAMD-2026-0080/): Weak Hardy quasi-arithmetic means are Hardy means near zero
+
+**Version 5, 2026-12-25** ([files of version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0080-v4/research/OAMD-2026-0080))
+
+- The page on the AI systems said that all of the work was done in one session. That was not exact. The session that searched the literature had written the direct argument at the end of Section 6, other sessions had supplied the title and a few changes of wording, and later sessions made the corrections of versions 2 to 4. The page now says so. It also says more exactly what the blind check did not cover.
+- The summary said that we prove it for all symmetric, monotone, repetition-invariant means. A reader could take this for the whole equivalence, which the study does not claim for these means in general. What we prove for them is the other direction, from weak Hardy to Hardy for small terms. The summary now says so.
+- No theorem, proof or Lean statement changed.
 
 **Version 4, 2026-12-25** ([files of version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0080-v3/research/OAMD-2026-0080))
 
@@ -1414,6 +1655,18 @@ We found these after publication. They are mistakes or gaps in the text around t
 
 ### [OAMD-2026-0084](research/OAMD-2026-0084/): Linhart's conjecture on the variance of the width of zonotopes
 
+**Version 4, 2026-12-25** ([files of version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0084-v3/research/OAMD-2026-0084))
+
+- The summary at the top of the paper lacked a third condition: the zonotopes must lie in a space of the same dimension. Without it the sentence is false. The regular hexagon in the plane and the cube in space are both regular zonotopes spanned by three segments, and at the same mean width the width of the cube varies more. The summary now has the condition. The conjecture as quoted in Section 1, the proof and the Lean statement always had it.
+- The two short summaries on the study page, the sentence on Linhart's own theorem in Section 1, the corollary in Section 2 and the page on earlier work did not say it either. They now do. The corollary means the same as before.
+- A comment at the top of the file Audit.lean was false. It said that only notions of the library Mathlib appear in the statements of that file. The last two statements, on the cube and on the regular hexagon, use the definition of a regular system from this study. The comment now says so.
+- A comment at the main bound in the file Main.lean left out two conditions of the theorem: the dimension is at least two, and not all segments have length zero. Without them the sentence on equality is false. The comment now names them.
+- The entry for version 3 did not name two changes. The last item of Section 7 had not said what the regular polygon is compared with. Since version 3 it does: with zonotopes in the plane that have the same number of segments, at least two, and the same mean width. And since version 3 the file README.md ends with the notice that the PDF already had: the work is AI-generated and has no human or peer review.
+- The page on what Lean checks described the two Lean theorems on the conjecture without their conditions on the second zonotope. In that form the sentence is false. The page now says that both zonotopes are spanned by the same number of segments in the same space and have the same total length or the same mean width. The Lean statements always had these conditions.
+- Two comments did not describe exactly what stands below them. In Main.lean, a lemma on the rotations of a plane was said to give an average. It gives the integral over the angles from 0 to π, which is π times the average. At the top of the program tests/check.py, the first check was said to concern a single product. It compares the mean square of the width with formula (1). Both comments are now right, and the program prints the same numbers as before.
+- A sentence in Section 7 used a gendered pronoun for the author of a cited paper, whose pronouns we do not know. It now speaks of the proof in that paper. Its content is the same.
+- No proof and no Lean statement changed.
+
 **Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0084-v2/research/OAMD-2026-0084))
 
 - The summary at the top of the paper stated the conjecture without its two conditions. As printed the sentence was false. It is about zonotopes that are spanned by the same number of segments and have the same mean width, and the summary now says so. The conjecture in Section 1, the theorem and its corollary always had these conditions.
@@ -1441,6 +1694,14 @@ We found these after publication. They are mistakes or gaps in the text around t
 - No theorem, proof or Lean file changed.
 
 ### [OAMD-2026-0086](research/OAMD-2026-0086/): One distance behind several convergence theorems for rational recurrences
+
+**Version 4, 2026-12-25** ([files of version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0086-v3/research/OAMD-2026-0086))
+
+- The comment at the top of the Lean file was false for equation 11. It said that this equation is treated for all parameters. The theorem there needs A to be smaller than α, and the comment now says so. The text and the Lean statement always had this condition.
+- A second comment in that file, at an auxiliary theorem on positive solutions, left out that β must be positive. Without this condition the statement is false: if each new number is one divided by the product of the last two, the numbers repeat with period three. The Lean statement always had the condition, and the comment now names it.
+- The entry for version 3 left out some small changes of that version. Step 1 of the proof says that the numbers u and v are positive, which it needs. Section 7 speaks of any two positive solutions, where it had said any two solutions, and gives the journal and the pages of the paper by Ladas, Lugo and Palladino. The page on Lean says that the audit file restates the main Lean theorems, where it had said the theorem and the corollary. The page on the AI systems says that only the sections on these equations were read in the two papers of Amleh, Camouzis and Ladas, that the named session prepared the first version, and that later versions contain corrections by other sessions.
+- The page on the AI systems called the reviewing models closely related to the one that prepared this study. One of them, Claude Opus 5.6, is the same model. The page now says so.
+- No theorem, proof or Lean statement changed.
 
 **Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0086-v2/research/OAMD-2026-0086))
 
@@ -1502,6 +1763,13 @@ We found these after publication. They are mistakes or gaps in the text around t
 
 ### [OAMD-2026-0092](research/OAMD-2026-0092/): Irreducible counterexamples to a conjecture on doubly stochastic matrices
 
+**Version 4, 2026-12-25** ([files of version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0092-v3/research/OAMD-2026-0092))
+
+- The page on the AI systems said, and the entry for version 3 says, that one session prepared the first version. That is not exact. The session that searched the literature had also written the sentences on the paper of Reams, in Sections 5 and 7 and on the page on earlier work, and the session that checked the mathematics had proposed a few short changes of wording. The page now says so.
+- The page on the AI systems did not say that Theorem 1(b) was given to the blind check only after its first report, and that the last sentence of Theorem 4 and the six-cycle in Theorem 3(b) were not given to it. It now says so.
+- Two expressions in earlier entries were unclear. In the entry for version 2, the starting matrix is the matrix C\_n of Section 1. In the entry for version 3, the list of open points is the list of limits in Section 8.
+- No theorem, proof or Lean statement changed.
+
 **Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0092-v2/research/OAMD-2026-0092))
 
 - The remark at the end of Section 4 and the list of open points speak of parameters for which Theorem 1(b) makes no statement. They named this range only for n at least 6. It also exists for n = 4, where it is the range of rho above 1 and up to 2. The text now says so, and it says that this study does not settle the range.
@@ -1525,6 +1793,14 @@ We found these after publication. They are mistakes or gaps in the text around t
 - No theorem, proof or Lean file changed.
 
 ### [OAMD-2026-0097](research/OAMD-2026-0097/): One trust-region step and one line search on a polytope: explicit two-sided bounds for the worst case
+
+**Version 4, 2026-12-25** ([files of version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0097-v3/research/OAMD-2026-0097))
+
+- Section 8 and the page on the Lean proof list what Lean does not check. Both lists left out two statements of Section 1: that the centre is unique, and that the matrix H is positive definite. For these there is only the short argument in the text. The lists now name them. The Lean theorems hold for every centre and do not need them.
+- The entry for version 3 did not name one change. Section 10 had said that we have no proof that Theorem 1 is never sharp. Since version 3 it says only that this text has no proof.
+- The page on the AI systems named two models for the review sessions. The three review sessions that the page describes ran on Claude Opus 5.6, the same model that prepared this study. The page now says so.
+- The same page said that the review sessions had no part in the research. There are exceptions: the session that checked the proofs supplied the present argument for the remark on redundant inequalities, and the session that searched the literature wrote the comparison with an older guarantee for polytopes in Sections 9 and 10. The page now names both there.
+- No theorem, proof or Lean file changed.
 
 **Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0097-v2/research/OAMD-2026-0097))
 
