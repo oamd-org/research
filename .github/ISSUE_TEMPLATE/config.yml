@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: A problem with the OAMD software
+    url: https://github.com/oamd-org/oamd/issues/new/choose
+    about: The framework, the bin/oamd command and its documentation have their own repository.
+  - name: A security problem
+    url: https://github.com/oamd-org/research/security
+    about: Report it privately. Please do not open a public issue.

@@ -1,0 +1,16 @@
+name: Question
+description: Something is unclear, or a proof does not replay on your computer.
+labels: ["question"]
+body:
+  - type: input
+    id: study
+    attributes:
+      label: Study number, if the question is about one study
+      placeholder: OAMD-2026-0015
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: If a command failed, paste the command and its full output, and name your operating system.
+    validations:
+      required: true

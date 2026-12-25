@@ -1,0 +1,1 @@
+Level curves of two functions seen from above: they coincide inside a rectangle that contains a zigzag path towards the minimum, and separate as soon as they leave the rectangle.

@@ -1,0 +1,1 @@
+Three nested shapes that touch at top and bottom: a small pinched one for p = 1, a dashed circle for Hilbert space and a wide oval for p = 4; beside them a band of possible averages against p, pinched to the value 1 at p = 2.

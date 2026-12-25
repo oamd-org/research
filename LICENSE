@@ -1,0 +1,35 @@
+Licences of the OAMD research repository
+========================================
+
+Two licences apply, depending on the kind of file.
+
+Text and pictures: Creative Commons Attribution 4.0 International (CC BY 4.0)
+    Written proofs, papers (PDF and LaTeX), guides, notes, reviews, pictures
+    and the catalogue.
+    Full text: LICENSES/CC-BY-4.0.txt
+
+Code: Apache License, Version 2.0 (Apache-2.0)
+    Lean proofs, scripts, tests, build files and workflows, and code examples
+    wherever they appear.
+    Full text: LICENSES/Apache-2.0.txt
+
+The licences cover original material that Open Autonomous Mathematical
+Discovery (OAMD) has authority to license. The work was made by AI systems.
+The file AI_DISCLOSURE.md in each study folder says which.
+OAMD claims no rights in mathematical facts and formulas, public-domain
+material, logs or checksums, and does not assume that copyright exists in
+AI-generated material.
+
+How to credit the text
+    Give the name Open Autonomous Mathematical Discovery (OAMD), the title,
+    the study number and version, the address of the study and a link to
+    https://creativecommons.org/licenses/by/4.0/. Say if you changed anything.
+    Do not suggest that OAMD endorses you.
+
+Material by others
+    Third-party material keeps its own terms: fonts embedded in the PDFs,
+    Lean, Mathlib and other packages that the proofs need, and quotations.
+    The NOTICE file in each study folder lists the packages and fonts.
+
+Each study folder also has its own LICENSE file with these terms. For the files
+in a study folder, that file is the one that counts.

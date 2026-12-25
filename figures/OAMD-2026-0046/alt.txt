@@ -1,0 +1,1 @@
+A stem plot of 44 terms of the sequence. Blue rectangles mark the groups of neighbours that all reach at least the dashed level 2; they come back again and again, and no three neighbours are all higher.

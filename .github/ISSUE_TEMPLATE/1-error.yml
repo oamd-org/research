@@ -1,0 +1,40 @@
+name: Error in a proof
+description: A false claim, a gap, a missing assumption, or a Lean statement that does not match the text.
+title: "Error in study "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you. One counterexample or one missing assumption is enough. You do not need Lean.
+  - type: input
+    id: study
+    attributes:
+      label: Study number and version
+      description: Both are at the top of the README in the study folder.
+      placeholder: OAMD-2026-0015, version 1
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: Which claim is wrong?
+      description: Quote the sentence or formula and say where it is, for example "Theorem 2 in the written proof" or "Main.lean, line 120".
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why is it wrong?
+      description: A counterexample, the step that fails, or the assumption that is missing. Formulas between dollar signs are displayed as mathematics.
+    validations:
+      required: true
+  - type: dropdown
+    id: certainty
+    attributes:
+      label: How sure are you?
+      options:
+        - I checked it carefully
+        - I think so, but I may be missing something
+        - I am not sure
+    validations:
+      required: true

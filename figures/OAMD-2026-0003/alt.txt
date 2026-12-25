@@ -1,0 +1,1 @@
+Left: three rows of eight points, joined by one edge shaped like a staircase that takes one, two and four points. Right: the six ways to separate the blocks split the seven points of that edge as 1 and 6, 2 and 5, 3 and 4, 4 and 3, 5 and 2, 6 and 1.

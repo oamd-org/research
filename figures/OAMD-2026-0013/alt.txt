@@ -1,0 +1,1 @@
+Five small arrow diagrams above five bars. Two opposite arrows give growth 1, a triangle 0.8, two arrows in a row 0.74, a single arrow 0.71 and no arrow 0.5.

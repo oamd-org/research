@@ -1,0 +1,1 @@
+Graph of the largest value of |a2 a4 - a3 squared| against alpha: constant 1 from alpha = -2 to 0 and falling steeply below -2, with a slit plane and a bounded heart-shaped region as the extremal image domains, and a dashed earlier formula that shoots above the flat part.

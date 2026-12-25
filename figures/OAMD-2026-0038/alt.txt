@@ -1,0 +1,1 @@
+A square plot of two overlaps. The possible values fill the region under a curve that bends inward between two corners; the midpoint of the straight line between the corners lies outside. Small drawings show the four states of each corner and of the impossible midpoint.

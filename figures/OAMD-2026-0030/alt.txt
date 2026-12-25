@@ -1,0 +1,1 @@
+Left: a square with its inscribed and circumscribed circles; two matrices send the unit vectors to corners of the square. Right: the rates that ellipses can prove fall from √2 towards the true growth 1 as the path length grows, but never reach it.

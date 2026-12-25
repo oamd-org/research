@@ -1,0 +1,1 @@
+Graph against alpha from 0 to 1: a narrow band for the true largest Schwarzian norm, with a proved upper edge and a numerical dotted lower edge, runs above the dashed curve of conjectured values; at alpha = 1/2 a marked example has norm 3 while the conjecture says 2.5.

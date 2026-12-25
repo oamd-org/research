@@ -1,0 +1,1 @@
+Left: a four by four board with plus and minus signs on the corners of a small square, and an outline around the nine squares at distance two from the top left corner, which contain a single plus. Right: the sixteen eigenvalues as dots, six at minus 6, nine at 2 and one at 18, with nothing in the band from minus 2 to 0.

@@ -1,0 +1,1 @@
+Two concentric circles, each inside the ellipse that touches it, with two shared foci; the strings through the touching points are pulled straight at the right, and the short one ends left of the mark that a Hilbert space would guarantee.

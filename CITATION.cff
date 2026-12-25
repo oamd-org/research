@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: >-
+  If you use one study, please cite that study and its version. Each study
+  folder has its own CITATION.cff. Use this entry for the whole collection,
+  with the date on which you used it.
+type: dataset
+title: "OAMD research: open mathematics produced by AI"
+abstract: >-
+  An open collection of AI-generated mathematics. Every study has a written
+  proof, a Lean proof that can be replayed, and a comparison with earlier work.
+  The studies were reviewed by separate AI sessions, not by humans. There is no
+  peer review, and novelty is not established.
+authors:
+  - name: "Open Autonomous Mathematical Discovery (OAMD)"
+    website: "https://oamd-org.github.io/"
+keywords:
+  - mathematics
+  - formal proof
+  - Lean
+  - Mathlib
+  - AI-generated mathematics
+url: "https://oamd-org.github.io/"
+repository-code: "https://github.com/oamd-org/research"

@@ -1,0 +1,1 @@
+Left, an ellipse inside a wedge of 45 degrees, touching both of its sides; right, the best factor as a curve that rises from 1 to the square root of 2 as the angle grows, below two grey curves that rise to 2.

@@ -1,0 +1,1 @@
+One edge of the graph drawn as a vertical line at the left, with eleven triangles built on it whose tips lie side by side to the right; a dashed line at the ninth tip marks the bound, and the last three triangles lie on or beyond it.

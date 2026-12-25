@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/oamd-org/research/blob/main/docs/catalogue.schema.json",
+  "title": "OAMD catalogue",
+  "description": "One entry for each published study, sorted by study number. New fields may be added later, so ignore fields you do not know.",
+  "type": "array",
+  "minItems": 1,
+  "uniqueItems": true,
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "version",
+      "date",
+      "status",
+      "kind",
+      "title",
+      "field",
+      "one_line",
+      "topics",
+      "lean_theorems",
+      "human_reviewed",
+      "peer_reviewed",
+      "url",
+      "sha256sums"
+    ],
+    "properties": {
+      "id": {
+        "description": "The study number. It never changes and is never used again.",
+        "type": "string",
+        "pattern": "^OAMD-[0-9]{4}-[0-9]{4}$",
+        "examples": ["OAMD-2026-0015"]
+      },
+      "version": {
+        "description": "The version in this repository. Its git tag is the id, then -v, then this number.",
+        "type": "integer",
+        "minimum": 1
+      },
+      "date": {
+        "description": "The day this version was published.",
+        "type": "string",
+        "format": "date",
+        "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+      },
+      "status": {
+        "description": "Whether the study stands. So far every study has the status published.",
+        "type": "string",
+        "examples": ["published"]
+      },
+      "kind": {
+        "description": "discovery: a candidate discovery, for which we found no earlier proof. note: a verified note, which is correct but known, routine or of uncertain priority.",
+        "type": "string",
+        "enum": ["discovery", "note"]
+      },
+      "title": {
+        "description": "The title, in plain text with Unicode symbols.",
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "field": {
+        "description": "The area of mathematics, in free words. Two studies in the same area can use different words.",
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "one_line": {
+        "description": "The result in one or two sentences, in plain text with Unicode symbols.",
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "topics": {
+        "description": "Topics in lower case, with hyphens for spaces.",
+        "type": "array",
+        "minItems": 1,
+        "uniqueItems": true,
+        "items": {
+          "type": "string",
+          "pattern": "^\\S+$"
+        }
+      },
+      "lean_theorems": {
+        "description": "The number of theorems and lemmas in lean/Main.lean. It shows how finely a proof is divided, not how important it is.",
+        "type": "integer",
+        "minimum": 1
+      },
+      "human_reviewed": {
+        "description": "Whether a human has reviewed the mathematics.",
+        "type": "boolean"
+      },
+      "peer_reviewed": {
+        "description": "Whether the study has passed peer review.",
+        "type": "boolean"
+      },
+      "url": {
+        "description": "The page of the study on the website.",
+        "type": "string",
+        "format": "uri",
+        "pattern": "^https://"
+      },
+      "sha256sums": {
+        "description": "The SHA-256 checksum of the file SHA256SUMS in the study folder. That file lists the checksum of every other file in the folder.",
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      }
+    }
+  }
+}

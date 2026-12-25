@@ -1,0 +1,1 @@
+Nested regions open to the right: for alpha = -3 the region stays right of a vertical line through 0, for alpha = -2 it is the half-plane bounded by the line, and for alpha = -3/2 it crosses the line and covers 0, so that no function exists.

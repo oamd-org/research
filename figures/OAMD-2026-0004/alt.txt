@@ -1,0 +1,1 @@
+Left: an icosahedron with a new vertex at its centre joined to all twelve others. Right: as more such vertices are added, the amount the bound allows rises from 191 to 271 while the graph's own value stays at 160.

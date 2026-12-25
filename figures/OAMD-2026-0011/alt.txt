@@ -1,0 +1,1 @@
+Left: a zigzag path of a random process, with one fresh copy drawn beside each point. Right: dots for the factor 1 + √(1 − 1/n) climbing from 1 at n = 1 towards a dashed line at 2 that they never reach.

@@ -1,0 +1,1 @@
+Two circles, each with the same five lines through the centre and two of them lost. When the lost lines are close in angle, the error ellipse is long and thin and reaches 0.72; when they are far apart it is rounder and reaches only 0.52.

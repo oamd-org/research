@@ -1,0 +1,1 @@
+Left: three rings of radius 1, 3 and 5 around the best candidate c, with b on the second and a on the third, joined by arrows from a to b to c. Right: for each odd number of candidates a blue dot at 4 − 3/m below an open circle at 4 − 1/m, both rising towards 4.

@@ -1,0 +1,1 @@
+Left: an ellipse of values inside a wedge of half-angle 45 degrees, touching both edges. Right: two rising curves against the angle; the published coefficient climbs to 1.414 at 45 degrees, the best one stays lower and ends at 1.272.

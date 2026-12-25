@@ -1,0 +1,1 @@
+Three pairs of elements swapped by g on the left, and six elements fixed by g inside a blue region on the right. An orange arrow from a inside the region to s outside it shows the product x times a.

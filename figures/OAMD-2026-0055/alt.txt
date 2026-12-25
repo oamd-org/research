@@ -1,0 +1,1 @@
+A symmetric valley-like curve of the ratio against the tie probability p, highest at 1.721 for p = 0 and p = 1 and lowest at 1.519 for p = 1/2, and below it a horizontal line at exactly 3/2 for the proportional rule.

@@ -1,0 +1,1 @@
+Above, two five-point blocks are joined by one edge that has two points in each block; below, two separate blocks and a dashed missing edge that has three points in one block and one in the other.

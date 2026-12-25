@@ -1,0 +1,1 @@
+Pairs of weights $(a,b)$ in the blue region make the inequality true for all lists of seven numbers. Each curve is the border set by one kind of test list. These lists have only two different values, in groups of $1+6$, $2+5$ or $3+4$. The border for $3+4$ lies inside the others, so this one test decides.

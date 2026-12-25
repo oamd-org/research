@@ -1,0 +1,2 @@
+# Keep study files byte for byte on every system, so that their checksums stay right.
+/research/** -text

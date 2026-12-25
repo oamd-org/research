@@ -1,0 +1,1 @@
+Left: nine points placed on the three axes of an octahedron; four shaded faces, three axes and one outer triangle are the eight edges. Right: for 6 to 9 vertices the examples have fewer edges than the cycle needs, and from 10 vertices on the condition forces at least as many as it needs.

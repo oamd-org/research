@@ -1,0 +1,1 @@
+A grid of 9 by 17 squares whose first three columns are the starting squares; the filled region has spread to the right, and one square, whose diamond-shaped view of three steps contains exactly one open square, is about to fill it.

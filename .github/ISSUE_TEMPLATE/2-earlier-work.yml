@@ -1,0 +1,28 @@
+name: Earlier work
+description: A paper, book, thesis or web page that already has a result published here, or part of it.
+title: "Earlier work for study "
+body:
+  - type: markdown
+    attributes:
+      value: Thank you. If you are not sure that it is the same result, tell us anyway.
+  - type: input
+    id: study
+    attributes:
+      label: Study number
+      placeholder: OAMD-2026-0015
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Where is the earlier result?
+      description: Authors, title, year and a link or DOI. Please add the page or theorem number.
+    validations:
+      required: true
+  - type: textarea
+    id: match
+    attributes:
+      label: How does it match our statement?
+      description: For example "Theorem 3 there is the same statement" or "Lemma 2 gives the case n = 4".
+    validations:
+      required: true

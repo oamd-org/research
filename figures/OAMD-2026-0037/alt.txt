@@ -1,0 +1,1 @@
+Left: two families of three 2 by 2 matrices that differ only in the last one, which is multiplied by 2. Right: a table for matrix size n and field size q with the answers yes for q = 2 and n = 2 or 3, scaled for n = 2 and q at least 4, and no everywhere else.

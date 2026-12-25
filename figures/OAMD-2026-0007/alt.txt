@@ -1,0 +1,1 @@
+Left: four vertices all joined to each other and a fifth joined to two of them; the four triangles of the group carry weight nine quarters, the fifth triangle weight two. Right: on a common scale the spectral radius 3.323, the local bound 3.358 and the bound from the triangle count alone 3.504.

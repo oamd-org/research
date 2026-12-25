@@ -1,0 +1,1 @@
+A sphere with three great circles that cross at right angles. The blue band of near matches around the circles is much wider at the crossings, which are marked in orange and correspond to two double points on the interval.

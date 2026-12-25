@@ -1,15 +1,13 @@
-.venv/
-.cache/
-__pycache__/
-.ruff_cache/
+# Made by Lean and by scripts/replay.py
+/build/
 .lake/
+*.olean
+
+# Made by Python
+__pycache__/
+.venv/
+
+# Must never be published
 .env*
-!.env.example
-*.sqlite*
-*.db*
-*.log
 *.key
 *.pem
-/dist/
-/build/
-/local/

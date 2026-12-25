@@ -1,0 +1,1 @@
+Left: a bell-shaped curve τ/sinh τ that rises above the straight chord between its points at 0 and 2. Right: a step that falls from infinite gain to gain 1 at the dwell time T.

@@ -1,0 +1,1 @@
+Three blocks of six, five and six points in a row; one joining edge takes two points of the first and two of the middle block, a second takes the other three points of the middle block and one of the last.

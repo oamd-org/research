@@ -1,0 +1,1 @@
+Each number is the largest of the last three and zero, minus the one before them. The start is $5,2,1,3$. Blue marks the places where three or more neighbours all reach the level $2$. Among any eleven neighbouring groups of three, the highest level that a whole group reaches is always $2$. This is the third quantity that never changes, $V_3$.

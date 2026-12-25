@@ -1,0 +1,1 @@
+A region of allowed weights in the plane, bounded by the blue curve of the test with groups of three and four numbers. The curves for groups 2 + 5 and 1 + 6 lie outside it, so they add no restriction.

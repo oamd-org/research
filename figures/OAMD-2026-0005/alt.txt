@@ -1,0 +1,1 @@
+Dots form a cup that touches a dashed floor at minus one half in a single point; that point belongs to symmetric lists with middle value zero, and lists with a negative or positive middle value lie strictly above the floor.

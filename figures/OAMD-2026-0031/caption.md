@@ -1,0 +1,1 @@
+The gain is the worst possible amplification from input to output when two switches are at least the dwell time $\tau$ apart. Left: for one system it is exactly $\tau/\sinh\tau$. This curve rises above the straight line between two of its points, so it is not convex. Right: for another system it drops from infinity to $1$ at a chosen time $T$, so it is not continuous.

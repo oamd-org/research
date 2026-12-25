@@ -1,0 +1,1 @@
+A bipartite graph with sixteen vertices in four shaded groups; each group has one highlighted guard next to all other vertices of its group, and six vertices on the left are joined to five on the right in every possible way.

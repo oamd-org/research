@@ -1,0 +1,27 @@
+# Runs scripts/check.py: checksums, catalogue, links, and no unfinished Lean proofs.
+# It does not run Lean. The workflow "Replay a study" does.
+name: Check the repository
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0 # the tags are needed to compare each study with its published version
+          persist-credentials: false
+      - run: python3 scripts/check.py

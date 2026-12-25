@@ -1,0 +1,40 @@
+# Checks one study in Lean from the beginning. Anybody can run it in a fork:
+# Actions > Replay a study > Run workflow. The result is shown on the page of the run.
+name: Replay a study
+
+on:
+  workflow_dispatch:
+    inputs:
+      study:
+        description: "Study number, for example 15 or OAMD-2026-0015"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  replay:
+    name: Replay study ${{ inputs.study }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      # elan installs the version of Lean that the study names in lean/lean-toolchain.
+      - name: Install elan, the Lean version manager
+        env:
+          URL: https://github.com/leanprover/elan/releases/download/v4.5.0/elan-x86_64-unknown-linux-gnu.tar.gz
+          SHA256: 797beeb1244d07a6887942f85b32b5c03339c5a69adbb24ffa6ca747eb6bd5e4
+        run: |
+          cd "$RUNNER_TEMP"
+          curl -sSfL --retry 3 -o elan.tar.gz "$URL"
+          echo "$SHA256  elan.tar.gz" | sha256sum --check
+          tar -xzf elan.tar.gz
+          ./elan-init -y --no-modify-path --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Replay the study
+        env:
+          STUDY: ${{ inputs.study }}
+        run: python3 scripts/replay.py "$STUDY"
