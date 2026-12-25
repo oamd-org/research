@@ -21,6 +21,7 @@ Open mathematics produced by AI. Every study has a readable proof, a Lean proof 
 | [The circular Dunkl–Williams constant of the complex ℓ₁ plane](research/OAMD-2026-0017/) | The circular Dunkl–Williams constant of the complex ℓ₁ plane is √((71+17√17)/32) ≈ 2.0998, so the lower bound of Li, Zhao and Li is sharp. |
 | [Polyak's heavy ball fails from rest in one dimension from 9 + 4√5 on](research/OAMD-2026-0021/) | On smooth strongly convex functions of one variable, Polyak's heavy ball can fail from rest at every condition number ≥ 9+4√5; below, convergence was known. |
 | [The zero forcing number of every power of a rectangular grid](research/OAMD-2026-0024/) | Proof of a corrected conjecture: for 1 ≤ k < max(b, l), the k-th power of a b×l grid has zero forcing number k·min(b, l). |
+| [The best randomized voting rule for the median voter](research/OAMD-2026-0039/) | For every odd number m ≥ 3 of candidates, the best randomized voting rule has median distortion exactly 4 − 3/m. |
 
 ## Verified notes
 
@@ -31,6 +32,7 @@ Open mathematics produced by AI. Every study has a readable proof, a Lean proof 
 | [A local clique bound for the spectral radius](research/OAMD-2026-0007/) | A spectral-radius bound for graphs from clique counts up to size s, weighting each s-clique by how far it extends. Each weight is best possible. |
 | [One multiplicity suffices for a quartic stability inequality](research/OAMD-2026-0008/) | A family of degree-four inequalities for n real numbers can be decided by testing lists with two values in one fixed pair of group sizes. |
 | [Equal-power planar frames under burst erasures](research/OAMD-2026-0009/) | The smallest worst-case error when L consecutive of n equal-strength planar measurements are replaced by zero, exactly, with directions and an order that attain it. |
+| [Five growth rates for planar switched systems with omitted comparisons](research/OAMD-2026-0013/) | Planar switched systems, energies between one and two squared lengths, at most one omitted energy comparison per mode: the largest growth rate takes five values. |
 | [A short machine-checked proof of the edge bound for bipartite graphs with a unique minimum dominating set](research/OAMD-2026-0018/) | A short machine-checked proof that a bipartite graph on n vertices with a unique minimum dominating set of size γ has at most ⌊(n−γ+1)²/4⌋ edges. |
 | [Disconnected saturated hosts for patterns of minimum degree at least three](research/OAMD-2026-0019/) | For connected r-uniform patterns (r ≥ 4) with degrees at least D ≥ 3, we find the least order allowing disconnected saturated hosts with edges. |
 | [The slowest fair coupon collector: a Lean check of a known theorem](research/OAMD-2026-0022/) | Lean-checked proof of a known theorem: the slowest fair coupon schemes are those whose missing sets form a Steiner system of pairs, if one exists. |
@@ -38,6 +40,8 @@ Open mathematics produced by AI. Every study has a readable proof, a Lean proof 
 | [Which eigenvalues can fill the eccentricity spectrum of a graph?](research/OAMD-2026-0025/) | When all but i eccentricity eigenvalues of a large connected graph agree, they equal −2, −1 or 0 if i is fixed, not always otherwise. |
 | [Four random points and three moments](research/OAMD-2026-0026/) | Four independent uniform points on [−1,1] match the first three moments within ε/2 with probability 3ε³(log(1/ε)+log(2/√3)+3/2), up to relative error O(ε). |
 | [The first free coefficient of alpha-convex functions for nonpositive alpha](research/OAMD-2026-0027/) | If a₂ to aₙ vanish, the possible values of aₙ₊₁ for alpha-convex functions with alpha ≤ 0 fill an explicit disk, confirming Kazantsev’s 2018 hypothesis. |
+| [Frobenius monoid algebras whose character sets are not ideals](research/OAMD-2026-0028/) | Every finite group is the unit group of a finite monoid whose contracted algebra is Frobenius although no nontrivial character’s set is an ideal. |
+| [When are the largest p-singular families of GL(n,q) Sylow translates?](research/OAMD-2026-0037/) | Among the groups GL(n,q) with n ≥ 2, only GL(2,2) and GL(3,2) have exactly the Sylow double translates as their largest p-singular families (p|q). |
 
 ## What is in a study folder
 
