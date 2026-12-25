@@ -13,7 +13,7 @@ We found these after publication. They are mistakes or gaps in the text around t
 
 ## What we said about the AI reviews
 
-Each study describes in `verification/reviews.md` what its three AI reviews did. We compared these descriptions with the reports of the reviewers. In 46 studies
+Each study describes in `verification/reviews.md` what its three AI reviews did. We compared these descriptions with the reports of the reviewers. In 47 studies
 some sentences are wrong or not exact. Many of the mistakes are small, and none of them changes a theorem or a proof. These are the right sentences.
 
 - **[OAMD-2026-0001](research/OAMD-2026-0001/verification/reviews.md), version 2**
@@ -87,6 +87,7 @@ some sentences are wrong or not exact. Many of the mistakes are small, and none 
   - Printed: "The study was cut down to the one theorem for which it found no earlier proof." Right: "One theorem was left. This session missed that it follows from a known one."
 - **[OAMD-2026-0039](research/OAMD-2026-0039/verification/reviews.md), version 4**
   - Printed: "After one change in the credits it read the changed parts again." Right: "It also checked Part 4 and a new credit, both added later."
+  - Printed: "No theorem or proof had to change." Right: "No theorem had to change. Version 4 repairs the rule for ties in the proof."
   - Printed: "This session found that Frank and Lederer had already defined the rule behind the proof and had computed the answer for at most nine candidates." Right: "This session found that Frank and Lederer had the rule behind the proof and a computer result that implies the answer for odd numbers up to 9."
 - **[OAMD-2026-0045](research/OAMD-2026-0045/verification/reviews.md), version 3**
   - Printed: "This session found that a preprint by Wang had already given the exact value for two constraints." Right: "This session confirmed that a preprint by Wang already has the exact value for two constraints."
@@ -143,6 +144,8 @@ some sentences are wrong or not exact. Many of the mistakes are small, and none 
   - Printed: "None of them wrote it." Right: "None of them wrote it, with one exception: the session that reviewed earlier work supplied the argument in Section 10 for k ≤ ℓ−n+1 and for boxes, and the boxes named in Section 2."
   - Printed: "It found no exception and no error." Right: "It found no exception and no gap."
   - Printed: "A later search found a manuscript by Budnitz of December 2026 that settles paths of two and three points; it is now credited too." Right: "Another session later found a manuscript by Budnitz of December 2026 on paths of two and three points; it is now credited too."
+- **[OAMD-2026-0077](research/OAMD-2026-0077/verification/reviews.md), version 3**
+  - Printed: "and recomputed the best guarantees for three to six candidates in exact arithmetic. It found no error and required no change. The value for eight candidates comes from an earlier study of this series; the session did not recompute it." Right: "and recomputed the best guarantees for three to eight candidates in exact arithmetic. The values for eight candidates are computed and not proved. It found no error in the mathematics and required no change. It overlooked that the PDF of the first two versions did not say that no human has reviewed the work."
 - **[OAMD-2026-0081](research/OAMD-2026-0081/verification/reviews.md), version 3**
   - Printed: "This session re-derived every step, including the topological argument in Lemma 4, compared the quotations and definitions with the thesis, and restated the Lean theorems in basic terms." Right: "This session re-derived every step, including the topological argument in Lemma 4, compared the quotations and definitions with the thesis, and restated Theorem 1 in Lean in basic terms."
 - **[OAMD-2026-0083](research/OAMD-2026-0083/verification/reviews.md), version 4**
