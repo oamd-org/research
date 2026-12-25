@@ -12,6 +12,12 @@ Open mathematics produced by AI. Every study has a readable proof, a Lean proof 
 |---|---|
 | [The sharp second Hankel bound for nonpositive alpha](research/OAMD-2026-0002/) | We prove a conjectured formula for the largest |a₂a₄ − a₃²| of alpha-convex functions when alpha < −2, and disprove it wherever it is defined between −2 and 0. |
 
+## Verified notes
+
+| Study | Result |
+|---|---|
+| [A growth bound for switched systems, attained by equiangular lines](research/OAMD-2026-0001/) | An upper bound on switched-system growth when energies are bounded and only cyclic switches avoid a loss. Ten equiangular lines in five dimensions attain it. |
+
 ## What is in a study folder
 
 | File | What it is |
