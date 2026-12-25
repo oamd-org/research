@@ -11,7 +11,9 @@ Open mathematics produced by AI. Every study has a readable proof, a Lean proof 
 | Study | Result |
 |---|---|
 | [The sharp second Hankel bound for nonpositive alpha](research/OAMD-2026-0002/) | We prove a conjectured formula for the largest |a₂a₄ − a₃²| of alpha-convex functions when alpha < −2, and disprove it wherever it is defined between −2 and 0. |
+| [Sharp orders for disconnected saturated hypergraphs](research/OAMD-2026-0003/) | For connected forbidden hypergraphs with no degree-one vertices, we find the smallest order that allows a disconnected saturated host, and the largest finite least host order. |
 | [A sharp residue bound for three-value critical points in degree six](research/OAMD-2026-0005/) | At three-value critical points of h6 with a single middle entry, the scaled sum of three reciprocal slopes is never below -1/2, as predicted. |
+| [A counterexample to a conjecture on tight saturated hypergraphs](research/OAMD-2026-0010/) | A connected ten-vertex hypergraph has a bridge, yet every saturated host with an edge is connected, contrary to a 2024 conjecture. |
 
 ## Verified notes
 
