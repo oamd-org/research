@@ -1,0 +1,1 @@
+Five people form six clubs with three members each: $\{1,2,5\}$ and $\{3,4,5\}$, $\{1,3,5\}$ and $\{2,4,5\}$, $\{1,4,5\}$ and $\{2,3,5\}$. Only the two clubs in the same picture share an odd number of members, so six clubs on five people can have as few as three such pairs, where the question asked whether there are always four; the example is in O'Neill's own paper.

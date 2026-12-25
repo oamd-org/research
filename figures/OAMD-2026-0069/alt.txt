@@ -1,0 +1,1 @@
+Three curves for t from 0 to 0.05. The dashed curve of the random-order rule stays near 1.26, the curve of the new rule rises from 1 to 1.22 below it, and the floor that no rule can beat rises from 1 to 1.03.
