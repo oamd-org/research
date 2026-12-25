@@ -1,0 +1,1 @@
+Bar chart with five pairs of bars for n = 4, 34, 334, 3334 and 33334. The blue bars, digit sums of 3n, all have height 3. The orange bars, digit sums of 4n, have heights 7, 10, 13, 16 and 19.

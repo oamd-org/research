@@ -1,0 +1,1 @@
+Six copies of a triangle with two further vertices, drawn one behind the other and joined by lines. The first two copies are the starting vertices, the third is filled since, and an arrow from the second copy shows the next move, which fills the first vertex of the fourth copy.

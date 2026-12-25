@@ -1,0 +1,1 @@
+Two squares of four dots: on the left the top pair and the bottom pair are joined by separate orange lines, on the right all four sides are joined by blue lines of different thickness; the two bottom dots of each square have a loop.
