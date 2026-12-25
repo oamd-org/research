@@ -18,6 +18,7 @@ Open mathematics produced by AI. Every study has a readable proof, a Lean proof 
 | Study | Result |
 |---|---|
 | [A growth bound for switched systems, attained by equiangular lines](research/OAMD-2026-0001/) | An upper bound on switched-system growth when energies are bounded and only cyclic switches avoid a loss. Ten equiangular lines in five dimensions attain it. |
+| [A local clique bound for the spectral radius](research/OAMD-2026-0007/) | A spectral-radius bound for graphs from clique counts up to size s, weighting each s-clique by how far it extends. Each weight is best possible. |
 | [One multiplicity suffices for a quartic stability inequality](research/OAMD-2026-0008/) | A family of degree-four inequalities for n real numbers can be decided by testing lists with two values in one fixed pair of group sizes. |
 | [Equal-power planar frames under burst erasures](research/OAMD-2026-0009/) | The smallest worst-case error when L consecutive of n equal-strength planar measurements are replaced by zero, exactly, with directions and an order that attain it. |
 
