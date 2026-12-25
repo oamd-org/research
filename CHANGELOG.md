@@ -1,13 +1,12 @@
 # Change log
 
-First public release: 25 December 2026. There are 83 studies. 72 of them have been corrected since, in 115 new versions. A corrected
+First public release: 25 December 2026. There are 83 studies. 73 of them have been corrected since, in 117 new versions. A corrected
 study keeps its number and address. The files of each earlier version stay under their tag. The [corrections page](https://oamd-org.github.io/corrections.html) shows the same list.
 
 ## Known problems, not corrected yet
 
 We found these after publication. No theorem or proof is affected.
 
-- **[OAMD-2026-0011](research/OAMD-2026-0011/), version 3.** Section 1 says that the example of the source is not stationary. Its two terms are equal. What is not stationary is the terms together with the information about them, because nothing is known at the start. The paragraph “The past matters” uses this example without saying that it is from the source.
 - **[OAMD-2026-0055](research/OAMD-2026-0055/), version 2.** The study quotes the lower bound 24/23 from a paper of Fang, Fang, Liu and Li. The journal published a correction to that paper in April 2026 (doi:10.1007/s10458-026-09746-8). We could not open it, so the number may have changed. The theorems of the study do not use it. For the same model, our later study OAMD-2026-0099 proves the larger lower bound 10/9.
 - **[OAMD-2026-0067](research/OAMD-2026-0067/), version 2.** The title says “icosahedral in space” without a number. That holds for six vectors only. For five vectors the study finds another shape, and from seven on the question is open.
 - **[OAMD-2026-0080](research/OAMD-2026-0080/), version 3.** The summary says that the study proves the missing direction. For some generating functions that direction already followed from known results. The study says so in its text, but not in the summary.
@@ -118,6 +117,12 @@ We found these after publication. No theorem or proof is affected.
 - No theorem, proof or Lean file changed.
 
 ### [OAMD-2026-0011](research/OAMD-2026-0011/): The sharp variance factor for tangent copies of a stationary process
+
+**Version 4, 2026-12-25** ([files of version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0011-v3/research/OAMD-2026-0011))
+
+- The text said that the example of the source is not stationary because its two terms have different innovation variances. The two terms are equal. What is not stationary is the terms together with the information about them, because nothing is known at the start. The text now says this.
+- Section 1 used this example a second time without naming its source. It now does.
+- No theorem, proof or Lean file changed.
 
 **Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0011-v2/research/OAMD-2026-0011))
 
@@ -845,6 +850,13 @@ We found these after publication. No theorem or proof is affected.
 **Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0097-v1/research/OAMD-2026-0097))
 
 - The text said that the exact guarantee is not known for any number of inequalities. For two inequalities it is known, and it is 1. The sentence now starts at three.
+- No theorem, proof or Lean file changed.
+
+### [OAMD-2026-0098](research/OAMD-2026-0098/): Alpha-convex functions with a gap: when every expression occurs
+
+**Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0098-v1/research/OAMD-2026-0098))
+
+- For p = 2, Theorem B (a) follows at once from Proposition 1 and a formula in the paper of Kazantsev that the study already cites. The text now says so.
 - No theorem, proof or Lean file changed.
 
 ### [OAMD-2026-0099](research/OAMD-2026-0099/): One of two facilities: every strategyproof random rule sometimes loses at least a tenth
