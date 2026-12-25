@@ -8,19 +8,36 @@ study keeps its number and address. The files of each earlier version stay under
 We found these after publication. No theorem or proof is affected.
 
 - **[OAMD-2026-0001](research/OAMD-2026-0001/), version 1.** The short summary leaves out two conditions: the energies are quadratic, and repeating a map must also halve the energy. Without them the stated rate is not the right one. The theorems state both conditions.
+- **[OAMD-2026-0008](research/OAMD-2026-0008/), version 1.** The worked example says that no weight can be increased. This holds only while the other weight is kept, as the theorem says.
+- **[OAMD-2026-0009](research/OAMD-2026-0009/), version 3.** The short summary and the introduction do not say that a burst may run past the last reading and continue with the first. The theorem counts readings in this cyclic way. Without it the stated value is false, for example for 5 readings and bursts of 3.
+- **[OAMD-2026-0011](research/OAMD-2026-0011/), version 4.** The subtitle of the PDF leaves out the condition that the whole past is known. Without it a factor of two can be needed, as the example in Section 1 shows.
+- **[OAMD-2026-0013](research/OAMD-2026-0013/), version 4.** The short summary does not say that staying in the same mode must also halve the energy. The theorem states it. Without it the largest growth is always 1.
+- **[OAMD-2026-0014](research/OAMD-2026-0014/), version 3.** Section 2 says that all statements hold in every real inner product space with a minimiser. In spaces that are not complete one must also assume that the function has a gradient at every point. For Rⁿ nothing changes.
+- **[OAMD-2026-0015](research/OAMD-2026-0015/), version 4.** The last paragraph of Section 8 leaves out a condition when it quotes a weaker bound of Fløystad and Holmsen: as printed, without "C₄-free", the sentence is false. We have not yet compared the repair with the source. No theorem of the study uses it.
 - **[OAMD-2026-0017](research/OAMD-2026-0017/), version 5.** Section 7 suggests that Lean states the bound 4 for the quotients. The Lean statement only says that they are bounded; the number 4 is in its proof.
+- **[OAMD-2026-0018](research/OAMD-2026-0018/), version 4.** The summary in the paper leaves out γ ≥ 2. For γ = 1 the stated maximum is false: a star has n − 1 edges. Theorem 2 and the Lean statement have the condition.
+- **[OAMD-2026-0019](research/OAMD-2026-0019/), version 3.** The summary leaves out that a host needs at least one edge, and two items in Section 11 leave out the words “disconnected” and “connected”. Without them the sentences are false. The theorem and its lemmas have the conditions.
 - **[OAMD-2026-0021](research/OAMD-2026-0021/), version 4.** The PDF does not say that no human has reviewed the study. This page does, and it holds for the PDF too.
 - **[OAMD-2026-0021](research/OAMD-2026-0021/), version 4.** Section 9 says that we do not know the answer to a question that OAMD-2026-0061 settles in part. Section 3 says "roughly 150 steps"; the number is 174.
+- **[OAMD-2026-0022](research/OAMD-2026-0022/), version 3.** The last sentence of Section 4 compares with the slowest fair family. It holds only if a suitable block design exists.
 - **[OAMD-2026-0025](research/OAMD-2026-0025/), version 3.** The PDF does not say that no human has reviewed the study. This page does, and it holds for the PDF too.
 - **[OAMD-2026-0030](research/OAMD-2026-0030/), version 2.** Section 4 says that inequality (1) lists the next M letters of the word. It lists them in reverse order: the last letter is used first. For M ≤ 1 there is no difference, and no proof uses the remark.
+- **[OAMD-2026-0035](research/OAMD-2026-0035/), version 1.** The headline formula leaves out that every edge has at most three vertices. Without this it is false for n ≥ 10. The theorems state it.
 - **[OAMD-2026-0037](research/OAMD-2026-0037/), version 4.** The PDF does not say that no human has reviewed the study. This page does, and it holds for the PDF too.
+- **[OAMD-2026-0037](research/OAMD-2026-0037/), version 4.** The summary leaves out n ≥ 2. For n = 1 the characterisation is true for every q. The theorem has the condition.
 - **[OAMD-2026-0039](research/OAMD-2026-0039/), version 3.** The PDF does not say that no human has reviewed the study. This page does, and it holds for the PDF too.
+- **[OAMD-2026-0042](research/OAMD-2026-0042/), version 2.** Section 2 calls c the best coefficient for sums. This is proved only for one coefficient that has to work for sums of every number of matrices of every size.
+- **[OAMD-2026-0043](research/OAMD-2026-0043/), version 3.** The short summary and Section 1 do not say that a burst may run past the last reading and continue with the first. The theorem counts readings in this cyclic way. Without it the statement is false, for example for 7 readings in the plane and bursts of 3.
+- **[OAMD-2026-0045](research/OAMD-2026-0045/), version 2.** The remark on the dimension holds for 2 ≤ m ≤ 15; the text leaves out this range.
 - **[OAMD-2026-0055](research/OAMD-2026-0055/), version 2.** The study quotes the lower bound 24/23 from a paper of Fang, Fang, Liu and Li. The journal published a correction to that paper in April 2026 (doi:10.1007/s10458-026-09746-8). We could not open it, so the number may have changed. The theorems of the study do not use it. For the same model, our later study OAMD-2026-0099 proves the larger lower bound 10/9.
+- **[OAMD-2026-0061](research/OAMD-2026-0061/), version 2.** Section 1 quotes a sentence of OAMD-2026-0021 that the present version of that study no longer contains.
 - **[OAMD-2026-0065](research/OAMD-2026-0065/), version 2.** The PDF does not say that no human has reviewed the study. This page does, and it holds for the PDF too.
+- **[OAMD-2026-0076](research/OAMD-2026-0076/), version 2.** Section 10 leaves out n ≤ ℓ from the range it quotes from OAMD-2026-0024. Without it the sentence is false. The theorems are not affected.
 - **[OAMD-2026-0077](research/OAMD-2026-0077/), version 2.** The PDF does not say that no human has reviewed the study. This page does, and it holds for the PDF too.
 - **[OAMD-2026-0080](research/OAMD-2026-0080/), version 3.** The summary says that the study proves the missing direction. For some generating functions that direction already followed from known results. The study says so in its text, but not in the summary.
 - **[OAMD-2026-0082](research/OAMD-2026-0082/), version 2.** The first sentence of the study's short summary leaves out the normalisation f(0) = 0, f′(0) = 1. Without it the sentence is false: f(z) = 2z is a counterexample. The theorem itself states the condition.
 - **[OAMD-2026-0091](research/OAMD-2026-0091/), version 2.** The summary says that the formula is true exactly when the two standard deviations differ enough. This is meant for a correlation other than 0. For correlation 0 the formula is always true, as Theorem 1 says.
+- **[OAMD-2026-0097](research/OAMD-2026-0097/), version 2.** Section 6 gives 0.301335 as the smallest quality found on a triangle. A better search finds 0.301326. The theorem is not affected.
 
 ## Corrected without a new version
 
