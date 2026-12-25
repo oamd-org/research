@@ -1,0 +1,1 @@
+Two hexagons of equal perimeter, each with a rounded shaded region around it that bulges between the corners; around the irregular hexagon the region is lopsided and larger, around the regular one it is nearly a circle.

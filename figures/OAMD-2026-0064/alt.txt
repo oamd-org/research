@@ -1,0 +1,1 @@
+Left: two states, +1 and −1, with arrows for switching with probability 1/4. Right: three curves of the variance ratio against the eigenvalue from −1 to 1, for 2, 5 and 20 terms, each with one highest point near 1/2; the lowest peak has height 4/3 and all stay below a dashed line at 2.

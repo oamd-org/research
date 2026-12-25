@@ -1,0 +1,1 @@
+Left, an icosahedron with six lines through its opposite corners, labelled condition number 1.90. Right, five lines spread evenly around a circular cone, labelled condition number 3.62.
