@@ -21,7 +21,11 @@ Open mathematics produced by AI. Every study has a readable proof, a Lean proof 
 | [The circular Dunkl–Williams constant of the complex ℓ₁ plane](research/OAMD-2026-0017/) | The circular Dunkl–Williams constant of the complex ℓ₁ plane is √((71+17√17)/32) ≈ 2.0998, so the lower bound of Li, Zhao and Li is sharp. |
 | [Polyak's heavy ball fails from rest in one dimension from 9 + 4√5 on](research/OAMD-2026-0021/) | On smooth strongly convex functions of one variable, Polyak's heavy ball can fail from rest at every condition number ≥ 9+4√5; below, convergence was known. |
 | [The zero forcing number of every power of a rectangular grid](research/OAMD-2026-0024/) | Proof of a corrected conjecture: for 1 ≤ k < max(b, l), the k-th power of a b×l grid has zero forcing number k·min(b, l). |
+| [When are the bounds for alpha-convex functions of negative order sharp?](research/OAMD-2026-0029/) | Three published coefficient bounds for alpha-convex functions are sharp when alpha ≤ −2, and none is sharp where defined between −1 and 0. |
+| [The circular von Neumann–Jordan constant of the complex ℓₚ plane](research/OAMD-2026-0034/) | On the complex ℓₚ plane, the Hadamard bound of Li, Zhao and Li is the exact upper (2≤p<∞) and lower (1≤p≤2) circular von Neumann–Jordan constant. |
+| [Convex sets of state overlaps and graphs without a K4 minor](research/OAMD-2026-0038/) | For a finite graph, the achievable overlaps of quantum states on its edges form a convex set exactly when the graph has no K4 minor. |
 | [The best randomized voting rule for the median voter](research/OAMD-2026-0039/) | For every odd number m ≥ 3 of candidates, the best randomized voting rule has median distortion exactly 4 − 3/m. |
+| [A trust-region step with one line search: the exact guarantee for 3 to 15 convex quadratic constraints, and a lower bound beyond](research/OAMD-2026-0045/) | Exact worst-case quality of an analytic-centre trust-region step plus line search for 2–15 convex quadratic constraints (two: Wang), and a lower bound beyond. |
 
 ## Verified notes
 
@@ -41,7 +45,10 @@ Open mathematics produced by AI. Every study has a readable proof, a Lean proof 
 | [Four random points and three moments](research/OAMD-2026-0026/) | Four independent uniform points on [−1,1] match the first three moments within ε/2 with probability 3ε³(log(1/ε)+log(2/√3)+3/2), up to relative error O(ε). |
 | [The first free coefficient of alpha-convex functions for nonpositive alpha](research/OAMD-2026-0027/) | If a₂ to aₙ vanish, the possible values of aₙ₊₁ for alpha-convex functions with alpha ≤ 0 fill an explicit disk, confirming Kazantsev’s 2018 hypothesis. |
 | [Frobenius monoid algebras whose character sets are not ideals](research/OAMD-2026-0028/) | Every finite group is the unit group of a finite monoid whose contracted algebra is Frobenius although no nontrivial character’s set is an ideal. |
+| [An exact gain curve for a switched linear system, and a gain jump in the plane](research/OAMD-2026-0031/) | One planar switched system has worst-case gain exactly τ/sinh τ at dwell time τ>0; another's gain jumps from infinity to 1. |
+| [Edge-count counterexamples to an Ore-type conjecture on Berge cycles stop at nine vertices](research/OAMD-2026-0035/) | Edge-count counterexamples to an Ore-type conjecture on Berge cycles exist for 8 and 9 vertices and for no larger number; n ≥ 10 stays open. |
 | [When are the largest p-singular families of GL(n,q) Sylow translates?](research/OAMD-2026-0037/) | Among the groups GL(n,q) with n ≥ 2, only GL(2,2) and GL(3,2) have exactly the Sylow double translates as their largest p-singular families (p|q). |
+| [Conserved quantities of a fourth-order max recurrence](research/OAMD-2026-0046/) | Lean-checked closed formula for a third conserved quantity of a max recurrence (Zixuan He announced one earlier), and no independent continuous fourth on one region. |
 
 ## What is in a study folder
 
