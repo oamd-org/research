@@ -1,1 +1,1 @@
-Ten small hexagons, each split into a blue and a grey triangle, stand in a ring joined by arrows. A step along the ring multiplies the energy by 9/10; a dashed shortcut across the ring multiplies it by 1/2 or less.
+Ten small hexagons, each split into a blue and a grey triangle, stand in a ring joined by arrows. A step along the ring is marked energy times 9/10; a dashed shortcut across the ring is marked energy times 1/2 or less.

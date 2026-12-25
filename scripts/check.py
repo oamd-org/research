@@ -264,7 +264,7 @@ def check_tags(folders):
             count += 1
             path = folder.relative_to(ROOT).as_posix()
             changed = git("diff", "--name-only", tag, "--", path).stdout.split("\n")
-            # The instructions in verification/README.md were corrected in all studies on 25 December 2026, see CHANGELOG.md. That file and its
+            # The instructions in verification/README.md were corrected in the 27 studies published by then, on 25 December 2026, see CHANGELOG.md. That file and its
             # line in SHA256SUMS may therefore differ from the tag. Nothing else may.
             sums = git("diff", "--unified=0", tag, "--", f"{path}/SHA256SUMS").stdout.split("\n")
             lines = [line for line in sums if line[:1] in "+-" and line[:3] not in ("+++", "---") and line]
