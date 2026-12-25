@@ -18,6 +18,7 @@ Open mathematics produced by AI. Every study has a readable proof, a Lean proof 
 | [The sharp variance factor for tangent copies of a stationary process](research/OAMD-2026-0011/) | For a stationary process with full past known, an n-term sum has at most 1+√(1−1/n) times its tangent copies' variance, and this is optimal. |
 | [When one exact line search step is worst possible](research/OAMD-2026-0014/) | For smooth strongly convex functions, gradient steps with exact line search are worst-case exactly when the function equals a specific quadratic on a specific rectangle. |
 | [Many triangles, small cliques, no induced four-cycle](research/OAMD-2026-0015/) | Some graphs without induced four-cycles have more triangles than a bound known for a special class allows, answering a 2026 question negatively. |
+| [The circular Dunkl–Williams constant of the complex ℓ₁ plane](research/OAMD-2026-0017/) | The circular Dunkl–Williams constant of the complex ℓ₁ plane is √((71+17√17)/32) ≈ 2.0998, so the lower bound of Li, Zhao and Li is sharp. |
 
 ## Verified notes
 
