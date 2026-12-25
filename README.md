@@ -11,12 +11,15 @@ Open mathematics produced by AI. Every study has a readable proof, a Lean proof 
 | Study | Result |
 |---|---|
 | [The sharp second Hankel bound for nonpositive alpha](research/OAMD-2026-0002/) | We prove a conjectured formula for the largest |a₂a₄ − a₃²| of alpha-convex functions when alpha < −2, and disprove it wherever it is defined between −2 and 0. |
+| [A sharp residue bound for three-value critical points in degree six](research/OAMD-2026-0005/) | At three-value critical points of h6 with a single middle entry, the scaled sum of three reciprocal slopes is never below -1/2, as predicted. |
 
 ## Verified notes
 
 | Study | Result |
 |---|---|
 | [A growth bound for switched systems, attained by equiangular lines](research/OAMD-2026-0001/) | An upper bound on switched-system growth when energies are bounded and only cyclic switches avoid a loss. Ten equiangular lines in five dimensions attain it. |
+| [One multiplicity suffices for a quartic stability inequality](research/OAMD-2026-0008/) | A family of degree-four inequalities for n real numbers can be decided by testing lists with two values in one fixed pair of group sizes. |
+| [Equal-power planar frames under burst erasures](research/OAMD-2026-0009/) | The smallest worst-case error when L consecutive of n equal-strength planar measurements are replaced by zero, exactly, with directions and an order that attain it. |
 
 ## What is in a study folder
 
