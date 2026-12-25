@@ -1,0 +1,1 @@
+Left: a Latin square of order 8 with one transversal marked. Right: a table for six Latin squares of order 8 with the number of transversals of each of the four types; in every line the four numbers are all odd or all even.

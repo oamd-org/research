@@ -1,0 +1,1 @@
+Left: a ring of seven discs in three colours, five large and two small, with an arc over three neighbours that have three different colours. Right: dots for the worst error with equal strengths fall towards the dashed line at 0.50 as the number of readings grows, but stay above it.

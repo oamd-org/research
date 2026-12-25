@@ -1,0 +1,1 @@
+Left: a curve that crosses zero upwards, downwards and upwards, with tangents of slope 12, −3 and 12. Right: four valley-shaped rows of dots, one for each degree from 6 to 12, whose lowest points at middle value 0 touch the bounds −1/2, −2/3, −3/4 and −4/5.
