@@ -1,0 +1,1 @@
+Chart of the first player's chance against the number of vertices, 4 to 12: short grey lines for all trees lie between a blue dot for the star, at or just above one half, and an orange dot for the path, which falls from 0.54 towards one half.

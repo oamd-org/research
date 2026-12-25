@@ -1,6 +1,6 @@
 # Change log
 
-First public release: 25 December 2026. There are 75 studies. 51 of them have been corrected since, in 69 new versions. A corrected
+First public release: 25 December 2026. There are 81 studies. 53 of them have been corrected since, in 75 new versions. A corrected
 study keeps its number and address. The files of each earlier version stay under their tag. The [corrections page](https://oamd-org.github.io/corrections.html) shows the same list.
 
 ## Known problems, not corrected yet
@@ -9,13 +9,7 @@ We found these after publication. No theorem or proof is affected.
 
 - **[OAMD-2026-0002](research/OAMD-2026-0002/), version 2.** One of the listed contributions is not new. For alpha below −2, that every admissible input comes from an alpha-convex function follows in a few lines from published theorems. The next version says so.
 - **[OAMD-2026-0011](research/OAMD-2026-0011/), version 2.** The formula for finite memory follows from a formula of Bénéteau, Manolaki and Seco (2021), which the study does not cite. The study will become a note.
-- **[OAMD-2026-0014](research/OAMD-2026-0014/), version 2.** The main theorems follow in a few steps from a theorem of Wells (1973). The study will become a note.
-- **[OAMD-2026-0015](research/OAMD-2026-0015/), version 2.** The study lists the exponent 4/5 as not found elsewhere. A later check found that smaller quotients of a published group seem to give the same exponent when q is a power of 3. The study will become a note.
-- **[OAMD-2026-0024](research/OAMD-2026-0024/), version 3.** J. Budnitz published part of the results on 14 December 2026. The study does not cite that work yet.
-- **[OAMD-2026-0034](research/OAMD-2026-0034/), version 2.** The main theorem follows in a few steps from a classical theorem on rearrangements (Lorentz, 1953), which the study does not cite. The study will become a note.
-- **[OAMD-2026-0038](research/OAMD-2026-0038/), version 1.** One of the two classifications (Theorem 2) and part of the other follow in a few lines from published results. The study will become a note.
 - **[OAMD-2026-0055](research/OAMD-2026-0055/), version 2.** The study quotes the lower bound 24/23 from a paper of Fang, Fang, Liu and Li. The journal published a correction to that paper in April 2026 (doi:10.1007/s10458-026-09746-8). We could not open it, so the number may have changed. The theorems of the study do not use it.
-- **[OAMD-2026-0069](research/OAMD-2026-0069/), version 1.** The bound behind Theorem 1 follows in a few lines from MacMahon’s Master Theorem, which the study does not say. The study will become a note.
 
 ## Corrected without a new version
 
@@ -112,12 +106,26 @@ We found these after publication. No theorem or proof is affected.
 
 ### [OAMD-2026-0014](research/OAMD-2026-0014/): When one exact line search step is worst possible
 
+**Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0014-v2/research/OAMD-2026-0014))
+
+- The study called its theorems a candidate discovery. They follow in about a page from known results, the equality relations of the source and a theorem of J. C. Wells of 1973. We found no one who had said so. The study is now called a note, and Section 10 shows the way from these results to the theorems.
+- A paper on the step size of Polyak was described wrongly. Its examples show that the order of the known guarantee cannot be improved, not that the guarantee is reached.
+- The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.
+- No theorem, proof or Lean file changed.
+
 **Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0014-v1/research/OAMD-2026-0014))
 
 - The text said that a theorem in the thesis of Adrien Taylor gives formulas for the lowest and the highest function with given data. The theorem describes them as solutions of small optimisation problems. The credit is now exact.
 - No theorem, proof or Lean file changed.
 
 ### [OAMD-2026-0015](research/OAMD-2026-0015/): Many triangles, small cliques, no induced four-cycle
+
+**Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0015-v2/research/OAMD-2026-0015))
+
+- Finite quotients of a group from a published paper also give graphs that answer the question. They exclude every exponent above 4/5, as Corollary 3 does. Section 7 now says this and gives the proofs. Section 10 and the page on earlier work no longer list the exponent as something that only this family gives.
+- The study is now a note and no longer a candidate discovery. The bare answer and the exponent both follow from groups that were already published. What the study adds is one explicit family of this size for every odd prime power, with an elementary proof checked in Lean.
+- The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.
+- No theorem, no Lean file and no other proof changed.
 
 **Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0015-v1/research/OAMD-2026-0015))
 
@@ -194,6 +202,12 @@ We found these after publication. No theorem or proof is affected.
 - No theorem, proof or Lean file changed.
 
 ### [OAMD-2026-0024](research/OAMD-2026-0024/): The zero forcing number of every power of a rectangular grid
+
+**Version 4, 2026-12-25** ([files of version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0024-v3/research/OAMD-2026-0024))
+
+- For grids with two rows, and for three rows with k at least 2, J. Budnitz had proved the formula and the result on matrices before us, in a manuscript of 14 December 2026 on GitHub. We had missed it. The text now credits it, and it claims the lower bound as new only for k at least 2 and grids with at least four rows and four columns.
+- The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.
+- No theorem, proof or Lean file changed.
 
 **Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0024-v2/research/OAMD-2026-0024))
 
@@ -294,6 +308,13 @@ We found these after publication. No theorem or proof is affected.
 
 ### [OAMD-2026-0034](research/OAMD-2026-0034/): The circular von Neumann–Jordan constant of the complex ℓₚ plane
 
+**Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0034-v2/research/OAMD-2026-0034))
+
+- The study called its theorem a candidate discovery. The main inequality in the proof is a case of a classical theorem on rearrangements that goes back to Lorentz (1953), so the theorem is a short consequence of it. The text now says so, and the study is now called a note.
+- Section 9 now says that a later study in this collection, OAMD-2026-0066, gives the constant for p = 1 in every dimension.
+- The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.
+- No theorem, proof or Lean file changed.
+
 **Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0034-v1/research/OAMD-2026-0034))
 
 - The text called two numbers "the upper bounds known before". Older theorems together give closer bounds, as Section 6 of the study says itself. Sections 1 and 3 now say so too, and Section 1 names the better lower bound for p = 1 in the source.
@@ -317,6 +338,16 @@ We found these after publication. No theorem or proof is affected.
 **Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0037-v1/research/OAMD-2026-0037))
 
 - The page on Lean said that we compared the formal statements with the text or the source "by hand". A reader could think that a person did this. AI systems did it by reading both, and the page now says so.
+- No theorem, proof or Lean file changed.
+
+### [OAMD-2026-0038](research/OAMD-2026-0038/): Convex sets of state overlaps and graphs without a K4 minor
+
+**Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0038-v1/research/OAMD-2026-0038))
+
+- Version 1 claimed too much. The main theorem (Theorem 2) follows in a few lines from published results. The text now gives this derivation and says what is left: the inequality for four mixed states (Theorem 3), and the triangle for states with one common eigenbasis. The study is now called a note.
+- The abstract of a Zenodo record of Zixuan He of 30 November 2026 announced the test on cycles for pure states (Corollary 4). We had missed it and now credit it.
+- A third paper is now named that describes the values of incoherent states differently from Theorem 1.
+- The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.
 - No theorem, proof or Lean file changed.
 
 ### [OAMD-2026-0039](research/OAMD-2026-0039/): The best randomized voting rule for the median voter
@@ -511,6 +542,16 @@ We found these after publication. No theorem or proof is affected.
 
 - The record of the search said that only news feeds and a list of publications came up on GitHub. Three pull requests in a public project came up as well. They are about the other question of the source. The record now names them.
 - The sentence on the best known upper bound now refers to the literature only. Another law for the threshold may do better, as Section 9 says.
+- No theorem, proof or Lean file changed.
+
+### [OAMD-2026-0069](research/OAMD-2026-0069/): The random-order bound for permanents is not the best row-by-row bound
+
+**Version 2, 2026-12-25** ([files of version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0069-v1/research/OAMD-2026-0069))
+
+- A later check found that the bound for permanents behind Theorem 1 follows in a few lines from a classical theorem, MacMahon's Master Theorem, and that this gives a slightly smaller value on a longer range of t. Section 4 now says this and gives the argument. The study is now a note and no longer a candidate discovery. What may be new is Theorem 3, which Lean does not check.
+- The text gave no credit to the source for two things. The source also writes down what the entropy method loses and uses it, and it states that the function is strictly concave with a unique maximiser. Both are credited now.
+- Section 3 said that the new value cannot be improved by much. The known room below it is about six times its gain, and the text now gives both numbers.
+- The record of the search now names the later searches.
 - No theorem, proof or Lean file changed.
 
 ### [OAMD-2026-0079](research/OAMD-2026-0079/): The exact worst-case regret of follow the leader

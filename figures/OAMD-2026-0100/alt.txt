@@ -1,0 +1,1 @@
+Four rows of 25 dots, for 0 to 24 added points. In the first row the bound always holds, in the second it holds for 0 to 6, in the third for 9 to 16, and in the fourth never.

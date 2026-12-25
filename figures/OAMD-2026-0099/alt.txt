@@ -1,0 +1,1 @@
+Two copies of a street with six residents, three for each of two facilities. In the second copy one resident from the left end has moved to the middle. The best welfare is then 5/2, and the rule reaches at most 9/4.

@@ -1,0 +1,1 @@
+Two pictures of the same four starting points and four end points, in two columns. On the left four vertical arrows join them, total cost 864. On the right two points stay in place and two horizontal arrows join the columns, total cost 776.

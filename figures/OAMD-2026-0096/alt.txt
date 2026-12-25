@@ -1,0 +1,1 @@
+A square grid of dots in which the full dots form a wedge around the diagonal; beside it, seven number lines on which the middle and the largest value move towards each other, and an eighth line that says no such list.

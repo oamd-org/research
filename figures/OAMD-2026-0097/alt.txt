@@ -1,0 +1,1 @@
+A blue triangle with a flat ellipse inside and a horizontal search line that ends at a blue point on the right edge, far from the true minimum at the orange top corner; a scale underneath shows that the point found is only 15.63 percent of the way from the worst to the best value.

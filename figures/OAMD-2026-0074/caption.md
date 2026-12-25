@@ -1,0 +1,1 @@
+Each short grey line is one tree with 4 to 12 vertices, at the exact probability that the first player wins when both players guess at random. The blue dots are the stars and the orange dots the paths: no tree lies below the star or above the path. For odd $n\ge5$ other trees share the value of the star.
