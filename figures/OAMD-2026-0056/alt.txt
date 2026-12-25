@@ -1,0 +1,1 @@
+Two curves against the eigenvalue ratio M/m on a logarithmic axis: they coincide up to 8.35, then the conjectured value stays below 1 while the true constant rises to about 2.3 at ratio 100.

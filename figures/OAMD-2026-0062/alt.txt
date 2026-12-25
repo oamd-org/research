@@ -1,0 +1,1 @@
+A chart with the number of stages from 1 to 6 across and the SSP coefficient upwards: the shaded region above the line r = 2s is empty, repeated midpoint steps lie on the line, and a two-step method and explicit Runge-Kutta methods lie below it.
