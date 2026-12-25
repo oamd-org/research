@@ -1,0 +1,1 @@
+A graph of largest growth M against the Kreiss constant K from 1 to 3. A shaded strip lies between the line M = K and the curve K + √(K² − 1). The curve approaches the dashed line 2K from below. A curve of earlier examples runs inside the strip.

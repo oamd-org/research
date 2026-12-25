@@ -1,0 +1,1 @@
+Four regions in a row, each the image of the unit disk under a convex function: a half-plane, a disk larger than the unit disk, a horizontal strip and the unit disk. Dashed lines lead to their determinants 0, 9/16, 8/9 and 1 on the interval from 0 to 1.

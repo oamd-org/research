@@ -1,0 +1,1 @@
+Left, a dotted zigzag of numbers that starts at 1 and 8 and settles around a dashed line at 2. Right, the same numbers as points on nested hexagons that become smaller around a common centre.

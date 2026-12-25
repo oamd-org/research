@@ -1,0 +1,1 @@
+Left, a square unit circle with vectors x and w and a slanted line through w that touches a smaller square of size 5/9 at its corner; right, a rising curve that starts at one half, passes through 5/9 at r = 0.2 and reaches 0.828 at r = 1.

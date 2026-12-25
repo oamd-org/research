@@ -1,0 +1,1 @@
+Three curves over the smaller radius from 0 to 1, all starting and ending at height 2: a flat dashed line for a Hilbert space, a low arch with its top 2.0998 at radius 0.39 for the sum of two Hilbert spaces, and a higher arch with its top 2.25 at radius 0.5 for the maximum norm.

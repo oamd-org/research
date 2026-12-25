@@ -1,0 +1,1 @@
+Two line charts against the exponent q. For p = 4 a flat blue and a rising orange curve cross at q = 4, and the upper edge is bold; for p = 1 they cross at q = 1, and the lower edge is bold; thin grey curves of other pairs stay on one side.

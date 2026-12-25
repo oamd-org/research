@@ -1,0 +1,1 @@
+Left, a square with sides 1 and a rectangle with sides 1.5 and 0.5. Right, their widths as curves over the direction from 0 to 180 degrees, with a dashed line at the common mean 4/pi. The curve of the square stays much closer to the line.

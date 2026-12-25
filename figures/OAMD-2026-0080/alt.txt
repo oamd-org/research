@@ -1,0 +1,1 @@
+Two bar charts. Left: bars of height 4, 2, 1 with dots for the running means 4, 3 and 7/3. Right: bars 4, 4, 2, 2, 1, 1 with dots that fall slowly from 4 to 7/3. The sum of the terms doubles from 7 to 14 and the sum of the means grows from 9.33 to 19.27.

@@ -1,0 +1,1 @@
+Left: three circles, each with a candidate u that beats a candidate a, joined by three arrows in a circle. Right: the numbers 3 to 14; the multiples of four, 4, 8 and 12, have a dashed ring for no, and all others have a filled ring for yes.

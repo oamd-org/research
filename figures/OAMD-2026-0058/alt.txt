@@ -1,0 +1,1 @@
+Left: the six numbers 2, 2, 2, 3, 11, 31 and a grid of the residues modulo 60; the products of the six numbers never hit one of the eight residues with x squared equal to x. Right: 115 squares for the values of n below 1000 that were open, 42 of them marked as settled.

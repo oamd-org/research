@@ -1,0 +1,1 @@
+Roll the same unusual die twice and count the hours on a clock. The blue dots show how to weight the hours so that the sum of two rolls has more entropy than their difference; larger dots are more likely hours, and hour $0$ is at the top. With $1$, $2$ or $3$ hours no weights work. The example with $12$ hours is from the paper that asked for the smallest clock.
