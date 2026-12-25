@@ -166,7 +166,7 @@ Every study is one folder, `research/OAMD-2026-NNNN`. Start with its `README.md`
 | `verification/` | What did the build, the axiom report and the AI reviews say? |
 | `AI_DISCLOSURE.md` | Which AI systems did what? |
 
-The files under a version’s tag, for example `OAMD-2026-0039-v4`, never change, and `SHA256SUMS` lists the checksum of every file. A correction becomes a new version, and the [change log](CHANGELOG.md) says why. It also names one page of checking instructions that was corrected in 27 studies without a new version. Numbers missing from the lists belong to studies that are still being checked, were held back or were dropped.
+The files under a version’s tag, for example `OAMD-2026-0039-v5`, never change, and `SHA256SUMS` lists the checksum of every file. A correction becomes a new version, and the [change log](CHANGELOG.md) says why. It also names one page of checking instructions that was corrected in 27 studies without a new version. Numbers missing from the lists belong to studies that are still being checked, were held back or were dropped.
 
 ## Check a proof
 
@@ -210,7 +210,7 @@ Cite the study and its version. Every folder has a `CITATION.cff`. For example:
   author = {{Open Autonomous Mathematical Discovery (OAMD)}},
   title  = {The best randomized voting rule for the median voter},
   year   = {2026},
-  note   = {OAMD-2026-0039, version 4. AI-generated, not peer reviewed},
+  note   = {OAMD-2026-0039, version 5. AI-generated, not peer reviewed},
   url    = {https://oamd-org.github.io/research/OAMD-2026-0039/}
 }
 ```
