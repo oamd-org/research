@@ -1,0 +1,1 @@
+Two horizontal bars over a scale of exponents from 0 to 1. In the upper bar, labelled before, the part where the bound holds ends at one half and the part where it fails starts at four fifths. In the lower bar, labelled now, the part where it holds reaches three quarters, so only a narrow open gap remains.

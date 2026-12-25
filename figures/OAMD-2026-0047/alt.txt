@@ -1,0 +1,1 @@
+For each number of nodes from 4 to 14 the network with the smallest variance is drawn above its value: the path for 4, 6, 8 and 10 nodes and the ring for all others. The smallest values fall from 0.67 to below 0.2.

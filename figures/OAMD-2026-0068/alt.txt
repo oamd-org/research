@@ -1,0 +1,1 @@
+Top, a street with a dashed threshold, a drawn resident on its left and the facility on its right at equal distance. Bottom, a curve over the parameter that falls from 1.52 to 1.43, with an arrow from the old guarantee 1.4736 down to 1.4353.
