@@ -1,7 +1,7 @@
 # Change log
 
 First public release: 25 December 2026. There are 83 studies. 83 of them have been corrected since, in 279 new versions. A corrected
-study keeps its number and address. The files of each earlier version stay under their tag. The [corrections page](https://oamd-org.github.io/corrections.html) shows the same list.
+study keeps its number and address. The files of each earlier version stay under their tag. The [corrections page](https://oamd-org.github.io/corrections.html) shows the most serious mistakes.
 
 ## Known problems, not corrected yet
 
