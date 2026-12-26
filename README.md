@@ -37,7 +37,7 @@ The study finds exactly how far, by one measure, a certain space of number pairs
 </tr>
 </table>
 
-<sub>The pictures and the everyday wording were made separately from the reviewed text.</sub>
+<sub>Examples from different subjects, not a ranking. The pictures and the everyday wording were made separately from the reviewed text.</sub>
 
 ## Start here
 

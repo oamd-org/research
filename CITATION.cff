@@ -4,12 +4,13 @@ message: >-
   folder has its own CITATION.cff. Use this entry for the whole collection,
   with the date on which you used it.
 type: dataset
-title: "OAMD research: open mathematics produced by AI"
+title: "OAMD research: small steps in mathematics, open to everyone"
 abstract: >-
-  An open collection of AI-generated mathematics. Every study has a written
-  proof, a Lean proof that can be replayed, and a comparison with earlier work.
-  The studies were reviewed by separate AI sessions, not by humans. There is no
-  peer review, and novelty is not established.
+  An open collection of precise mathematical questions, usually from recent
+  papers, worked out by AI. Every study has a written proof, a Lean proof of
+  all or part of its main result, and a comparison with earlier work. Separate
+  AI sessions reviewed the studies. No mathematician has reviewed them yet, and
+  their novelty is not established.
 authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
     website: "https://oamd-org.github.io/"
