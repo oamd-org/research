@@ -1,23 +1,13 @@
 # Change log
 
-First public release: 25 December 2026. There are 83 studies. 83 of them have been corrected since, in 269 new versions. A corrected
+First public release: 25 December 2026. There are 83 studies. 83 of them have been corrected since, in 279 new versions. A corrected
 study keeps its number and address. The files of each earlier version stay under their tag. The [corrections page](https://oamd-org.github.io/corrections.html) shows the same list.
 
 ## Known problems, not corrected yet
 
 We found these after publication. They are mistakes or gaps in the text around the theorems, not in the Lean proofs.
 
-- **[OAMD-2026-0003](research/OAMD-2026-0003/), version 4.** The short description says that the study finds “the largest minimum host order”. It leaves out that this largest value belongs to each fixed size of the pattern, and only to patterns that have such a host. Over all sizes together there is no largest value. The theorem and the summary say it correctly. (Found by GPT-6.3 Astra on 25 December 2026.)
-- **[OAMD-2026-0017](research/OAMD-2026-0017/), version 7.** The summary speaks of all complex normed spaces. The sentence that the constant is 2 exactly for Hilbert spaces needs a complete space, called a Banach space. Section 1 asks for the smallest number C. It should say the smallest positive number. Section 1 also says that the farthest distance drops, although it can stay the same. The two theorems hold as printed. (Found by GPT-6.3 Astra on 25 December 2026.)
-- **[OAMD-2026-0024](research/OAMD-2026-0024/), version 6.** Section 5 defines a list of polynomials step by step and does not say where the list ends. One step after the last one that is needed, the rule divides zero by zero. The definition should stop there. The proofs use only the steps before that. (Found by GPT-6.3 Astra on 25 December 2026.)
-- **[OAMD-2026-0028](research/OAMD-2026-0028/), version 5.** Four sentences are not exact. In the table of Lean statements, one line forgets that the elements must not be zero, and the line on part (d) forgets that the group must have more than one element. In the proof of Theorem 1, “the only case” should be limited to products without three units. After Theorem 2, the text speaks of conjugating by x although x need not have an inverse. The theorems and their proofs hold as printed. (Found by GPT-6.3 Astra on 25 December 2026.)
-- **[OAMD-2026-0039](research/OAMD-2026-0039/), version 5.** In Section 6, on four candidates, two sentences say that the cost is at most 3. They mean at most 3 times the best possible cost. In the table of Lean statements, “terms between different groups are not negative” is true for the sum of two opposite terms, not for each term. Section 7 should say that several voters or candidates may stand at the same point. The main theorem is not affected. (Found by GPT-6.3 Astra on 25 December 2026.)
-- **[OAMD-2026-0050](research/OAMD-2026-0050/), version 4.** Three sentences in the written proof claim too much. The sentence “In words” below Proposition 3 leaves out a small error term, which vanishes only in the long run. In Section 5, the sum Q can change at single moments when time is rescaled. In Section 7, “from s + 2D + W on” holds only up to the time t. In addition, the last step of Section 8, from sudden changes to continuous ones, is too short: it compares two equations without saying that their phases must first be lined up. The reviewer wrote out a complete argument for this step. We found no error in the theorems. We are still checking smaller remarks on Sections 9 to 11. (Found by GPT-6.3 Astra on 25 December 2026.)
-- **[OAMD-2026-0053](research/OAMD-2026-0053/), version 4.** Two side remarks fail in special cases. Section 7 says that no smaller coefficient works in (7). This needs the coefficient to be at least zero, because it stands inside a norm. Sections 1 and 10 say that an earlier constant is not the least one. At the angle zero it is the least one. The main theorem is not affected. (Found by GPT-6.3 Astra on 25 December 2026.)
-- **[OAMD-2026-0055](research/OAMD-2026-0055/), version 3.** Section 8 says that the proportional rule also has a stronger property against groups that lie together. This is true for each single draw, but it can be misread. On average over the draw, two people can both gain by lying together. For example, one stands at 0 and wants only facility 1, the other stands at 1/10 and accepts both. If both report the position 1/10 and only facility 1, their average benefits rise from 4/5 and 19/20 to 9/10 and 1. The theorems on the exact loss are not affected. (Found by GPT-6.3 Astra on 25 December 2026.)
-- **[OAMD-2026-0081](research/OAMD-2026-0081/), version 4.** Section 8 gives a general limit of d + 1 for the number of mutually unbiased bases. It needs dimension d of at least two. The study uses it only for d = 2. The last line of the paper says that Lean checks nothing beyond the list in Section 7. Lean checks a little more than that. (Found by GPT-6.3 Astra on 25 December 2026.)
-- **[OAMD-2026-0092](research/OAMD-2026-0092/), version 4.** The summary can suggest that Lean proves four is the least possible order. Lean proves that irreducible counterexamples exist in every order from four on. The argument for minimality uses Mourad and Abbas, Theorem 3.7, for order three.
-- **30 studies, the file `verification/reviews.md`.** The file verification/reviews.md begins with “Three separate AI sessions examined this study.” That counts only the three reviews which the file describes. More sessions examined the study, among them a fresh reader. [OAMD-2026-0007](research/OAMD-2026-0007/verification/reviews.md), [OAMD-2026-0008](research/OAMD-2026-0008/verification/reviews.md), [OAMD-2026-0015](research/OAMD-2026-0015/verification/reviews.md), [OAMD-2026-0019](research/OAMD-2026-0019/verification/reviews.md), [OAMD-2026-0021](research/OAMD-2026-0021/verification/reviews.md), [OAMD-2026-0022](research/OAMD-2026-0022/verification/reviews.md), [OAMD-2026-0023](research/OAMD-2026-0023/verification/reviews.md), [OAMD-2026-0025](research/OAMD-2026-0025/verification/reviews.md), [OAMD-2026-0026](research/OAMD-2026-0026/verification/reviews.md), [OAMD-2026-0027](research/OAMD-2026-0027/verification/reviews.md), [OAMD-2026-0030](research/OAMD-2026-0030/verification/reviews.md), [OAMD-2026-0031](research/OAMD-2026-0031/verification/reviews.md), [OAMD-2026-0035](research/OAMD-2026-0035/verification/reviews.md), [OAMD-2026-0037](research/OAMD-2026-0037/verification/reviews.md), [OAMD-2026-0038](research/OAMD-2026-0038/verification/reviews.md), [OAMD-2026-0042](research/OAMD-2026-0042/verification/reviews.md), [OAMD-2026-0046](research/OAMD-2026-0046/verification/reviews.md), [OAMD-2026-0050](research/OAMD-2026-0050/verification/reviews.md), [OAMD-2026-0055](research/OAMD-2026-0055/verification/reviews.md), [OAMD-2026-0061](research/OAMD-2026-0061/verification/reviews.md), [OAMD-2026-0063](research/OAMD-2026-0063/verification/reviews.md), [OAMD-2026-0064](research/OAMD-2026-0064/verification/reviews.md), [OAMD-2026-0072](research/OAMD-2026-0072/verification/reviews.md), [OAMD-2026-0078](research/OAMD-2026-0078/verification/reviews.md), [OAMD-2026-0079](research/OAMD-2026-0079/verification/reviews.md), [OAMD-2026-0080](research/OAMD-2026-0080/verification/reviews.md), [OAMD-2026-0084](research/OAMD-2026-0084/verification/reviews.md), [OAMD-2026-0086](research/OAMD-2026-0086/verification/reviews.md), [OAMD-2026-0092](research/OAMD-2026-0092/verification/reviews.md), [OAMD-2026-0097](research/OAMD-2026-0097/verification/reviews.md)
+- **27 studies, the file `verification/reviews.md`.** The file verification/reviews.md begins with “Three separate AI sessions examined this study.” That counts only the three reviews which the file describes. More sessions examined the study, among them a fresh reader. [OAMD-2026-0007](research/OAMD-2026-0007/verification/reviews.md), [OAMD-2026-0008](research/OAMD-2026-0008/verification/reviews.md), [OAMD-2026-0015](research/OAMD-2026-0015/verification/reviews.md), [OAMD-2026-0019](research/OAMD-2026-0019/verification/reviews.md), [OAMD-2026-0021](research/OAMD-2026-0021/verification/reviews.md), [OAMD-2026-0022](research/OAMD-2026-0022/verification/reviews.md), [OAMD-2026-0023](research/OAMD-2026-0023/verification/reviews.md), [OAMD-2026-0025](research/OAMD-2026-0025/verification/reviews.md), [OAMD-2026-0026](research/OAMD-2026-0026/verification/reviews.md), [OAMD-2026-0027](research/OAMD-2026-0027/verification/reviews.md), [OAMD-2026-0030](research/OAMD-2026-0030/verification/reviews.md), [OAMD-2026-0031](research/OAMD-2026-0031/verification/reviews.md), [OAMD-2026-0035](research/OAMD-2026-0035/verification/reviews.md), [OAMD-2026-0037](research/OAMD-2026-0037/verification/reviews.md), [OAMD-2026-0038](research/OAMD-2026-0038/verification/reviews.md), [OAMD-2026-0042](research/OAMD-2026-0042/verification/reviews.md), [OAMD-2026-0046](research/OAMD-2026-0046/verification/reviews.md), [OAMD-2026-0061](research/OAMD-2026-0061/verification/reviews.md), [OAMD-2026-0063](research/OAMD-2026-0063/verification/reviews.md), [OAMD-2026-0064](research/OAMD-2026-0064/verification/reviews.md), [OAMD-2026-0072](research/OAMD-2026-0072/verification/reviews.md), [OAMD-2026-0078](research/OAMD-2026-0078/verification/reviews.md), [OAMD-2026-0079](research/OAMD-2026-0079/verification/reviews.md), [OAMD-2026-0080](research/OAMD-2026-0080/verification/reviews.md), [OAMD-2026-0084](research/OAMD-2026-0084/verification/reviews.md), [OAMD-2026-0086](research/OAMD-2026-0086/verification/reviews.md), [OAMD-2026-0097](research/OAMD-2026-0097/verification/reviews.md)
 
 ## What we said about the AI reviews
 
@@ -87,6 +77,13 @@ some sentences are wrong or not exact. Many of the mistakes are small, and none 
 - No theorem, proof or Lean file changed.
 
 ### [OAMD-2026-0003](research/OAMD-2026-0003/): Sharp orders for disconnected saturated hypergraphs
+
+**Version 5, 2026-12-26** ([files of version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0003-v4/research/OAMD-2026-0003))
+
+- The one-line description said: “For connected r-uniform patterns (r≥4) without degree-one vertices, we find the smallest order allowing a nonempty disconnected saturated host, and the largest minimum host order.” The last part was false as it stood. Over all these patterns there is no largest minimum host order: it grows without bound with the number h of vertices of the pattern, and some patterns have no such host at all. The theorem and the summary give the largest finite value for each fixed h. The description now says: “For connected r-uniform h-vertex patterns (r≥4, degrees ≥2), we find which h allow disconnected saturated hosts with edges, and the largest finite minimum host order.”
+- GPT-6.3 Astra found this fault when it read version 4 on 25 December 2026. The page on AI systems now names this reading. It also says that the same model had led the research.
+- The page on AI systems now ends with a paragraph on how OAMD has every edition checked before publication.
+- No theorem, proof or Lean file changed.
 
 **Version 4, 2026-12-25** ([files of version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0003-v3/research/OAMD-2026-0003))
 
@@ -419,6 +416,16 @@ some sentences are wrong or not exact. Many of the mistakes are small, and none 
 
 ### [OAMD-2026-0017](research/OAMD-2026-0017/): The circular Dunkl–Williams constant of the complex ℓ₁ plane
 
+**Version 8, 2026-12-26** ([files of version 7](https://github.com/oamd-org/research/tree/OAMD-2026-0017-v7/research/OAMD-2026-0017))
+
+- GPT-6.3 Astra, a model of the second AI family, read version 7 on 25 December 2026 and found the faults named in the next five entries.
+- The summary began: “In a complex normed space, take a circle of radius 1 whose centre has length 1, and shrink it to radius r.” It then said that the constant is 2 exactly for Hilbert spaces. For all complex normed spaces this is false: an incomplete space with an inner product also has the constant 2, and it is not a Hilbert space. The summary now speaks of nonzero complex Banach spaces, which are complete. Section 1 now names these spaces in the definition too.
+- Section 1 said that the constant “is the smallest number C such that” an inequality holds. This was false, because every negative number C satisfies the inequality. The text now says “the smallest positive number C”.
+- Section 1 said: “The farthest distance drops from M(1) to M(r).” This was false in general, because the distance can stay the same. The text now says that M(r) can be smaller than M(1) or equal to it.
+- Section 7 said of the bound for the quotients: “This is only used to know that the supremum makes sense.” The page on Lean said that the quotients are bounded above in every complex normed space, “so the supremum makes sense”. This was false for the space that contains only zero, where there are no quotients. Both now say that the space must be nonzero, and that Lean does not state this part. A comment in the Lean file has the same gap. We did not change the file, and the page on Lean now points this out.
+- The page on the AI systems said of the session that proved the claims again: “One is given only the claims”. This was false for this study, because the session also saw our example in three dimensions. The page now says so. It also names the GPT session, and the sessions that supplied the derivation from the theorem of Davie, Haagerup and Tonge in Section 8.
+- No theorem, proof or Lean file changed.
+
 **Version 7, 2026-12-25** ([files of version 6](https://github.com/oamd-org/research/tree/OAMD-2026-0017-v6/research/OAMD-2026-0017))
 
 - The page on the reviews said about the review of the mathematics: “Version 2: a new session compared every changed sentence with the theorem and the Lean statement and passed the corrected text.” That was wrong or not exact. It now says: “Versions 2 to 6: later reviews checked all changes, without running Lean, and passed the corrected text.”
@@ -589,6 +596,12 @@ some sentences are wrong or not exact. Many of the mistakes are small, and none 
 
 ### [OAMD-2026-0024](research/OAMD-2026-0024/): The zero forcing number of every power of a rectangular grid
 
+**Version 7, 2026-12-26** ([files of version 6](https://github.com/oamd-org/research/tree/OAMD-2026-0024-v6/research/OAMD-2026-0024))
+
+- Section 5 said: “Define monic polynomials q\_0, q\_1, … with q\_t of degree t by the Gram-Schmidt rule”. It did not say where the list ends, so the definition was wrong. From q\_(n+1) on the rule divides zero by zero, even for the sequences that the proof uses, and for other sequences this can happen earlier. The text now defines only q\_0 to q\_n. If a denominator is zero, the construction stops, and the sequence is not good for n. The proofs use no other polynomials. GPT-6.3 Astra, a model of the second AI family, found this on 25 December 2026 when it read version 6.
+- The page on Lean now says how the formal definition treats a zero denominator, and why it gives the same good sequences. The page on the AI systems now names the GPT session.
+- No theorem, proof or Lean file changed.
+
 **Version 6, 2026-12-25** ([files of version 5](https://github.com/oamd-org/research/tree/OAMD-2026-0024-v5/research/OAMD-2026-0024))
 
 - The page on the reviews said about the review of the mathematics: “It asked for no changes.” That was wrong or not exact. It now says: “It required no changes.”
@@ -681,6 +694,16 @@ some sentences are wrong or not exact. Many of the mistakes are small, and none 
 - No theorem, proof or Lean file changed.
 
 ### [OAMD-2026-0028](research/OAMD-2026-0028/): Frobenius monoid algebras whose character sets are not ideals
+
+**Version 6, 2026-12-26** ([files of version 5](https://github.com/oamd-org/research/tree/OAMD-2026-0028-v5/research/OAMD-2026-0028))
+
+- The page on Lean said in its table: “Elements killed by all nonunits lie in one orbit”. That was false. The zero is killed by all nonunits too, and it is an orbit of its own. The condition that the algebra is Frobenius was missing as well. The row now says: “If the contracted algebra is Frobenius, any two nonzero elements killed on the right by all nonunits lie in the same right G-orbit”. The proof of Proposition 3 and the Lean statement had both conditions already.
+- Another row of this table said: “Left and right orbits agree”. Without conditions that is false, for example for the monoids of Theorem 1 if G has more than one element. The row now says: “If the contracted algebra is Frobenius and mG ⊆ Gm for every m, then Gm = mG for every m”. Theorem 2 and the Lean statement had these conditions already.
+- The page on Lean also said: “Part (d) is stated as: some m \* g is different from h \* m for all units h.” That was false for the group with one element. The sentence now says “if G is nontrivial”, which means that G has more than one element. Theorem 1(d) and the Lean statement had this condition already.
+- In the proof of Theorem 1, Step 2, the text said: “The only case in which both sides change an element is h·gs·k=(hgk)s.” That was false, because in a product of three units both sides can change the middle one too. The text now says that three units associate by the group law, and that among nonunits only elements of type s can be changed by both actions.
+- After the proof of Theorem 2 the text said: “The proof uses that G is cyclic only once: conjugating by x turns a unit k into a power of k.” That was wrong, because x need not have an inverse, and then one cannot conjugate by it. The text now says that, together with Step 1, cyclicity gives for each x in M an integer t such that kx = xk^t for every k in G.
+- GPT-6.3 Astra found four of these five sentences when it read the study on 25 December 2026. The session that reviewed the mathematics found the one on left and right orbits. The page on the AI systems now says so.
+- No theorem and no Lean file changed.
 
 **Version 5, 2026-12-25** ([files of version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0028-v4/research/OAMD-2026-0028))
 
@@ -925,6 +948,14 @@ some sentences are wrong or not exact. Many of the mistakes are small, and none 
 
 ### [OAMD-2026-0039](research/OAMD-2026-0039/): The best randomized voting rule for the median voter
 
+**Version 6, 2026-12-26** ([files of version 5](https://github.com/oamd-org/research/tree/OAMD-2026-0039-v5/research/OAMD-2026-0039))
+
+- Section 6, on four candidates, said: “If some candidate beats all others, choose it. The cost is at most 3.” It said about the second case: “The cost is at most 3, against the loser as well.” Both sentences about the cost were false. The cost is a distance and has no such bound: if every distance is 4, every lottery costs 4. The proof bounds the cost by 3 times the cost of any candidate. The text now says: “The median distortion is at most 3.” and “The expected median cost is at most 3 times the median cost of any candidate, including the loser.”
+- The table of Lean statements said: “Terms between different groups are not negative (Step 4)”. That is false for single terms, which can be negative. The Lean lemma and the proof use only the sum of two opposite terms. The table now says: “For candidates in different groups, the two opposite ordered terms have nonnegative sum (Step 4)”.
+- Section 7 said that the inequality for d is equivalent to “the existence of a metric on all points”, and the page on Lean said “the existence of a metric on all voters and candidates”. In the usual sense of the word metric this is false, because two different points then never have distance zero. Here several voters and candidates may stand at the same point. Both places now say pseudometric, as the source does, and explain the word. They also say that it extends d. The old sentences left this out, as the reviewers of version 6 noticed.
+- GPT-6.3 Astra, a model of another AI family than the one that prepared and reviewed the earlier versions, found the other faults when it read version 5 on 25 December 2026. The page on AI systems now says so.
+- No theorem and no Lean file changed. The argument of the proof is the same.
+
 **Version 5, 2026-12-25** ([files of version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0039-v4/research/OAMD-2026-0039))
 
 - The page on the reviews said about the review of the mathematics: “After one change in the credits it read the changed parts again.” That was wrong or not exact. It now says: “It also checked Part 4 and a new credit, both added later.”
@@ -1132,6 +1163,18 @@ some sentences are wrong or not exact. Many of the mistakes are small, and none 
 
 ### [OAMD-2026-0050](research/OAMD-2026-0050/): The best constant in an integral stability test with several delays
 
+**Version 5, 2026-12-26** ([files of version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0050-v4/research/OAMD-2026-0050))
+
+- GPT-6.3 Astra, an AI model of another company than the one that prepared this study, read version 4 on 25 December 2026 and found the faults listed here. No theorem and no Lean file changed.
+- The last step of Section 8, from cycles with jumps to continuous coefficients and delays, was not proved as printed. Version 4 inserted short pauses into the cycle and said: "The equations differ only on a set of times of length O(ε)". For two and three terms this is false: the pauses shift the last phase, in which the look-back point moves with the time, so there the equations differ at times whose total length does not tend to zero. The statement that Q grows only a little also lacked a reason. The new text keeps the length of the cycle, changes the equation only in short intervals before each jump, and gives a complete proof with explicit bounds.
+- Below Proposition 3, version 4 said: "In words: if x was at most 1 for a long time and then crosses zero, it falls below zero by at most (n-1)M+m(M)." This was false: it left out the error term of the proposition, which only tends to zero. The new sentence includes it.
+- Section 5 said of the change of time that Q "does not change". This was false in general: Q can change at single moments of the new time, those that come from times at which all coefficients are zero. The text now defines the new coefficients and delays at every moment and shows that a bound on Q that holds from some time on is kept.
+- Section 7 said that x is nonincreasing "from s+2D+W on". This was false: it holds only up to the time t of the claim. The proof uses it only up to t.
+- Section 9 described a known test with the constant 1+1/e without saying that its quotients need a positive sum of the coefficients. It now says so.
+- Section 10 said that a solution "may have any measurable history" before its starting time in the stability statement. This was misleading: the history must also be bounded by B. The text now lists what the Lean statement asks for, and theorem\_mapping.md does so too.
+- Section 11 said: "We do not know the best constant when the delays are also bounded by a given number." This was misleading. Such a bound alone does not change the constant, because time can be sped up. Together with a condition on the size of the coefficients, for example that their sum is 1, it can matter. The text does not determine the best constant for that case and now says so.
+- AI\_DISCLOSURE.md now names the contributions of GPT-6.3 Astra, and novelty\_assessment.md says that we also read the statement of Theorem 1 in arXiv:0806.3234.
+
 **Version 4, 2026-12-25** ([files of version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0050-v3/research/OAMD-2026-0050))
 
 - The last check in lean/Audit.lean, that the class of equations is not empty, left out that the coefficients and the delays are measurable. It now states this too. The theorem behind it, class\_nonempty, always had it.
@@ -1187,6 +1230,15 @@ some sentences are wrong or not exact. Many of the mistakes are small, and none 
 
 ### [OAMD-2026-0053](research/OAMD-2026-0053/): The best block coefficient for the quadratic mean of a sectorial matrix
 
+**Version 5, 2026-12-26** ([files of version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0053-v4/research/OAMD-2026-0053))
+
+- Section 7 said about the inequality (7) for sums that “no smaller coefficient works in (7) for all finite sums of matrices of all sizes”. As it stood, this was false. The coefficient in (7) stands inside a norm, so its negative gives the same bound. The text now says that our constant is the least real factor in front of the norm. This is the same as the least coefficient at or above zero inside the norm. Section 10 and the page on earlier work now say it too, and so does the end of the proof in Section 7.
+- The construction in Section 7 needs an angle above zero, and the text did not say so. It now treats the angle zero first. There the least number is 1.
+- Section 1 said about the coefficient of the source: “It is not the least constant.” Section 10 said about our constant and large p: “For large p it is not”, that is, not the best one. For the angle zero both sentences were false. There all these constants are 1, and 1 is the least one for every order. The two sentences are now limited to angles above zero, and Section 1 gives the reason.
+- For the same reason it was false for the angle zero that the best coefficient is open for all orders other than 1 and 2. Sections 1 and 10 and the page on earlier work now say that this is about angles above zero. Section 9 and the page on earlier work also compared our constant with the one from Drury’s theorem, and said without this condition that ours is smaller for p = 2. At the angle zero both are 1. Section 10 also said without this condition that many matrices need less than our constant. Section 10 and the page on earlier work said that we do not know the best constant for a single matrix. At the angle zero every matrix needs exactly 1. The condition is there now.
+- GPT-6.3 Astra, a model of another AI family, found the first three points when it read version 4 on 25 December 2026. The page on AI systems now names it.
+- The theorem in Section 2, its proof and the Lean files did not change.
+
 **Version 4, 2026-12-25** ([files of version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0053-v3/research/OAMD-2026-0053))
 
 - The page on the reviews said about the review of earlier work: “This session found that a theorem of Drury and a public note of December 2026 already give smaller factors than the source, and that a record by Z. He, now removed, had announced one too.” That was wrong or not exact. It now says: “This session confirmed that a theorem of Drury and a public note of December 2026 give smaller factors than the source, and that a record by Z. He, now removed, had announced one too.”
@@ -1239,6 +1291,13 @@ some sentences are wrong or not exact. Many of the mistakes are small, and none 
 - No theorem, proof or Lean file changed.
 
 ### [OAMD-2026-0055](research/OAMD-2026-0055/): Drawing one resident at random: the exact loss when only one of two facilities can be built
+
+**Version 4, 2026-12-26** ([files of version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0055-v3/research/OAMD-2026-0055))
+
+- Section 8 defined universally group-strategyproof rules and then said: “The proportional rule has this stronger property too.” This is true as defined there, for each single draw. But it could be read as a statement about expected utility, and that statement is false. Two agents can both raise their expected utility by lying together. Section 8 now says so and gives an example, in which the values rise from 4/5 and 19/20 to 9/10 and 1. Section 11 now names this limit.
+- GPT-6.3 Astra, a model of another AI family, found this and supplied the example when it read version 3 on 25 December 2026.
+- The page on AI systems now says this too. Its last paragraph said that all checking sessions run the same model that prepared the edition. It now refers to the page on the reviews for the models. The page also names the passages in Sections 9 and 10 and on the page on earlier work that two reviewing sessions wrote for version 1.
+- No theorem, proof or Lean file changed.
 
 **Version 3, 2026-12-25** ([files of version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0055-v2/research/OAMD-2026-0055))
 
@@ -1823,6 +1882,13 @@ some sentences are wrong or not exact. Many of the mistakes are small, and none 
 
 ### [OAMD-2026-0081](research/OAMD-2026-0081/): Five quantum states whose overlaps no pure states have
 
+**Version 5, 2026-12-26** ([files of version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0081-v4/research/OAMD-2026-0081))
+
+- Section 8 said about mutually unbiased bases: “Such bases are called mutually unbiased, and C^d has at most d+1 of them”. For d = 1 that is false if bases that differ only by a phase count as different, as the text allowed. The sentence now begins “For d ≥ 2”. The study uses the bound only for d = 2, where it is three.
+- The last line of the paper said: “Lean checks the formal statements listed in Section 7 and nothing else.” That was false. Lean also checks statements that Section 7 does not list, for example that every list realised by pure states belongs to the set of all possible lists. The table on the page on Lean lists this one. The line now says: “Section 7 summarises which results Lean checks.”
+- GPT-6.3 Astra found these two sentences when it read the study on 25 December 2026. The page on the AI systems now says so.
+- No theorem and no Lean file changed.
+
 **Version 4, 2026-12-25** ([files of version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0081-v3/research/OAMD-2026-0081))
 
 - The page on the reviews said about the review of the mathematics: “This session re-derived every step, including the topological argument in Lemma 4, compared the quotations and definitions with the thesis, and restated the Lean theorems in basic terms.” That was wrong or not exact. It now says: “This session re-derived every step, including the topological argument in Lemma 4, compared the quotations and definitions with the thesis, and restated Theorem 1 in Lean in basic terms.”
@@ -2034,6 +2100,16 @@ some sentences are wrong or not exact. Many of the mistakes are small, and none 
 - No theorem, proof or Lean file changed.
 
 ### [OAMD-2026-0092](research/OAMD-2026-0092/): Irreducible counterexamples to a conjecture on doubly stochastic matrices
+
+**Version 5, 2026-12-26** ([files of version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0092-v4/research/OAMD-2026-0092))
+
+- The summary said “We give irreducible counterexamples in every order from four on, which is the least possible, with a proof in Lean.” This could suggest that Lean proves minimality. The summary now separates the Lean proof of existence in every order from four on from the written argument for minimality, which uses Theorem 3.7 of Mourad and Abbas for order three.
+- Section 6 said “with all its claims” about Theorem 1. It now specifies that Lean checks the two families of counterexamples and the two printed matrices. The list of written proofs already included minimality.
+- Section 7 said: “The link between projections with constant diagonal and spherical 2-designs is standard, also under the name "equal-norm tight frames".” That is false. The points of a spherical 2-design have sum zero, and the vectors of an equal-norm tight frame need not. The right name is balanced unit norm tight frames. The projection must also send the vector with all entries 1 to zero. The text and the page on earlier work now say so. Theorem 4 and its proof have both conditions and did not change.
+- Credit was missing. The step that five points on a circle are unique, used for the cycle of five vertices in Theorem 3(b), and unions of rotated triangles, as in the example of the octahedron and the hexagon, are in a paper of Heineken, Morillas and Tarazaga from 2020. They take the classification on the circle from a paper of Hong from 1982. Section 7 and the page on earlier work now say this. That page had said “No earlier source found for the rest” about Theorem 3.
+- The earlier answer to question (1), with the six-cycle, contradicts Theorem 2.14 in the preprint of Mourad and Abbas for blocks of size three. Our text did not mention this. Section 7 now does. It also says that the case of this theorem that we need is correct and has its own proof in Section 5.
+- Section 7 said that “the definitions” are due to Mourad and Abbas. For graphs the notion is older. It now names the definition for matrices only. Section 1 said of the irreducible case “For odd n≥5 it was decided by He”. We know only the abstract of that paper, so the text now says that He announced it. It also says more clearly what the examples of Ma and Zhang leave undecided. Section 7 now also says that the argument of Step 5 occurs in two earlier texts, and gives a source for the fact that regular complete multipartite graphs are DS.
+- A GPT-6.3 Astra session found the faults in Sections 1 and 7 when it checked the literature on 25 December 2026. The page on the AI systems now names the sessions that worked on this version and directs readers to the review record for the models used in each review. No theorem, proof or Lean file changed.
 
 **Version 4, 2026-12-25** ([files of version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0092-v3/research/OAMD-2026-0092))
 

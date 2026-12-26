@@ -66,7 +66,7 @@ We searched for an earlier proof of the part that may be new, and found none. A 
 | Analysis | **[Weak Hardy quasi-arithmetic means are Hardy means near zero](research/OAMD-2026-0080/)**<br><sub>0080</sub> | We prove a 2018 conjecture: a quasi-arithmetic mean is weak Hardy exactly when it satisfies Hardy's inequality with one constant for small terms.<br><sub>[Proof](research/OAMD-2026-0080/derivations/README.md) · [PDF](research/OAMD-2026-0080/paper/main.pdf) · [Lean](research/OAMD-2026-0080/lean/Main.lean)</sub> |
 | Graphs and combinatorics | **[How few squares fill a whole grid?](research/OAMD-2026-0024/)**<br><sub>0024 · The zero forcing number of every power of a rectangular grid</sub> | Proof of a corrected conjecture: for 1 ≤ k \< max(b, l), the k-th power of a b×l grid has zero forcing number k·min(b, l).<br><sub>[Proof](research/OAMD-2026-0024/derivations/README.md) · [PDF](research/OAMD-2026-0024/paper/main.pdf) · [Lean](research/OAMD-2026-0024/lean/Main.lean)</sub> |
 | Graphs and combinatorics | **[Which patterns force a network to hang together?](research/OAMD-2026-0010/)**<br><sub>0010 · A counterexample to a conjecture on tight saturated hypergraphs</sub> | A connected ten-vertex hypergraph has a bridge, yet every saturated host with an edge is connected, contrary to a 2024 conjecture.<br><sub>[Proof](research/OAMD-2026-0010/derivations/README.md) · [PDF](research/OAMD-2026-0010/paper/main.pdf) · [Lean](research/OAMD-2026-0010/lean/Main.lean)</sub> |
-| Graphs and combinatorics | **[When can a network that just avoids a pattern fall into pieces?](research/OAMD-2026-0003/)**<br><sub>0003 · Sharp orders for disconnected saturated hypergraphs</sub> | For connected r-uniform patterns (r≥4) without degree-one vertices, we find the smallest order allowing a nonempty disconnected saturated host, and the largest minimum host order.<br><sub>[Proof](research/OAMD-2026-0003/derivations/README.md) · [PDF](research/OAMD-2026-0003/paper/main.pdf) · [Lean](research/OAMD-2026-0003/lean/Main.lean)</sub> |
+| Graphs and combinatorics | **[When can a network that just avoids a pattern fall into pieces?](research/OAMD-2026-0003/)**<br><sub>0003 · Sharp orders for disconnected saturated hypergraphs</sub> | For connected r-uniform h-vertex patterns (r≥4, degrees ≥2), we find which h allow disconnected saturated hosts with edges, and the largest finite minimum host order.<br><sub>[Proof](research/OAMD-2026-0003/derivations/README.md) · [PDF](research/OAMD-2026-0003/paper/main.pdf) · [Lean](research/OAMD-2026-0003/lean/Main.lean)</sub> |
 | Graphs and combinatorics | **[Does a limit on triangles survive a new point joined to everything?](research/OAMD-2026-0004/)**<br><sub>0004 · Adding universal vertices preserves a triangle-density bound</sub> | In graphs without induced four-cycles, adding vertices joined to everything preserves a triangle-density bound and makes it strict unless the graph is complete.<br><sub>[Proof](research/OAMD-2026-0004/derivations/README.md) · [PDF](research/OAMD-2026-0004/paper/main.pdf) · [Lean](research/OAMD-2026-0004/lean/Main.lean)</sub> |
 | Graphs and combinatorics | **[Which exchanges connect all the ways to pay an amount?](research/OAMD-2026-0032/)**<br><sub>0032 · For universally free numerical semigroups the Graver basis is the universal Markov basis</sub> | For universally free numerical semigroups the Graver basis equals the universal Markov basis; with earlier results, this settles a conjecture that four families coincide.<br><sub>[Proof](research/OAMD-2026-0032/derivations/README.md) · [PDF](research/OAMD-2026-0032/paper/main.pdf) · [Lean](research/OAMD-2026-0032/lean/Main.lean)</sub> |
 | Graphs and combinatorics | **[The set-tuple inequality of O'Neill and Verstraëte is not tight beyond t = 2](research/OAMD-2026-0071/)**<br><sub>0071</sub> | For t ≥ 3, the sum in O'Neill and Verstraëte's set-tuple inequality is at most 1/2, which six permutations reach for t = 3.<br><sub>[Proof](research/OAMD-2026-0071/derivations/README.md) · [PDF](research/OAMD-2026-0071/paper/main.pdf) · [Lean](research/OAMD-2026-0071/lean/Main.lean)</sub> |
@@ -166,7 +166,7 @@ Every study is one folder, `research/OAMD-2026-NNNN`. Start with its `README.md`
 | `verification/` | What did the build, the axiom report and the AI reviews say? |
 | `AI_DISCLOSURE.md` | Which AI systems did what? |
 
-The files under a version’s tag, for example `OAMD-2026-0039-v5`, never change, and `SHA256SUMS` lists the checksum of every file. A correction becomes a new version, and the [change log](CHANGELOG.md) says why. It also names one page of checking instructions that was corrected in 27 studies without a new version. Numbers missing from the lists belong to studies that are still being checked, were held back or were dropped.
+The files under a version’s tag, for example `OAMD-2026-0039-v6`, never change, and `SHA256SUMS` lists the checksum of every file. A correction becomes a new version, and the [change log](CHANGELOG.md) says why. It also names one page of checking instructions that was corrected in 27 studies without a new version. Numbers missing from the lists belong to studies that are still being checked, were held back or were dropped.
 
 ## Check a proof
 
@@ -194,12 +194,12 @@ The second script downloads the right version of [Lean](https://lean-lang.org/in
 
 - Lean checks the formal statements. It does not check the words around them, the references, or whether a result matters.
 - In more than half of the studies a theorem, or a part of one, has a written proof only. One example is the exact value in 0091. The file `theorem_mapping.md` in each study says which parts.
-- The reviewers run the AI model that prepared these texts or a close relative of it, so they can share its blind spots.
+- Many reviewers run the AI model that prepared the text or a close relative of it, so they can share its blind spots.
 - Searches miss things. An earlier proof may exist under another name.
 
 ## Who made this
 
-AI systems did the mathematics. GPT-6.3 Astra (OpenAI) led most of the first studies and Claude Opus 5.6 (Anthropic) most of the later ones, with help from other models. Claude also checked, corrected and prepared all published editions. A human research director set the goals and approved the release, but did not review the mathematics. The file `AI_DISCLOSURE.md` in each study says which systems did what, as far as the records show.
+AI systems did the mathematics. GPT-6.3 Astra (OpenAI) led most of the first studies and Claude Opus 5.6 (Anthropic) most of the later ones, with help from other models. Claude Opus helped to check, correct and prepare 83 studies for publication, and GPT models 1 study. A human research director set the goals and approved the release, but did not review the mathematics. The file `AI_DISCLOSURE.md` in each study says which systems did what, as far as the records show.
 
 ## Cite
 
@@ -210,7 +210,7 @@ Cite the study and its version. Every folder has a `CITATION.cff`. For example:
   author = {{Open Autonomous Mathematical Discovery (OAMD)}},
   title  = {The best randomized voting rule for the median voter},
   year   = {2026},
-  note   = {OAMD-2026-0039, version 5. AI-generated, not peer reviewed},
+  note   = {OAMD-2026-0039, version 6. AI-generated, not peer reviewed},
   url    = {https://oamd-org.github.io/research/OAMD-2026-0039/}
 }
 ```
