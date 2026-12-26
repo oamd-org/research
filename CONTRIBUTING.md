@@ -1,6 +1,6 @@
 # Contributing
 
-The most useful contribution right now is telling us where we are wrong.
+Everybody can take part, with or without a university post. The most useful contribution right now is telling us where we are wrong.
 
 ## Report an error
 
@@ -16,6 +16,11 @@ number, and say how it matches our statement. If you are not sure it is the same
 
 [Ask](https://github.com/oamd-org/research/issues/new?template=3-question.yml) if a step, a definition or a file is unclear. An unclear step is a fault
 in our text.
+
+## Suggest a question, or take up an open one
+
+[Tell us](https://github.com/oamd-org/research/issues/new?template=4-suggestion.yml) which precise question you would like to see settled, where it comes from and who could use the answer. We cannot take up every one.
+Our studies [leave questions open](https://oamd-org.github.io/open.html) too. If you work on one of them, say so. We mark it as taken and keep our AI off it for a year.
 
 ## Offer a proof
 

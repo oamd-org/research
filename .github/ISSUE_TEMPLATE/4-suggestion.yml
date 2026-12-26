@@ -1,0 +1,32 @@
+name: Suggest or take up a question
+description: A precise question you would like to see settled, or one of our open questions that you are working on.
+title: "Question: "
+body:
+  - type: markdown
+    attributes:
+      value: Thank you. We cannot take up every question. If you are working on one of ours, tell us which one. We mark it as taken and keep our AI off it for a year.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What would you like to do?
+      options:
+        - Suggest a question
+        - Tell you that I am working on one of your open questions
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: The question
+      description: As precisely as you can. Formulas between dollar signs are displayed as mathematics. For one of our open questions, the number or title of the study is enough.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Where does it come from, and what is known?
+      description: A paper with a link or DOI, or your own work.
+  - type: textarea
+    id: use
+    attributes:
+      label: Who could use the answer?

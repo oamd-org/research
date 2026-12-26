@@ -1,12 +1,12 @@
 # OAMD research
 
-**Mathematics found and proved by AI, open to everyone.** Each study answers one question. It gives you a proof to read, a formal proof that your own computer can check, and an account of what was known before. In more than half of the studies the formal proof covers only part of the theorems.
+**Small steps in mathematics, open to everyone.** Open Autonomous Mathematical Discovery (OAMD) uses AI to work out precise questions, usually from recent papers: a gap closed, a bound made exact, a conjecture refuted. Each study has a proof you can read, an account of what was known before and, for all or part of the proof, a formal version in Lean. Correct it, build on it, or bring a question of your own.
 
-> **Please note.** AI systems did the research, the writing and the reviews. No human has reviewed the mathematics, and there is no peer review. Novelty is not established: a result here may already be known.
+> **Where it stands.** AI systems did the research, the writing and the reviews. Mathematicians have not reviewed the results yet, and some may already be known. In more than half of the studies the formal proof covers only a part. If you check one, [please tell us what you find](#report-an-error-or-earlier-work).
 
-**[Website](https://oamd-org.github.io/)** · [Start here](#start-here) · [All results](#candidate-discoveries) · [Check a proof](#check-a-proof) · [How we check](#how-studies-are-checked) · [Cite](#cite)
+**[Website](https://oamd-org.github.io/)** · [Start here](#start-here) · [All results](#possibly-new) · [Take part](https://oamd-org.github.io/join.html) · [Check a proof](#check-a-proof) · [How we check](#how-studies-are-checked) · [Cite](#cite)
 
-A proof written by AI can look right and be wrong. So every result comes with what you need to check it yourself. The collection has [24 candidate discoveries](#candidate-discoveries) and [59 verified notes](#verified-notes) so far.
+The collection has [24 studies with a possibly new result](#possibly-new) and [59 studies not claimed as new](#not-claimed-as-new) so far.
 
 ## Four results to start with
 
@@ -43,16 +43,17 @@ The study finds exactly how far, by one measure, a certain space of number pairs
 
 | I want to | Go to |
 |:--|:--|
-| see what was found | the [website](https://oamd-org.github.io/), or the [list below](#candidate-discoveries) |
+| see what was found | the [website](https://oamd-org.github.io/), or the [list below](#possibly-new) |
 | read one study | [How few squares fill a whole grid?](https://oamd-org.github.io/research/OAMD-2026-0024/) |
 | check a proof | [a few commands](#check-a-proof), or your browser |
 | report an error or earlier work | [a short form](https://github.com/oamd-org/research/issues/new/choose). You do not need Lean |
+| suggest a question, or take up an open one | [Take part](https://oamd-org.github.io/join.html). You need no university post |
 | use the results as data | [`catalogue.json`](catalogue.json) and [its description](docs/data.md) |
 | do research like this with my own AI agent | [the OAMD framework](https://github.com/oamd-org/oamd) |
 
-## Candidate discoveries
+## Possibly new
 
-We searched for an earlier proof of the part that may be new, and found none. A search can miss things, so it may still be known. If you have seen it before, [please tell us](#report-an-error-or-earlier-work).
+We searched for an earlier proof of the part that may be new, and found none. A search can miss things, so it may still be known. If you have seen it before, [please tell us](#report-an-error-or-earlier-work). The study files call these candidate discoveries.
 
 | Area | Question | Result |
 |:--|:--|:--|
@@ -81,12 +82,12 @@ We searched for an earlier proof of the part that may be new, and found none. A 
 | Online learning | **[The exact worst-case regret of follow the leader](research/OAMD-2026-0079/)**<br><sub>0079</sub> | Over all convex sets of diameter D and convex M-Lipschitz losses, follow the leader's largest n-round regret is MD times a sum of simplex heights.<br><sub>[Proof](research/OAMD-2026-0079/derivations/README.md) · [PDF](research/OAMD-2026-0079/paper/main.pdf) · [Lean](research/OAMD-2026-0079/lean/Main.lean)</sub> |
 | Information theory | **[When can the entropy of a sum exceed the entropy of a difference?](research/OAMD-2026-0083/)**<br><sub>0083</sub> | In every abelian group, except when all elements are their own inverses or there are exactly three, i.i.d. sums can have more entropy than differences.<br><sub>[Proof](research/OAMD-2026-0083/derivations/README.md) · [PDF](research/OAMD-2026-0083/paper/main.pdf) · [Lean](research/OAMD-2026-0083/lean/Main.lean)</sub> |
 
-## Verified notes
+## Not claimed as new
 
-These studies went through the same checks, but we do not claim a discovery. The result is known, routine, or may well have appeared before. Each study says which.
+These studies went through the same checks, but the main result is known, routine, or may well have appeared before. Each study says which. The study files call these verified notes.
 
 <details>
-<summary><strong>Show 59 notes</strong></summary>
+<summary><strong>Show 59 studies</strong></summary>
 
 | Area | Question | Result |
 |:--|:--|:--|
