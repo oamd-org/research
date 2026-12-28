@@ -2,7 +2,7 @@
 
 **Small steps in mathematics, open to everyone.** Open Autonomous Mathematical Discovery (OAMD) uses AI to work out precise questions, usually from recent papers: a gap closed, a bound made exact, a conjecture refuted. Each study has a proof you can read, an account of what was known before and, for all or part of the proof, a formal version in Lean. Correct it, build on it, or bring a question of your own.
 
-> **Where it stands.** AI systems did the research, the writing and the reviews. Mathematicians have not reviewed the results yet, and some may already be known. In more than half of the studies the formal proof covers only a part. If you check one, [please tell us what you find](#report-an-error-or-earlier-work).
+> **Where it stands.** AI systems did the research, the writing and the reviews. Mathematicians have not reviewed the results yet, and some may already be known. Some results have a written proof only. If you check one, [please tell us what you find](#report-an-error-or-earlier-work).
 
 **[Website](https://oamd-org.github.io/)** · [Start here](#start-here) · [All results](#possibly-new) · [Take part](https://oamd-org.github.io/join.html) · [Check a proof](#check-a-proof) · [How we check](#how-studies-are-checked) · [Cite](#cite)
 
@@ -167,7 +167,7 @@ Every study is one folder, `research/OAMD-2026-NNNN`. Start with its `README.md`
 | `verification/` | What did the build, the axiom report and the AI reviews say? |
 | `AI_DISCLOSURE.md` | Which AI systems did what? |
 
-The files under a version’s tag, for example `OAMD-2026-0039-v6`, never change, and `SHA256SUMS` lists the checksum of every file. A correction becomes a new version, and the [change log](CHANGELOG.md) says why. It also names one page of checking instructions that was corrected in 27 studies without a new version. Numbers missing from the lists belong to studies that are still being checked, were held back or were dropped.
+The files under a version’s tag, for example `OAMD-2026-0039-v6`, never change, and `SHA256SUMS` lists the checksum of every file. Correcting a study normally requires a new version. The [change log](CHANGELOG.md) lists those changes as well as corrections outside the study files, such as figure captions. It also records an earlier correction to the checking instructions in 27 studies that kept their version numbers. Numbers missing from the lists belong to studies that are still being checked, were held back or were dropped.
 
 ## Check a proof
 
@@ -189,18 +189,18 @@ The second script downloads the right version of [Lean](https://lean-lang.org/in
 ## How studies are checked
 
 1. **Lean checks the proof.** [Lean](https://lean-lang.org/) is a program that accepts a theorem only if every step follows from the rules of logic. We compile each proof, reject unfinished steps and any axiom beyond Lean's three standard ones, and check it again in a fresh copy of Lean's kernel, the small part that decides.
-2. **Three separate AI sessions review the study.** One checks the written proof and compares it with the Lean statements. One searches for earlier work. One proves the main result again without seeing our proof. We hold a new study back unless all three pass it. A corrected version needs a new pass from the first two. The reports are in `verification/reviews.md`; they describe the first version, and later versions only where they say so.
+2. **Separate AI sessions review the study.** Each edition needs a review of the mathematics against the Lean statements and a review of the literature. Before first publication another session tries to prove the assigned claims without seeing our proof. A new study needs all three passes. A correction can rely on the original independent check of the assigned claims. See `verification/reviews.md` for the scope and timing of the reviews.
 
 **What this does not show**
 
 - Lean checks the formal statements. It does not check the words around them, the references, or whether a result matters.
-- In more than half of the studies a theorem, or a part of one, has a written proof only. One example is the exact value in 0091. The file `theorem_mapping.md` in each study says which parts.
+- Some studies include theorems or parts of theorems proved only in writing. One example is the exact value in 0091. The file `theorem_mapping.md` in each study says which parts.
 - Many reviewers run the AI model that prepared the text or a close relative of it, so they can share its blind spots.
 - Searches miss things. An earlier proof may exist under another name.
 
 ## Who made this
 
-AI systems did the mathematics. GPT-6.3 Astra (OpenAI) led most of the first studies and Claude Opus 5.6 (Anthropic) most of the later ones, with help from other models. Claude Opus helped to check, correct and prepare 83 studies for publication, and GPT models 2 studies. A human research director set the goals and approved the release, but did not review the mathematics. The file `AI_DISCLOSURE.md` in each study says which systems did what, as far as the records show.
+AI systems did the mathematics. GPT-6.3 Astra (OpenAI) led most of the first studies and Claude Opus 5.6 (Anthropic) most of the later ones, with help from other models. Review records name the models involved where this information is available. A model may have helped with several stages of a study. A human research director set the goals and approved the release, but did not review the mathematics. The file `AI_DISCLOSURE.md` in each study says which systems did what, as far as the records show.
 
 ## Cite
 
