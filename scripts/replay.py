@@ -5,16 +5,16 @@
     python3 scripts/replay.py 15 24          check two studies
     python3 scripts/replay.py --quick 15     leave out the kernel replay, the slowest step
 
-You need Lean (https://lean-lang.org/install/) and Python 3.9 or later. The first run downloads the pinned
+You need Lean with Lake (https://lean-lang.org/install/), Git and Python 3.9 or later. The first run downloads the pinned
 version of Lean and the parts of Mathlib that the proof uses. Later runs use them again. The work happens in
 build/, never in a study folder.
 
 The steps for each study:
-  1. The files are the published ones (SHA256SUMS).
+  1. Check the study files against SHA256SUMS in the same copy. See RECHECK.md for a separate comparison.
   2. Lean compiles the proof, lean/Main.lean.
   3. Lean compiles lean/Audit.lean, which states the main results again.
-  4. The main theorems exist, and no theorem uses an axiom beyond the three standard ones of Lean.
-  5. leanchecker checks every declaration again in a fresh copy of Lean's kernel.
+  4. Check the named targets and the reported axiom dependencies of theorems in Main.
+  5. Unless you use --quick, leanchecker rechecks Main in a fresh kernel.
 """
 import hashlib
 import json
@@ -90,7 +90,7 @@ def replay(sid, quick):
     files, problems = check_checksums([folder])
     if problems:
         raise Failed("\n".join(f"{path.relative_to(ROOT).as_posix()}: {problem}" for path, _, problem in problems))
-    step("Files", f"{files} files match SHA256SUMS")
+    step("Files", f"{files} files match the local SHA256SUMS")
 
     project = prepare(folder)
     print("  Getting Lean and the parts of Mathlib that this proof uses ...", flush=True)

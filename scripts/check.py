@@ -1,23 +1,25 @@
 #!/usr/bin/env python3
 """Check that this repository is complete and consistent.
 
-    python3 scripts/check.py            check everything
+    python3 scripts/check.py            check all studies
+    python3 scripts/check.py --require-tags    fail unless every selected tag can be checked
     python3 scripts/check.py 15 24      check only the folders of studies 0015 and 0024
 
-It needs Python 3.9 or later and nothing else. It does not run Lean: scripts/replay.py does that.
+Use Python 3.9 or later, and Git for tag checks. For Lean use scripts/replay.py.
 
 What it checks:
-  checksums   every study folder holds exactly the files in its SHA256SUMS, unchanged
-  catalogue   catalogue.json follows docs/catalogue.schema.json and agrees with every folder
-  Lean        no Lean file uses sorry, admit, axiom, native_decide or a similar shortcut outside comments
-  links       every link from a Markdown file to a file or heading in this repository works
-  tags        every study folder is the same as in its tag (skipped if git or the tag is missing)
+  checksums   compare the selected studies with their local SHA256SUMS lists, excluding generated files
+  catalogue   compare catalogue entries with study metadata, verification results and checksum lists
+  Lean        scan the source text for possible shortcuts such as sorry and admit
+  links       check local links found in Markdown
+  tags        compare tracked study files with matching local tags when available
 """
 import hashlib
 import html
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -55,9 +57,13 @@ def check_checksums(folders):
         for number, line in enumerate(sums.read_text(encoding="utf-8").splitlines(), 1):
             match = re.fullmatch(r"([0-9a-f]{64})  (\S.*)", line)
             if match:
+                if match[2] in listed:
+                    problems.append((sums, number, "file listed more than once"))
                 listed[match[2]] = match[1]
             else:
                 problems.append((sums, number, "this line is not 'checksum, two spaces, path'"))
+        if not listed:
+            problems.append((sums, 0, "empty checksum list"))
         present = {p.relative_to(folder).as_posix() for p in walk(folder) if p != sums and p.suffix != ".olean"}
         for name in sorted(set(listed) | present):
             count += 1
@@ -131,6 +137,12 @@ def check_catalogue(folders):
             sums = sha256(folder / "SHA256SUMS")
         except (OSError, ValueError) as error:
             problems.append((folder, 0, f"cannot be compared with the catalogue: {error}"))
+            continue
+        if not isinstance(facts, dict):
+            problems.append((folder / "metadata.json", 0, "expected a JSON object"))
+            continue
+        if not isinstance(report, dict):
+            problems.append((folder / "verification/report.json", 0, "expected a JSON object"))
             continue
         facts.update(lean_theorems=report.get("theorems"), sha256sums=sums)
         for key, value in entry.items():
@@ -245,36 +257,53 @@ def check_links(folders, everything):
 
 
 def git(*args):
-    return subprocess.run(["git", "-C", str(ROOT), *args], capture_output=True, text=True, encoding="utf-8")
+    """Use local Git only and report a failed comparison as an error."""
+    return subprocess.run(
+        ["git", "--no-replace-objects", "-C", str(ROOT), *args],
+        stdin=subprocess.DEVNULL, capture_output=True, encoding="utf-8",
+        errors="replace", check=True, timeout=30,
+    ).stdout
 
 
-def check_tags(folders):
+def check_tags(folders, require_tags=False):
     count, problems = 0, []
+    if not (ROOT / ".git").exists() or not shutil.which("git"):
+        if require_tags:
+            problems.append((ROOT, 0, "tag checks require Git and a Git checkout"))
+        return count, problems
     try:
-        tags = set(git("tag", "--list", "OAMD-*").stdout.split())
-    except FileNotFoundError:
-        return 0, []
+        tags = set(git("tag", "--list", "OAMD-*").splitlines())
+    except (OSError, subprocess.SubprocessError):
+        return 0, [(ROOT, 0, "could not list the local study tags")]
     for folder in folders:
+        meta = folder / "metadata.json"
         try:
-            version = json.loads((folder / "metadata.json").read_text(encoding="utf-8"))["version"]
-        except (OSError, ValueError, KeyError):
-            continue  # reported by the catalogue check
+            version = json.loads(meta.read_text(encoding="utf-8"))["version"]
+        except (OSError, ValueError, KeyError, TypeError):
+            problems.append((meta, 0, "could not read the study version for the tag check"))
+            continue
+        if (not re.fullmatch(r"OAMD-[0-9]{4}-[0-9]{4}", folder.name)
+                or type(version) is not int or version < 1):
+            problems.append((meta, 0, "invalid study number or version for the tag check"))
+            continue
         tag = f"{folder.name}-v{version}"
-        if tag in tags:
-            count += 1
-            path = folder.relative_to(ROOT).as_posix()
-            changed = git("diff", "--name-only", tag, "--", path).stdout.split("\n")
-            # The instructions in verification/README.md were corrected in the 27 studies published by then, on 25 December 2026, see CHANGELOG.md. That file and its
-            # line in SHA256SUMS may therefore differ from the tag. Nothing else may.
-            sums = git("diff", "--unified=0", tag, "--", f"{path}/SHA256SUMS").stdout.split("\n")
-            lines = [line for line in sums if line[:1] in "+-" and line[:3] not in ("+++", "---") and line]
-            allowed = {f"{path}/verification/README.md"}
-            if all(line.endswith("  verification/README.md") for line in lines):
-                allowed.add(f"{path}/SHA256SUMS")
-            changed = [name for name in changed if name not in allowed]
-            problems += [(ROOT / name, 0, f"differs from the published version, tag {tag}") for name in changed if name]
+        if tag not in tags:
+            if require_tags:
+                problems.append((folder, 0, f"missing local tag {tag}"))
+            continue
+        # All versions in the current catalogue follow the one-off change to
+        # replay instructions on 25 December. Compare the entire tracked tree.
+        path = folder.relative_to(ROOT).as_posix()
+        try:
+            names = git("diff", "--no-ext-diff", "--no-textconv", "--no-renames",
+                        "--name-only", "-z", f"refs/tags/{tag}^{{commit}}", "--", path)
+        except (OSError, subprocess.SubprocessError):
+            problems.append((folder, 0, f"could not compare the study with tag {tag}"))
+            continue
+        count += 1
+        problems += [(ROOT / name, 0, f"differs from local tag {tag}")
+                     for name in names.split("\0") if name]
     return count, problems
-
 
 def walk(folder):
     for base, dirs, names in os.walk(folder):
@@ -300,6 +329,8 @@ def main(args):
     if any(a in ("-h", "--help") for a in args):
         print(__doc__.strip())
         return 0
+    require_tags = "--require-tags" in args
+    args = [arg for arg in args if arg != "--require-tags"]
     try:
         folders = [STUDIES / study_id(a) for a in args] or sorted(p for p in STUDIES.iterdir() if p.is_dir())
     except ValueError as error:
@@ -314,14 +345,19 @@ def main(args):
         ("Catalogue", "studies", check_catalogue(folders)),
         ("Lean", "files", check_lean(folders)),
         ("Links", "links", check_links(folders, everything=not args)),
-        ("Tags", "tagged studies", check_tags(folders)),
+        ("Tags", "tracked studies", check_tags(folders, require_tags)),
     ]
     for name, unit, (count, problems) in results:
+        if count == 1:
+            unit = {"studies": "study", "tracked studies": "tracked study"}.get(unit, unit.rstrip("s"))
         print(f"{name:<10} {count:>5} {unit:<15} {'ok' if not problems else plural(len(problems))}")
         for problem in problems:
             report(*problem)
     bad = sum(len(problems) for _, _, (_, problems) in results)
-    print("Everything is in order." if not bad else f"Found {plural(bad)}.")
+    compared = results[-1][2][0]
+    if compared != len(folders):
+        print(f"Compared {compared} of {len(folders)} selected studies with local tags.")
+    print("All completed checks passed." if not bad else f"Found {plural(bad)}.")
     return 1 if bad else 0
 
 

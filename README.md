@@ -167,7 +167,7 @@ Every study is one folder, `research/OAMD-2026-NNNN`. Start with its `README.md`
 | `verification/` | What did the build, the axiom report and the AI reviews say? |
 | `AI_DISCLOSURE.md` | Which AI systems did what? |
 
-The files under a version’s tag, for example `OAMD-2026-0039-v6`, never change, and `SHA256SUMS` lists the checksum of every file. Correcting a study normally requires a new version. The [change log](CHANGELOG.md) lists those changes as well as corrections outside the study files, such as figure captions. It also records an earlier correction to the checking instructions in 27 studies that kept their version numbers. Numbers missing from the lists belong to studies that are still being checked, were held back or were dropped.
+The files under a version’s tag, for example `OAMD-2026-0039-v6`, never change, and `SHA256SUMS` lists the checksums of the other files in the study folder. Correcting a study normally requires a new version. The [change log](CHANGELOG.md) lists those changes as well as corrections outside the study files, such as figure captions. It also records an earlier correction to the checking instructions in 27 studies that kept their version numbers. Numbers missing from the lists belong to studies that are still being checked, were held back or were dropped.
 
 ## Check a proof
 
@@ -180,11 +180,11 @@ python3 scripts/check.py       # checksums, catalogue and links: seconds, needs 
 python3 scripts/replay.py 39   # study OAMD-2026-0039 in Lean: minutes, needs Lean
 ```
 
-The second script downloads the right version of [Lean](https://lean-lang.org/install/) and the parts of its mathematics library, Mathlib, that the proof uses. Put any other study number in place of 39.
+The first script compares files with their checksum lists and reports how many local tags it checked. [Compare the checksum list with the website](RECHECK.md#compare-your-copy-with-the-website) to check the version you have. The second script uses [Lean and Lake](https://lean-lang.org/install/) to check the proof. Put any other study number in place of 39.
 
 **Without installing anything:** [fork this repository](https://github.com/oamd-org/research/fork), open the Actions tab, choose “Replay a study”, press “Run workflow” and enter a number.
 
-[RECHECK.md](RECHECK.md) explains all three ways, with every Lean command, and what the result means.
+[RECHECK.md](RECHECK.md) explains the commands and what each check establishes.
 
 ## How studies are checked
 
