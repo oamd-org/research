@@ -20,7 +20,7 @@ In a puzzle where filled squares spread across a grid, a simple formula gives th
 <td width="50%" valign="top">
 <a href="research/OAMD-2026-0039/"><picture><source media="(prefers-color-scheme: dark)" srcset="figures/OAMD-2026-0039/thumb-dark.svg"><img src="figures/OAMD-2026-0039/thumb-light.svg" width="100%" alt="Left: three rings of radius 1, 3 and 5 around the best candidate c, with b on the second and a on the third, joined by arrows from a to b to c. Right: for each odd number of candidates a blue dot at 4 − 3/m below an open circle at 4 − 1/m, both rising towards 4."></picture></a><br>
 <strong><a href="research/OAMD-2026-0039/">How good can a voting rule be if it sees only rankings?</a></strong><br>
-From rankings alone, a well-chosen lottery gives the typical voter the best possible guarantee if the number of candidates is odd.<br><sub>0039 · The best randomized voting rule for the median voter</sub>
+For odd candidate counts of three or more, a lottery based on rankings gives the best worst-case guarantee for median distance.<br><sub>0039 · The best randomized voting rule for the median voter</sub>
 </td>
 </tr>
 <tr>

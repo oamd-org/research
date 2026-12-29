@@ -87,6 +87,8 @@ some sentences are wrong or not exact. Many of the mistakes are small, and none 
 
 ## Corrected without a new version
 
+- **29 December 2026, guides to [0017](https://oamd-org.github.io/research/OAMD-2026-0017/) and [0039](https://oamd-org.github.io/research/OAMD-2026-0039/).** The guide to 0017 incorrectly said both coordinates could be made positive. A rotation preserves a zero coordinate. In the three-candidate example in 0039, the bound on the expected median distance uses equal probabilities. The caption now distinguishes the illustrated example from the general guarantee and lists the four candidate counts covered by the earlier computation. We shortened both guides. The papers and the proofs are unchanged.
+
 - **28 December 2026, figure caption for [0024](figures/OAMD-2026-0024/caption.md).** The grid formula requires a positive integer reach. The figure caption now gives the full range from Theorem 1. The paper and the proof are unchanged.
 
 - **25 December 2026, `verification/README.md` in the 27 studies published before that correction (0001 to 0011, 0013 to 0015, 0017 to 0019, 0021 to 0028, 0037 and 0039).** It said that a successful check prints nothing. Most
