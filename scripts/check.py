@@ -112,30 +112,95 @@ def schema_errors(value, schema, where="catalogue"):
                 yield from schema_errors(value[key], sub, f"{where}.{key}")
 
 
+# A local schema can add fields, but it must still require and type every
+# field used to check a published study.
+CATALOGUE_TYPES = {
+    "id": "string", "version": "integer", "date": "string", "status": "string",
+    "kind": "string", "title": "string", "field": "string", "one_line": "string",
+    "topics": "array", "lean_theorems": "integer", "human_reviewed": "boolean",
+    "peer_reviewed": "boolean", "url": "string", "sha256sums": "string",
+}
+
+
+def json_file(path):
+    """Read JSON without accepting duplicate fields or non-standard number tokens."""
+    def unique(pairs):
+        obj = dict(pairs)
+        if len(obj) != len(pairs):
+            raise ValueError("duplicate field in a JSON object")
+        return obj
+
+    def invalid(token):
+        raise ValueError(f"invalid JSON number {token}")
+
+    return json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=unique, parse_constant=invalid)
+
+
 def check_catalogue(folders):
     path = ROOT / "catalogue.json"
-    catalogue = json.loads(path.read_text(encoding="utf-8"))
-    schema = json.loads((ROOT / "docs/catalogue.schema.json").read_text(encoding="utf-8"))
-    problems = [(path, 0, error) for error in schema_errors(catalogue, schema)]
+    schema_path = ROOT / "docs/catalogue.schema.json"
+    try:
+        catalogue = json_file(path)
+    except (OSError, ValueError, RecursionError) as error:
+        return 0, [(path, 0, f"cannot read JSON: {error}")]
+    if not isinstance(catalogue, list):
+        return 0, [(path, 0, "expected a JSON array")]
+    try:
+        schema = json_file(schema_path)
+        if not isinstance(schema, dict) or schema.get("type") != "array":
+            return 0, [(schema_path, 0, "expected an array schema")]
+        items = schema.get("items")
+        if not isinstance(items, dict) or items.get("type") != "object":
+            return 0, [(schema_path, 0, "expected an object schema for each study")]
+        names = items.get("required")
+        if not isinstance(names, list) or not all(isinstance(name, str) for name in names):
+            return 0, [(schema_path, 0, "items.required must be a list of field names")]
+        required = set(names)
+        if len(required) != len(names):
+            return 0, [(schema_path, 0, "items.required contains duplicate field names")]
+        missing = CATALOGUE_TYPES.keys() - required
+        if missing:
+            return 0, [(schema_path, 0, f"items.required omits {sorted(missing)}")]
+        properties = items.get("properties")
+        if not isinstance(properties, dict):
+            return 0, [(schema_path, 0, "expected an object for items.properties")]
+        for name, kind in CATALOGUE_TYPES.items():
+            field = properties.get(name)
+            if not isinstance(field, dict) or field.get("type") != kind:
+                return 0, [(schema_path, 0, f"expected type {kind} for {name!r}")]
+        topic = properties["topics"].get("items")
+        if not isinstance(topic, dict) or topic.get("type") != "string":
+            return 0, [(schema_path, 0, "expected string items in 'topics'")]
+        recognized = required | properties.keys()
+        problems = [(path, 0, error) for error in schema_errors(catalogue, schema)]
+    except (OSError, AttributeError, KeyError, TypeError, ValueError, OverflowError, RecursionError, re.error) as error:
+        return 0, [(schema_path, 0, f"cannot apply schema: {error}")]
     if problems:
         return len(catalogue), problems
+    if not all(isinstance(item, dict) and isinstance(item.get("id"), str) for item in catalogue):
+        return 0, [(path, 0, "each study needs a string id")]
     ids = [entry["id"] for entry in catalogue]
+    if ids != sorted(ids):
+        problems.append((path, 0, "study IDs are out of order"))
     if len(set(ids)) < len(ids):
         problems.append((path, 0, "a study appears twice"))
     every = {p.name for p in STUDIES.iterdir() if p.is_dir()}
     problems += [(path, 0, f"{i} has no folder in research/") for i in sorted(set(ids) - every)]
     problems += [(path, 0, f"research/{i} is not in the catalogue") for i in sorted(every - set(ids))]
-    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    try:
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    except (OSError, ValueError) as error:
+        return 0, problems + [(ROOT / "README.md", 0, f"cannot read the list of studies: {error}")]
     checked = [e for e in catalogue if e["id"] in {f.name for f in folders}]
     for entry in checked:
         folder = STUDIES / entry["id"]
         if f"research/{entry['id']}/" not in readme:
             problems.append((ROOT / "README.md", 0, f"does not list {entry['id']}"))
         try:
-            facts = json.loads((folder / "metadata.json").read_text(encoding="utf-8"))
-            report = json.loads((folder / "verification/report.json").read_text(encoding="utf-8"))
+            facts = json_file(folder / "metadata.json")
+            report = json_file(folder / "verification/report.json")
             sums = sha256(folder / "SHA256SUMS")
-        except (OSError, ValueError) as error:
+        except (OSError, ValueError, RecursionError) as error:
             problems.append((folder, 0, f"cannot be compared with the catalogue: {error}"))
             continue
         if not isinstance(facts, dict):
@@ -144,9 +209,19 @@ def check_catalogue(folders):
         if not isinstance(report, dict):
             problems.append((folder / "verification/report.json", 0, "expected a JSON object"))
             continue
-        facts.update(lean_theorems=report.get("theorems"), sha256sums=sums)
+        # The three generated fields do not come from metadata.json.
+        expected = dict(facts, lean_theorems=report.get("theorems"), sha256sums=sums,
+                        url=f"https://oamd-org.github.io/research/{folder.name}/")
         for key, value in entry.items():
-            if key in facts and facts[key] != value:
+            if key not in recognized:
+                continue  # Future catalogue fields outside the local schema.
+            if key not in expected:
+                if key in required:
+                    problems.append((folder / "metadata.json", 0, f"missing catalogue field {key!r}"))
+                continue
+            # Booleans are a subclass of int in Python. In these fields 0 and false
+            # (or 1 and true) are not the same value.
+            if type(expected[key]) is not type(value) or expected[key] != value:
                 problems.append((path, 0, f"{entry['id']}: {key!r} differs from the study folder"))
         if report.get("ok") is not True:
             problems.append((folder / "verification/report.json", 0, "does not record a successful Lean check"))
@@ -278,8 +353,8 @@ def check_tags(folders, require_tags=False):
     for folder in folders:
         meta = folder / "metadata.json"
         try:
-            version = json.loads(meta.read_text(encoding="utf-8"))["version"]
-        except (OSError, ValueError, KeyError, TypeError):
+            version = json_file(meta)["version"]
+        except (OSError, ValueError, KeyError, TypeError, RecursionError):
             problems.append((meta, 0, "could not read the study version for the tag check"))
             continue
         if (not re.fullmatch(r"OAMD-[0-9]{4}-[0-9]{4}", folder.name)
