@@ -2,6 +2,8 @@
 
 You can read a study or rerun its formal proof without an AI account. Before running code, check where your copy came from. Lean can run programs during compilation. For a file you do not trust, use the [isolated checker](https://github.com/oamd-org/oamd/blob/v0.1.3/docs/recheck.md) on Linux.
 
+**Study 0046, version 3.** Framework 0.1.3 reports “metadata.json or verification/report.json is malformed” on this edition. Its `recheck` command rejects the apostrophe in a theorem name before Lean checks the proof. Leave the files unchanged. If you do not trust the code, stop here. Do not run the direct commands on an untrusted copy.
+
 | Method | What you need |
 |:--|:--|
 | [In a browser](#in-a-browser) | A GitHub account |
@@ -73,3 +75,5 @@ If a step fails, [tell us](https://github.com/oamd-org/research/issues/new?templ
 ## Files from other people
 
 Use the [OAMD framework](https://github.com/oamd-org/oamd) to check untrusted Lean files in a sandbox. The compiler runs without network access. The direct replay script here assumes you trust the code you run.
+
+For study 0046 version 3, the isolated checker in framework 0.1.3 stops before Lean checks the proof. If the code is untrusted, do not switch to direct replay.
